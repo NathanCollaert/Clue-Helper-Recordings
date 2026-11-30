@@ -18,3 +18,10 @@ clone this repo beside the plugin (`Clue-Helper` and `Clue-Helper-Recordings` in
 - `campaign/shared-values.tsv`: hash, then the value. `campaign/item-names.tsv`: item id, then its name.
 
 The plugin's dev client writes all of these: none is edited by hand.
+
+## Plans
+
+`plans/` holds single plans replayed by the plugin's `RecordedRoutesTest`: a slow-plan recording from the dev client
+(`.json`) or the replay block of a route report a player agreed to publish (`.txt`), named after what it pins, and the
+route each signed off in `plans/expected.txt` (the file's name, a tab, the route). A case is added by hand: its file and
+its line.

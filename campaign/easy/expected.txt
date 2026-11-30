@@ -40,8 +40,8 @@ guide TELEPORT: Minecart: <col=bebebe>Shayzien West</col> - <col=40d0ff>C</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; done STEP_CHANGES
-target bank items [22947, 952]; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Rada's blessing 4, Spade]; done STEP_CHANGES
+target bank items [22947, 952]; withdraw lines [Rada's blessing 4, Spade]; done STEP_CHANGES
 target goal 1554,3461,0 r10; row Rada's blessing: Kourend Woodland []; done STEP_CHANGES
 target to 1572,3466,0; goal 1415,3577,0 r10; row Minecart: Shayzien West [Travel, Shayzien West]; done STEP_CHANGES
 target goal 1418,3591,0 r3; done STEP_CHANGES
@@ -677,8 +677,8 @@ guide TELEPORT: Book of the dead: <col=bebebe>Lunch by the Lancalliums</col>
 guide WALK_TO_CLUE: Search the crates
 guide ACT: Search the crates
 target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; done STEP_CHANGES
-target bank items [25818]; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Book of the Dead]; done STEP_CHANGES
+target bank items [25818]; withdraw lines [Book of the Dead]; done STEP_CHANGES
 target goal 1714,3611,0 r10; row Book of the dead: Lunch by the Lancalliums []; done STEP_CHANGES
 target goal 1683,3616,0 r3; done STEP_CHANGES
 target objects [27533]; option Search; done STEP_CHANGES
@@ -820,8 +820,8 @@ guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Explorer's ring: <col=bebebe>Teleport</col>
 guide WALK_TO_CLUE: Talk to Sarah
 guide ACT: Talk to Sarah
-target to 3162,3489,0; done STEP_CHANGES
-target bank items [13128]; done STEP_CHANGES
+target to 3162,3489,0; withdraw lines [Explorer's ring 4]; done STEP_CHANGES
+target bank items [13128]; withdraw lines [Explorer's ring 4]; done STEP_CHANGES
 target goal 3052,3291,0 r10; row Explorer's ring: Teleport []; done STEP_CHANGES
 target goal 3038,3292,0 r15; done STEP_CHANGES
 target npcs [501]; npc names [sarah]; option Talk-to; done STEP_CHANGES
@@ -1110,8 +1110,8 @@ guide ACT: Equip the items
 guide ACT: Perform Bow
 guide ACT: Equip the items
 guide ACT: Talk to Uri
-target to 3162,3489,0; done STEP_CHANGES
-target bank items [13068]; done STEP_CHANGES
+target to 3162,3489,0; withdraw lines [Quest point cape (t)]; done STEP_CHANGES
+target bank items [13068]; withdraw lines [Quest point cape (t)]; done STEP_CHANGES
 target goal 2729,3348,0 r10; row Quest point cape: Legends' Guild []; done STEP_CHANGES
 target to 2735,3350,0; goal 2735,3350,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
