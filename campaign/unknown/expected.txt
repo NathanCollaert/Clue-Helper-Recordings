@@ -1,0 +1,4 @@
+# cryptic:search a crate in the haymaker's arms.
+route best none
+route note not guided: a step outside the normal game (Leagues, or removed)
+

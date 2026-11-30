@@ -1,0 +1,2153 @@
+# anagram:12132
+route best 57t: Max cape: Tele to POH → Portal nexus: Lunar Isle → walk 40
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Lunar Isle</col> - <col=40d0ff>V</col>
+guide WALK_TO_CLUE: Talk to Oneiromancer
+guide ACT: Talk to Oneiromancer
+guide ACT: Talk to Oneiromancer again: answer the challenge
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2113,3915,0 r10; row Portal nexus: Lunar Isle []; done STEP_CHANGES
+target goal 2150,3866,0 r3; done STEP_CHANGES
+target npc names [oneiromancer]; option Talk-to; done CHALLENGE_ITEM
+target npc names [oneiromancer]; option Talk-to; done STEP_CHANGES
+
+# anagram:12133
+route best 90t (rank 93): Max cape: Crafting Guild → walk 4 → bank → Dorgesh-kaan sphere → walk 70 {item:10972=1} withdraw [10972]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Use Dorgesh-kaan sphere
+guide WALK_TO_CLUE: Talk to Ambassador Alvijar
+guide ACT: Talk to Ambassador Alvijar
+guide ACT: Talk to Ambassador Alvijar again: answer the challenge
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [10972]; done STEP_CHANGES
+target goal 2703,5256,0 r120; row Dorgesh-kaan sphere []; done STEP_CHANGES
+target goal 2736,5351,1 r3; done STEP_CHANGES
+target npc names [ambassador alvijar]; option Talk-to; done CHALLENGE_ITEM
+target npc names [ambassador alvijar]; option Talk-to; done STEP_CHANGES
+
+# anagram:12134
+route best 59t: Achievement diary cape: 1. Two-pints → walk 12 → Lever: Deserted Keep → walk 36
+route note Wilderness target
+guide TELEPORT: Achievement diary cape: <col=bebebe>Two-pints</col> - <col=40d0ff>1</col>
+guide TELEPORT: Lever: <col=bebebe>Deserted Keep</col>
+guide WALK_TO_CLUE: Talk to Mandrith
+guide ACT: Talk to Mandrith
+guide ACT: Talk to Mandrith again: answer the challenge
+target goal 2574,3323,0 r10; row Achievement diary cape: 1. Two-pints []; done STEP_CHANGES
+target to 2561,3311,0; goal 3154,3924,0 r10; row Lever: Deserted Keep [Pull]; done STEP_CHANGES
+target goal 3182,3946,0 r3; done STEP_CHANGES
+target npc names [mandrith]; option Talk-to; done CHALLENGE_ITEM
+target npc names [mandrith]; option Talk-to; done STEP_CHANGES
+
+# anagram:12135
+route best 40t: Max cape: Crafting Guild → walk 4 → bank → Eternal teleport crystal: Lletya → walk 20 withdraw [23946]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Eternal teleport crystal: <col=bebebe>Lletya</col>
+guide WALK_TO_CLUE: Talk to Oronwen
+guide ACT: Talk to Oronwen
+guide ACT: Talk to Oronwen again: answer the challenge
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [23946]; done STEP_CHANGES
+target goal 2330,3171,0 r10; row Eternal teleport crystal: Lletya []; done STEP_CHANGES
+target goal 2326,3178,0 r3; done STEP_CHANGES
+target npc names [oronwen]; option Talk-to; done CHALLENGE_ITEM
+target npc names [oronwen]; option Talk-to; done STEP_CHANGES
+
+# anagram:12136
+route best 25t: Max cape: Tele to POH → Jewellery box: 1. Emir's Arena → walk 9
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Emir's Arena</col> - <col=40d0ff>1</col>
+guide WALK_TO_CLUE: Talk to Cam the Camel
+guide ACT: Talk to Cam the Camel
+guide ACT: Talk to Cam the Camel again: answer the challenge
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3315,3235,0 r10; row Jewellery box: 1. Emir's Arena [Emir's Arena]; done STEP_CHANGES
+target goal 3300,3231,0 r3; done STEP_CHANGES
+target npc names [cam the camel]; option Talk-to; done CHALLENGE_ITEM
+target npc names [cam the camel]; option Talk-to; done STEP_CHANGES
+
+# anagram:12137
+route best 18t: Max cape: POH Portals: Rellekka → walk 13
+guide TELEPORT: Max cape: <col=bebebe>Rellekka</col>
+guide WALK_TO_CLUE: Talk to Sigli the Huntsman
+guide ACT: Talk to Sigli the Huntsman
+guide ACT: Talk to Sigli the Huntsman again: answer the challenge
+target goal 2670,3632,0 r10; row Max cape: POH Portals: Rellekka []; done STEP_CHANGES
+target goal 2660,3654,0 r3; done STEP_CHANGES
+target npc names [sigli the huntsman]; option Talk-to; done CHALLENGE_ITEM
+target npc names [sigli the huntsman]; option Talk-to; done STEP_CHANGES
+
+# anagram:12138
+route best 63t: walk 8 → bank → Slayer ring: Slayer Tower → walk 44 withdraw [21268]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Slayer ring: <col=bebebe>Slayer Tower</col>
+guide WALK_TO_CLUE: Talk to Old crone
+guide ACT: Talk to Old crone
+guide ACT: Talk to Old crone again: answer the challenge
+target to 2666,2653,0; done STEP_CHANGES
+target bank items [21268]; done STEP_CHANGES
+target goal 3421,3537,0 r10; row Slayer ring: Slayer Tower []; done STEP_CHANGES
+target goal 3462,3557,0 r3; done STEP_CHANGES
+target npc names [old crone]; option Talk-to; done CHALLENGE_ITEM
+target npc names [old crone]; option Talk-to; done STEP_CHANGES
+
+# anagram:19792
+route best 16t: Slayer ring: Stronghold → walk 11
+guide TELEPORT: Slayer ring: <col=bebebe>Stronghold</col>
+guide WALK_TO_CLUE: Talk to Guard Vemmeldo
+guide ACT: Talk to Guard Vemmeldo
+guide ACT: Talk to Guard Vemmeldo again: answer the challenge
+target goal 2431,3422,0 r10; row Slayer ring: Stronghold []; done STEP_CHANGES
+target goal 2447,3418,1 r3; done STEP_CHANGES
+target npc names [guard vemmeldo]; option Talk-to; done CHALLENGE_ITEM
+target npc names [guard vemmeldo]; option Talk-to; done STEP_CHANGES
+
+# anagram:19793
+route best 45t (rank 48): Max cape: Crafting Guild → walk 4 → bank → Book of the dead: A Dark Disposition → walk 25 {charge:25818=1} withdraw [25818]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Book of the dead: <col=bebebe>A Dark Disposition</col>
+guide WALK_TO_CLUE: Talk to Regath
+guide ACT: Talk to Regath
+guide ACT: Talk to Regath again: answer the challenge
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [25818]; done STEP_CHANGES
+target goal 1681,3746,0 r10; row Book of the dead: A Dark Disposition []; done STEP_CHANGES
+target goal 1719,3723,0 r3; done STEP_CHANGES
+target npc names [regath]; option Talk-to; done CHALLENGE_ITEM
+target npc names [regath]; option Talk-to; done STEP_CHANGES
+
+# anagram:19794
+route best 53t (rank 56): Book of the dead: History and Hearsay → walk 48 {charge:25818=1}
+guide TELEPORT: Book of the dead: <col=bebebe>History and Hearsay</col>
+guide WALK_TO_CLUE: Talk to Nurse Wooned
+guide ACT: Talk to Nurse Wooned
+guide ACT: Talk to Nurse Wooned again: answer the challenge
+target goal 1478,3576,0 r10; row Book of the dead: History and Hearsay []; done STEP_CHANGES
+target goal 1511,3619,0 r3; done STEP_CHANGES
+target npc names [nurse wooned]; option Talk-to; done CHALLENGE_ITEM
+target npc names [nurse wooned]; option Talk-to; done STEP_CHANGES
+
+# anagram:19795
+route best 29t: Max cape: Crafting Guild → walk 4 → bank → Enchanted lyre (i): Neitiznot → walk 9 withdraw [23458]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide WALK_TO_CLUE: Talk to Lisse Isaakson
+guide ACT: Talk to Lisse Isaakson
+guide ACT: Talk to Lisse Isaakson again: answer the challenge
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [23458]; done STEP_CHANGES
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target goal 2351,3801,0 r3; done STEP_CHANGES
+target npc names [lisse isaakson]; option Talk-to; done CHALLENGE_ITEM
+target npc names [lisse isaakson]; option Talk-to; done STEP_CHANGES
+
+# anagram:21524
+route best 49t: Max cape: Tele to POH → Mounted digsite pendant: 2. Fossil Island (left-click) → walk 6 → Mushtree: Mushroom Meadow → walk 21
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Mounted digsite pendant: <col=bebebe>Fossil Island</col> - <col=40d0ff>2</col>
+guide TELEPORT: Mushtree: <col=bebebe>Mushroom Meadow</col> - <col=40d0ff>4</col>
+guide WALK_TO_CLUE: Talk to Jardric
+guide ACT: Talk to Jardric
+guide ACT: Talk to Jardric again: answer the challenge
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3763,3869,1 r10; row Mounted digsite pendant: 2. Fossil Island (left-click) [Fossil Island]; done STEP_CHANGES
+target to 3764,3879,1; goal 3676,3871,0 r10; row Mushtree: Mushroom Meadow [Use, Mushroom Meadow]; done STEP_CHANGES
+target goal 3661,3849,0 r3; done STEP_CHANGES
+target npc names [jardric]; option Talk-to; done CHALLENGE_ITEM
+target npc names [jardric]; option Talk-to; done STEP_CHANGES
+
+# coordinate:12085
+route best 78t (rank 83): walk 6 → bank → Sailors' amulet: Deepfin Point → Charter ship: Port Phasmatys → walk 12 → Boat: Dragontooth Island → walk 17 {charge:32399=1, item:995=3400, item:552=1} withdraw [32399, 995, 552, 952]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Sailors' amulet: <col=bebebe>Deepfin Point</col>
+guide TELEPORT: Charter ship: <col=bebebe>Port Phasmatys</col> - <col=40d0ff>6</col>
+guide ACT: Equip the Ghostspeak amulet
+guide TELEPORT: Boat: <col=bebebe>Dragontooth Island</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 2335,3807,0; done STEP_CHANGES
+target bank items [32399, 552, 952, 995]; done STEP_CHANGES
+target goal 1943,2757,0 r10; row Sailors' amulet: Deepfin Point []; done STEP_CHANGES
+target to 1943,2757,0; goal 3702,3503,0 r10; row Charter ship: Port Phasmatys [Charter, Port Phasmatys]; done STEP_CHANGES
+target tab INVENTORY; act items [13113, 13114, 13115, 4250, 552]; done WORN
+target to 3703,3487,0; goal 3792,3560,0 r10; row Boat: Dragontooth Island [Travel]; done STEP_CHANGES
+target goal 3822,3562,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12086
+route best 108t (rank 114): Master scroll book: Mos le'harmless teleport → walk 103 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Mos le'harmless teleport</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 3701,2996,0 r10; row Master scroll book: Mos le'harmless teleport []; done STEP_CHANGES
+target goal 3811,3060,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12087
+route best 80t: Max cape: Tele to POH → Fairy ring DKS: Fremennik Province: Polar Hunter area → walk 61
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Polar Hunter area</col> - <col=40d0ff>DKS</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2744,3719,0 r10; row Fairy ring DKS: Fremennik Province: Polar Hunter area []; done STEP_CHANGES
+target goal 2700,3808,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12088
+route best 48t: walk 10 → Max cape: Tele to POH → Portal nexus: Harmony Island → walk 21
+guide EXIT: Climb the anchor
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Harmony Island</col> - <col=40d0ff>5</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 2963,9478,1; goal 2664,3160,0 r10; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3797,2866,0 r10; row Portal nexus: Harmony Island []; done STEP_CHANGES
+target goal 3828,2848,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12089
+route best 37t: walk 4 → bank → Eternal teleport crystal: Lletya → walk 18 withdraw [23946]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Eternal teleport crystal: <col=bebebe>Lletya</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [23946]; done STEP_CHANGES
+target goal 2330,3171,0 r10; row Eternal teleport crystal: Lletya []; done STEP_CHANGES
+target goal 2357,3151,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12090
+route best 86t: Max cape: Crafting Guild → walk 4 → bank → Ghommal's hilt: Trollheim → walk 66 withdraw [25932]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Ghommal's hilt: <col=bebebe>Trollheim</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [25932]; done STEP_CHANGES
+target goal 2899,3709,0 r10; row Ghommal's hilt: Trollheim []; done STEP_CHANGES
+target goal 2827,3740,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12091
+route best 59t: Max cape: Crafting Guild → walk 4 → bank → Drakan's medallion: Ver Sinhaza → walk 39 withdraw [22400]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Drakan's medallion: <col=bebebe>Ver Sinhaza</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [22400]; done STEP_CHANGES
+target goal 3649,3230,0 r10; row Drakan's medallion: Ver Sinhaza []; done STEP_CHANGES
+target goal 3587,3180,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12092
+route best 55t: Max cape: Tele to POH → Portal nexus: Lunar Isle → walk 38
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Lunar Isle</col> - <col=40d0ff>V</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2113,3915,0 r10; row Portal nexus: Lunar Isle []; done STEP_CHANGES
+target goal 2065,3923,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12093
+route best 74t: Max cape: Tele to POH → House obelisk: Level 50 Wilderness → walk 56
+route note Wilderness target
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: House obelisk: <col=bebebe>Level 50 Wilderness</col> - <col=40d0ff>6</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3307,3916,0 r10; row House obelisk: Level 50 Wilderness [Set Destination, 6: Level 50 Wilderness]; done STEP_CHANGES
+target goal 3380,3963,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12094
+route best 33t: Max cape: Crafting Guild → walk 4 → bank → Enchanted lyre (i): Neitiznot → walk 13 withdraw [23458]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [23458]; done STEP_CHANGES
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target goal 2359,3799,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12095
+route best 69t: Achievement diary cape: 1. Two-pints → walk 12 → Lever: Deserted Keep → walk 46
+route note Wilderness target
+guide TELEPORT: Achievement diary cape: <col=bebebe>Two-pints</col> - <col=40d0ff>1</col>
+guide TELEPORT: Lever: <col=bebebe>Deserted Keep</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2574,3323,0 r10; row Achievement diary cape: 1. Two-pints []; done STEP_CHANGES
+target to 2561,3311,0; goal 3154,3924,0 r10; row Lever: Deserted Keep [Pull]; done STEP_CHANGES
+target goal 3188,3933,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12096
+route best 70t (rank 73): Max cape: Crafting Guild → walk 4 → bank → Ape Atoll tablet → walk 48 {item:19631=1} withdraw [19631, 952]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Break: <col=bebebe>Ape Atoll teleport tab</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [19631, 952]; done STEP_CHANGES
+target goal 2771,9102,0 r10; row Ape Atoll tablet []; done STEP_CHANGES
+target goal 2697,2705,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12097
+route best 76t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 46 withdraw []
+route note Wilderness target
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Deposit in the bank:
+guide ACT: Deposit in the bank:
+guide WITHDRAW: Close the bank
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Ice Plateau</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target done ITEM_GONE
+target done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2975,3938,0 r10; row Portal nexus: Ice Plateau []; done STEP_CHANGES
+target goal 3043,3940,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12098
+route best 46t (rank 52): Master scroll book: Feldip hills teleport → walk 41 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Feldip hills teleport</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2541,2925,0 r10; row Master scroll book: Feldip hills teleport []; done STEP_CHANGES
+target goal 2511,2980,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12099
+route best 65t (rank 68): walk 5 → walk 2 → bank → Pharaoh's sceptre: Jalsavrah → walk 47 {charge:26948=1} withdraw [26948]
+guide EXIT: Climb the anchor
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Pharaoh's sceptre: <col=bebebe>Jalsavrah</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 2963,9478,1; goal 2664,3160,0 r10; done STEP_CHANGES
+target to 2661,3162,0; done STEP_CHANGES
+target bank items [26948]; done STEP_CHANGES
+target goal 1934,4428,3 r10; row Pharaoh's sceptre: Jalsavrah []; done STEP_CHANGES
+target goal 3225,2838,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12100
+route best 56t: Max cape: POH Portals: Pollnivneach → walk 51
+guide TELEPORT: Max cape: <col=bebebe>Pollnivneach</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 3340,3004,0 r10; row Max cape: POH Portals: Pollnivneach []; done STEP_CHANGES
+target goal 3302,2988,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12101
+route best 26t: Max cape: Crafting Guild → walk 4 → bank → Wilderness sword 4: Teleport → walk 6 withdraw [13111]
+route note Wilderness target
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Wilderness sword 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13111]; done STEP_CHANGES
+target goal 3377,3890,0 r10; row Wilderness sword 4: Teleport []; done STEP_CHANGES
+target goal 3369,3894,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12102
+route best 33t: Fairy ring BLR: Kandarin: Legends' Guild → walk 20
+guide FAIRY_RING: Fairy ring: <col=bebebe>Legends' Guild</col> - <col=40d0ff>BLR</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 1858,7051,0; goal 2740,3351,0 r10; row Fairy ring BLR: Kandarin: Legends' Guild []; done STEP_CHANGES
+target goal 2732,3372,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12103
+route best 107t: Max cape: Tele to POH → Fairy ring BKR: Morytania: Mort Myre → walk 88
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Mort Myre</col> - <col=40d0ff>BKR</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3469,3431,0 r10; row Fairy ring BKR: Morytania: Mort Myre []; done STEP_CHANGES
+target goal 3573,3425,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12104
+route best 105t: Slayer ring: Fremennik → walk 100
+guide TELEPORT: Slayer ring: <col=bebebe>Fremennik</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2802,9999,0 r10; row Slayer ring: Fremennik []; done STEP_CHANGES
+target goal 2778,3678,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12105
+route best 66t: Max cape: Tele to POH → Portal nexus: Waterbirth Island → walk 4 → Boat: Rellekka → walk 6 → Boat: Pirates' Cove → walk 22
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Waterbirth Island</col> - <col=40d0ff>W</col>
+guide TELEPORT: Boat: <col=bebebe>Rellekka</col>
+guide TELEPORT: Boat: <col=bebebe>Pirates' Cove</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2546,3755,0 r10; row Portal nexus: Waterbirth Island []; done STEP_CHANGES
+target to 2544,3761,0; goal 2621,3683,0 r10; row Boat: Rellekka [Rellekka]; done STEP_CHANGES
+target to 2620,3693,0; goal 2213,3794,0 r10; row Boat: Pirates' Cove [Pirate's Cove]; done STEP_CHANGES
+target goal 2194,3807,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12106
+route best 78t: Max cape: Tele to POH → Portal nexus: Ape Atoll Dungeon → walk 31 → Boat: Crash Island → walk 25
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Ape Atoll Dungeon</col> - <col=40d0ff>U</col>
+guide TELEPORT: Boat: <col=bebebe>Crash Island</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2771,9102,0 r10; row Portal nexus: Ape Atoll Dungeon []; done STEP_CHANGES
+target to 2803,2706,0; goal 2892,2724,0 r10; row Boat: Crash Island [Travel]; done STEP_CHANGES
+target goal 2936,2721,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12107
+route best 15t: Achievement diary cape: 7. Kaleb Paramaya → walk 9
+guide TELEPORT: Achievement diary cape: <col=bebebe>Kaleb Paramaya</col> - <col=40d0ff>7</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2860,2995,1 r10; row Achievement diary cape: 7. Kaleb Paramaya []; done STEP_CHANGES
+target goal 2870,2997,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12108
+route best 69t: Max cape: Tele to POH → Fairy ring ALQ: Morytania: Haunted Woods → walk 56
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Haunted Woods</col> - <col=40d0ff>ALQ</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3597,3495,0 r10; row Fairy ring ALQ: Morytania: Haunted Woods []; done STEP_CHANGES
+target goal 3603,3564,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12109
+route best 73t (rank 76): Enchanted lyre (i): Neitiznot → walk 4 → bank → Max cape: Other Teleports: Black chinchompa → walk 54 {daily:4819=1} withdraw []
+route note Wilderness target
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide BANK: Deposit in the bank:
+guide ACT: Deposit in the bank:
+guide WITHDRAW: Close the bank
+guide TELEPORT: Max cape: <col=bebebe>Black chinchompa</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target to 2335,3807,0; done STEP_CHANGES
+target done ITEM_GONE
+target done STEP_CHANGES
+target goal 3144,3772,0 r10; row Max cape: Other Teleports: Black chinchompa []; done STEP_CHANGES
+target goal 3215,3835,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12110
+route best 28t (rank 34): Master scroll book: Tai bwo wannai teleport → walk 23 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Tai bwo wannai teleport</col>
+guide ENTER: Pay to enter the Hardwood Grove
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2789,3066,0 r10; row Master scroll book: Tai bwo wannai teleport []; done STEP_CHANGES
+target to 2816,3083,0; way in 9038 Quick-Pay(100); done STEP_CHANGES
+target goal 2820,3078,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:12111
+route best 27t (rank 33): Master scroll book: Iorwerth camp teleport → walk 22 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Iorwerth camp teleport</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2194,3258,0 r10; row Master scroll book: Iorwerth camp teleport []; done STEP_CHANGES
+target goal 2180,3282,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:19813
+route best 23t: Max cape: POH Portals: Hosidius → walk 18
+guide TELEPORT: Max cape: <col=bebebe>Hosidius</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1744,3517,0 r10; row Max cape: POH Portals: Hosidius []; done STEP_CHANGES
+target goal 1773,3510,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:22000
+route best 44t: Max cape: Tele to POH → Mounted digsite pendant: 3. Lithkren → walk 25
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Mounted digsite pendant: <col=bebebe>Lithkren</col> - <col=40d0ff>3</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3549,10456,0 r10; row Mounted digsite pendant: 3. Lithkren [3: Lithkren]; done STEP_CHANGES
+target goal 3560,3987,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:23146
+route best 27t: Max cape: Tele to POH → House obelisk: Level 27 Wilderness → walk 9
+route note Wilderness target
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: House obelisk: <col=bebebe>Level 27 Wilderness</col> - <col=40d0ff>3</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3035,3732,0 r10; row House obelisk: Level 27 Wilderness [Set Destination, 3: Level 27 Wilderness]; done STEP_CHANGES
+target goal 3051,3736,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:23147
+route best 35t: Max cape: Tele to POH → Portal nexus: Weiss → walk 18
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Weiss</col> - <col=40d0ff>4</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2846,3938,0 r10; row Portal nexus: Weiss []; done STEP_CHANGES
+target goal 2872,3937,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:23148
+route best 17t: Enchanted lyre (i): Neitiznot → walk 12
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target goal 2316,3814,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:23770
+route best 13t: Max cape: POH Portals: Prifddinas → walk 8
+guide TELEPORT: Max cape: <col=bebebe>Prifddinas</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 3239,6076,0 r10; row Max cape: POH Portals: Prifddinas []; done STEP_CHANGES
+target goal 3246,6083,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:24253
+route best 57t: Max cape: Tele to POH → Portal nexus: Waterbirth Island → walk 4 → Boat: Rellekka → walk 4 → Boat: Island of Stone → walk 17
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Waterbirth Island</col> - <col=40d0ff>W</col>
+guide TELEPORT: Boat: <col=bebebe>Rellekka</col>
+guide TELEPORT: Boat: <col=bebebe>Island of Stone</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2546,3755,0 r10; row Portal nexus: Waterbirth Island []; done STEP_CHANGES
+target to 2544,3761,0; goal 2621,3683,0 r10; row Boat: Rellekka [Rellekka]; done STEP_CHANGES
+target to 2621,3690,0; goal 2472,3994,0 r10; row Boat: Island of Stone [Travel]; done STEP_CHANGES
+target goal 2484,4016,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:25498
+route best 124t (rank 126): Soul Wars Minigame Teleport → walk 101 {cooldown:888=1}
+guide TELEPORT: Minigame teleport: <col=bebebe>Soul Wars</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2210,2856,0 r10; row Soul Wars Minigame Teleport []; done STEP_CHANGES
+target goal 2094,2889,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:25499
+route best 49t: Max cape: Tele to POH → Fairy ring BJP: Islands: Isle of Souls → walk 30
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Isle of Souls</col> - <col=40d0ff>BJP</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2267,2976,0 r10; row Fairy ring BJP: Islands: Isle of Souls []; done STEP_CHANGES
+target goal 2318,2954,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:25787
+route best 73t (rank 76): Max cape: Crafting Guild → walk 4 → bank → Book of the dead: History and Hearsay → walk 53 {charge:25818=1} withdraw [25818]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Book of the dead: <col=bebebe>History and Hearsay</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [25818]; done STEP_CHANGES
+target goal 1478,3576,0 r10; row Book of the dead: History and Hearsay []; done STEP_CHANGES
+target goal 1451,3509,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:26944
+route best 29t (rank 32): Max cape: Crafting Guild → walk 4 → bank → Pharaoh's sceptre: Jaltevas → walk 9 {charge:26948=1} withdraw [26948]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Pharaoh's sceptre: <col=bebebe>Jaltevas</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [26948]; done STEP_CHANGES
+target goal 3313,2718,0 r10; row Pharaoh's sceptre: Jaltevas []; done STEP_CHANGES
+target goal 3318,2706,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:28912
+route best 54t: Perfected quetzal whistle(i): Quetzacalli Gorge → walk 41
+guide TELEPORT: Perfected quetzal whistle(i): <col=bebebe>Quetzacalli Gorge</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1510,3222,0 r10; row Perfected quetzal whistle(i): Quetzacalli Gorge []; done STEP_CHANGES
+target goal 1557,3183,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:29855
+route best 82t (rank 85): Pendant of ates: 2. Twilight Temple → walk 77 {charge:29893=1}
+guide TELEPORT: Pendant of ates: <col=bebebe>Twilight Temple</col> - <col=40d0ff>2</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1666,3223,0 r10; row Pendant of ates: 2. Twilight Temple []; done STEP_CHANGES
+target goal 1571,3245,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# coordinate:31271
+route best none
+route note Sail your boat there: an island west of the Kandarin coast
+
+# cryptic:'see you in your dreams' said the vegetable man.
+route best 24t (rank 26): Nightmare Zone Minigame Teleport → walk 1 {cooldown:888=1}
+guide TELEPORT: Minigame teleport: <col=bebebe>Nightmare Zone</col>
+guide WALK_TO_CLUE: Talk to Dominic Onion
+guide ACT: Talk to Dominic Onion
+target goal 2609,3114,0 r10; row Nightmare Zone Minigame Teleport []; done STEP_CHANGES
+target goal 2608,3116,0 r3; done STEP_CHANGES
+target npcs [1120]; npc names [dominic onion]; option Talk-to; done STEP_CHANGES
+
+# cryptic:a demon's best friend holds the next step of this clue.
+route best 28t (rank 34): Master scroll book: Key master teleport → walk 23 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Key master teleport</col>
+guide WALK_TO_CLUE: Kill a hellhound
+guide ACT: Kill a hellhound
+target goal 1310,1250,0 r10; row Master scroll book: Key master teleport []; done STEP_CHANGES
+target npcs [104, 105, 5862, 7256, 7877]; goal 2855,9844,0 r15; done STEP_CHANGES
+target npcs [104, 105, 5862, 7256, 7877]; option Attack; done STEP_CHANGES
+
+# cryptic:a guthixian ring lies between two peaks. search the stones and you'll find what you seek.
+route best 25t: Max cape: POH Portals: Taverley → walk 20
+guide TELEPORT: Max cape: <col=bebebe>Taverley</col>
+guide WALK_TO_CLUE: Search the stones
+guide ACT: Search the stones
+target goal 2894,3465,0 r10; row Max cape: POH Portals: Taverley []; done STEP_CHANGES
+target goal 2922,3484,0 r3; done STEP_CHANGES
+target objects [26633]; option Search; done STEP_CHANGES
+
+# cryptic:a reck you say; let's pray there aren't any ghosts.
+route best 14t: Achievement diary cape: B. Mikasi → walk 8
+guide TELEPORT: Achievement diary cape: <col=bebebe>Mikasi</col> - <col=40d0ff>B</col>
+guide WALK_TO_CLUE: Talk to Father Aereck
+guide ACT: Talk to Father Aereck
+target goal 3239,3220,0 r10; row Achievement diary cape: B. Mikasi []; done STEP_CHANGES
+target goal 3242,3207,0 r3; done STEP_CHANGES
+target npcs [2812]; npc names [father aereck]; option Talk-to; done STEP_CHANGES
+
+# cryptic:a ring of water surrounds 4 powerful rings, dig above the ladder located there.
+route best 118t: Max cape: Tele to POH → Portal nexus: Waterbirth Island → walk 101
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Waterbirth Island</col> - <col=40d0ff>W</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2546,3755,0 r10; row Portal nexus: Waterbirth Island []; done STEP_CHANGES
+target goal 1910,4367,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:banish a chilling spirit.
+route best 26t (rank 29): Pendant of ates: 2. Twilight Temple → walk 21 {charge:29893=1}
+guide TELEPORT: Pendant of ates: <col=bebebe>Twilight Temple</col> - <col=40d0ff>2</col>
+guide WALK_TO_CLUE: Kill a frost nagua
+guide ACT: Kill a frost nagua
+target goal 1666,3223,0 r10; row Pendant of ates: 2. Twilight Temple []; done STEP_CHANGES
+target npcs [13788]; goal 1627,9623,0 r15; done STEP_CHANGES
+target npcs [13788]; option Attack; done STEP_CHANGES
+
+# cryptic:crush the spirited earth.
+route best 49t (rank 52): Pendant of ates: 5. Kastori → walk 44 {charge:29893=1}
+guide TELEPORT: Pendant of ates: <col=bebebe>Kastori</col> - <col=40d0ff>5</col>
+guide WALK_TO_CLUE: Kill an earthen nagua
+guide ACT: Kill an earthen nagua
+target goal 1366,3086,0 r10; row Pendant of ates: 5. Kastori []; done STEP_CHANGES
+target npcs [14420, 14421]; goal 1307,9420,1 r15; done STEP_CHANGES
+target npcs [14420, 14421]; option Attack; done STEP_CHANGES
+
+# cryptic:desert insects is what i see. taking care of them was my responsibility. your solution is found by digging near me.
+route best 21t: walk 2 → bank → Desert amulet 4: Kalphite cave → walk 8 withdraw [13136]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Desert amulet 4: <col=bebebe>Kalphite cave</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 3162,3489,0; done STEP_CHANGES
+target bank items [13136]; done STEP_CHANGES
+target goal 3322,3122,0 r10; row Desert amulet 4: Kalphite cave []; done STEP_CHANGES
+target goal 3307,9505,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:dig under razorlor's toad batta.
+route best 96t: Morytania legs: Burgh de Rott → walk 91
+guide TELEPORT: Morytania legs: <col=bebebe>Burgh de Rott</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 3482,3230,0 r10; row Morytania legs: Burgh de Rott []; done STEP_CHANGES
+target goal 3139,4554,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:dig where the forces of zamorak and saradomin collide.
+route best 60t: walk 1 → bank → Achievement diary cape: E. Lesser Fanatic → walk 41 withdraw [19476, 952]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Lesser Fanatic</col> - <col=40d0ff>E</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 3162,3489,0; done STEP_CHANGES
+target bank items [19476, 952]; done STEP_CHANGES
+target goal 3121,3516,0 r10; row Achievement diary cape: E. Lesser Fanatic []; done STEP_CHANGES
+target goal 3049,4839,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:dobson is my last name, and with gardening i seek fame.
+route best 34t: Max cape: Tele to POH → Portal nexus: Ardougne → walk 17
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Ardougne</col> - <col=40d0ff>I</col>
+guide WALK_TO_CLUE: Talk to Horacio
+guide ACT: Talk to Horacio
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2662,3305,0 r10; row Portal nexus: Ardougne []; done STEP_CHANGES
+target goal 2635,3310,0 r3; done STEP_CHANGES
+target npcs [5315]; npc names [horacio]; option Talk-to; done STEP_CHANGES
+
+# cryptic:does one really need a fire to stay warm here?
+route best 76t: Max cape: Tele to POH → Mounted digsite pendant: 2. Fossil Island (left-click) → walk 6 → Mushtree: Verdant Valley → walk 46
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Mounted digsite pendant: <col=bebebe>Fossil Island</col> - <col=40d0ff>2</col>
+guide TELEPORT: Mushtree: <col=bebebe>Verdant Valley</col> - <col=40d0ff>2</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3763,3869,1 r10; row Mounted digsite pendant: 2. Fossil Island (left-click) [Fossil Island]; done STEP_CHANGES
+target to 3764,3879,1; goal 3760,3758,0 r10; row Mushtree: Verdant Valley [Use, Verdant Valley]; done STEP_CHANGES
+target goal 3816,3810,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:even the seers say this clue goes right over their heads.
+route best 39t: Max cape: Tele to POH → Portal nexus: Seers' Village → walk 23
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Seers' Village</col> - <col=40d0ff>H</col>
+guide WALK_TO_CLUE: Search the crate
+guide ACT: Search the crate
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2726,3487,0 r10; row Portal nexus: Seers' Village []; done STEP_CHANGES
+target goal 2707,3488,2 r3; done STEP_CHANGES
+target objects [14934]; option Search; done STEP_CHANGES
+
+# cryptic:ghostly bones.
+route best 46t: Achievement diary cape: A. Elise → walk 40
+guide TELEPORT: Achievement diary cape: <col=bebebe>Elise</col> - <col=40d0ff>A</col>
+guide WALK_TO_CLUE: Kill an Ankou
+guide ACT: Kill an Ankou
+target goal 1648,3665,0 r10; row Achievement diary cape: A. Elise []; done STEP_CHANGES
+target npcs [2514, 2515, 2516, 2517, 2518, 2519, 6608, 7257, 7296, 7864]; goal 1638,9993,0 r15; done STEP_CHANGES
+target npcs [2514, 2515, 2516, 2517, 2518, 2519, 6608, 7257, 7296, 7864]; option Attack; done STEP_CHANGES
+
+# cryptic:green is the colour of my death as the winter-guise, i swoop towards the ground.
+route best 28t: walk 21 → walk 7
+guide WALK: Walk to the slope down Trollweiss Mountain
+guide ACT: Equip the Sled
+guide ENTER: Slide down the slope
+guide WALK: Walk to the dig spot
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 2773,3836,0; goal 2773,3836,0 r3; way in 5015 Slide; done STEP_CHANGES
+target tab INVENTORY; act items [4084]; way in 5015 Slide; done WORN
+target to 2773,3836,0; way in 5015 Slide; done STEP_CHANGES
+target to 2790,3794,0; goal 2790,3794,0 r3; done STEP_CHANGES
+target goal 2780,3783,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:has no one told you it is rude to ask a lady her age?
+route best 24t: Max cape: Crafting Guild → walk 4 → bank → Eternal teleport crystal: Lletya → walk 4 withdraw [23946]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Eternal teleport crystal: <col=bebebe>Lletya</col>
+guide WALK_TO_CLUE: Talk to Mawrth
+guide ACT: Talk to Mawrth
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [23946]; done STEP_CHANGES
+target goal 2330,3171,0 r10; row Eternal teleport crystal: Lletya []; done STEP_CHANGES
+target goal 2333,3165,0 r3; done STEP_CHANGES
+target npcs [5300]; npc names [mawrth]; option Talk-to; done STEP_CHANGES
+
+# cryptic:his bark is worse than his bite.
+route best 32t: Achievement diary cape: C. Le-sabrè → walk 26
+guide TELEPORT: Achievement diary cape: <col=bebebe>Le-sabrè</col> - <col=40d0ff>C</col>
+guide WALK_TO_CLUE: Talk to Barker
+guide ACT: Talk to Barker
+target goal 3465,3478,0 r10; row Achievement diary cape: C. Le-sabrè []; done STEP_CHANGES
+target goal 3499,3503,0 r3; done STEP_CHANGES
+target npcs [6524]; npc names [barker]; option Talk-to; done STEP_CHANGES
+
+# cryptic:i am the one who watches the giants. the giants in turn watch me. i watch with two while they watch with one. come seek where i may be.
+route best 29t: Max cape: Warriors' Guild → walk 24
+guide TELEPORT: Max cape: <col=bebebe>Warriors' Guild</col>
+guide WALK_TO_CLUE: Talk to Kamfreena
+guide ACT: Talk to Kamfreena
+target goal 2865,3546,0 r10; row Max cape: Warriors' Guild []; done STEP_CHANGES
+target goal 2845,3539,2 r3; done STEP_CHANGES
+target npcs [2461]; npc names [kamfreena]; option Talk-to; done STEP_CHANGES
+
+# cryptic:i burn between heroes and legends.
+route best 31t: Max cape: Tele to POH → Portal nexus: Catherby → walk 14
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Catherby</col> - <col=40d0ff>2</col>
+guide WALK_TO_CLUE: Talk to Candle maker
+guide ACT: Talk to Candle maker
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2801,3449,0 r10; row Portal nexus: Catherby []; done STEP_CHANGES
+target goal 2799,3438,0 r3; done STEP_CHANGES
+target npcs [3199]; npc names [candle maker]; option Talk-to; done STEP_CHANGES
+
+# cryptic:i live in a deserted crack collecting soles.
+route best 50t (rank 56): Master scroll book: Nardah teleport → walk 36 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Nardah teleport</col>
+guide ENTER: Use a rope on the crevice
+guide WALK_TO_CLUE: Talk to Genie
+guide ACT: Talk to Genie
+target goal 3419,2917,0 r10; row Master scroll book: Nardah teleport []; done STEP_CHANGES
+target to 3375,2906,0; way in 10416 Climb-down; done STEP_CHANGES
+target goal 3371,9320,0 r15; done STEP_CHANGES
+target npcs [4738]; npc names [genie]; option Talk-to; done STEP_CHANGES
+
+# cryptic:in a while...
+route best 46t (rank 49): walk 3 → bank → Pharaoh's sceptre: Jaldraocht → walk 32 {charge:26948=1} withdraw [26948]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Pharaoh's sceptre: <col=bebebe>Jaldraocht</col>
+guide WALK_TO_CLUE: Kill a crocodile
+guide ACT: Kill a crocodile
+target to 2843,3543,0; done STEP_CHANGES
+target bank items [26948]; done STEP_CHANGES
+target goal 3232,2897,0 r10; row Pharaoh's sceptre: Jaldraocht []; done STEP_CHANGES
+target npcs [4184]; goal 3266,2887,0 r15; done STEP_CHANGES
+target npcs [4184]; option Attack; done STEP_CHANGES
+
+# cryptic:let's hope you don't meet a watery death when you encounter this fiend.
+route best 63t: Max cape: POH Portals: Prifddinas → walk 58
+guide TELEPORT: Max cape: <col=bebebe>Prifddinas</col>
+guide WALK_TO_CLUE: Kill a waterfiend
+guide ACT: Kill a waterfiend
+target goal 3239,6076,0 r10; row Max cape: POH Portals: Prifddinas []; done STEP_CHANGES
+target npcs [2916, 2917]; goal 3178,12469,0 r15; done STEP_CHANGES
+target npcs [2916, 2917]; option Attack; done STEP_CHANGES
+
+# cryptic:mix yellow with blue and add heat, make sure you bring protection.
+route best 45t: Max cape: Crafting Guild → walk 4 → bank → Mythical cape → walk 25 withdraw [24855]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Use Mythical cape
+guide WALK_TO_CLUE: Kill a green or brutal green dragon
+guide ACT: Kill a green or brutal green dragon
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [24855]; done STEP_CHANGES
+target goal 2457,2850,0 r10; row Mythical cape []; done STEP_CHANGES
+target npcs [13010, 13488, 260, 261, 262, 263, 264, 2918, 7868, 7869, 7870]; goal 1941,8993,1 r15; done STEP_CHANGES
+target npcs [13010, 13488, 260, 261, 262, 263, 264, 2918, 7868, 7869, 7870]; option Attack; done STEP_CHANGES
+
+# cryptic:more resources than i can handle, but in a very dangerous area. can't wait to strike gold!
+route best 73t: walk 4 → bank → Achievement diary cape: 1. Two-pints → walk 12 → Lever: Deserted Keep → walk 41 withdraw []
+route note Wilderness target
+guide BANK: Deposit in the bank:
+guide ACT: Deposit in the bank:
+guide WITHDRAW: Close the bank
+guide TELEPORT: Achievement diary cape: <col=bebebe>Two-pints</col> - <col=40d0ff>1</col>
+guide TELEPORT: Lever: <col=bebebe>Deserted Keep</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target to 2445,3425,1; done STEP_CHANGES
+target done ITEM_GONE
+target done STEP_CHANGES
+target goal 2574,3323,0 r10; row Achievement diary cape: 1. Two-pints []; done STEP_CHANGES
+target to 2561,3311,0; goal 3154,3924,0 r10; row Lever: Deserted Keep [Pull]; done STEP_CHANGES
+target goal 3183,3941,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:observing someone in a swamp, under the telescope lies treasure.
+route best 25t: Max cape: Tele to POH → Fairy ring DLR: Islands: Poison Waste → walk 6
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Poison Waste</col> - <col=40d0ff>DLR</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2213,3099,0 r10; row Fairy ring DLR: Islands: Poison Waste []; done STEP_CHANGES
+target goal 2221,3091,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:reflection is the weakness for these eyes of evil.
+route best 78t: Max cape: Crafting Guild → walk 4 → bank → Slayer ring: Fremennik → walk 58 withdraw [4156]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Slayer ring: <col=bebebe>Fremennik</col>
+guide ACT: Equip:
+guide WALK_TO_CLUE: Kill a basilisk
+guide ACT: Kill a basilisk
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [4156]; done STEP_CHANGES
+target goal 2802,9999,0 r10; row Slayer ring: Fremennik []; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target npcs [417, 418, 9282, 9283, 9284, 9285, 9286, 9287, 9288, 9293, 9294, 9295, 9296, 9297]; goal 2740,10008,0 r15; done STEP_CHANGES
+target npcs [417, 418, 9282, 9283, 9284, 9285, 9286, 9287, 9288, 9293, 9294, 9295, 9296, 9297]; option Attack; done STEP_CHANGES
+
+# cryptic:right on the blessed border, cursed by the evil ones. on the spot inaccessible by both; i will be waiting. the bugs' imminent possession holds the answer.
+route best 19t: Max cape: Tele to POH → Fairy ring BIP: Islands: River Salve
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>River Salve</col> - <col=40d0ff>BIP</col>
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3410,3324,0 r10; row Fairy ring BIP: Islands: River Salve []; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:scattered coins and gems fill the floor. the chest you seek is in the north east.
+route best 70t (rank 71): Max cape: Crafting Guild → walk 4 → bank → Burning amulet: Lava Maze → walk 27 → Lever: King Black Dragon Lair → walk 9 → walk 8 {charge:21173=1} withdraw [21173]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Deposit in the bank:
+guide ACT: Deposit in the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Burning amulet: <col=bebebe>Lava Maze</col>
+guide TELEPORT: Lever: <col=bebebe>King Black Dragon Lair</col>
+guide WALK: Kill the King Black Dragon to get a key
+guide ACT: Kill the King Black Dragon to get a key
+guide WALK_TO_CLUE: Search the closed chest
+guide ACT: Search the closed chest
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target done ITEM_GONE
+target bank items [21173]; done STEP_CHANGES
+target goal 3028,3842,0 r10; row Burning amulet: Lava Maze []; done STEP_CHANGES
+target to 3067,10253,0; goal 2271,4680,0 r10; row Lever: King Black Dragon Lair [Pull]; done STEP_CHANGES
+target npcs [239]; option Attack; to 2273,4695,0; goal 2273,4695,0 r15; done STEP_CHANGES
+target npcs [239]; option Attack; stage KEY at 1; done STEP_CHANGES
+target goal 2288,4702,0 r3; done STEP_CHANGES
+target objects [375]; option Search; done STEP_CHANGES
+
+# cryptic:show this to sherlock.
+route best 20t: walk 2 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [13140]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target to 3162,3489,0; done STEP_CHANGES
+target bank items [13140]; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
+
+# cryptic:speak to a wyse man.
+route best 34t: Max cape: Tele to POH → Jewellery box: M. Falador Park → walk 18
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Falador Park</col> - <col=40d0ff>M</col>
+guide WALK_TO_CLUE: Talk to Wyson the gardener
+guide ACT: Talk to Wyson the gardener
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2995,3375,0 r10; row Jewellery box: M. Falador Park [Falador Park]; done STEP_CHANGES
+target goal 3026,3378,0 r3; done STEP_CHANGES
+target npcs [5422]; npc names [wyson the gardener]; option Talk-to; done STEP_CHANGES
+
+# cryptic:surround my bones in fire, ontop the wooden pyre. finally lay me to rest, before my one last test.
+route best 178t (rank 183): Barbarian Assault Minigame Teleport → walk 3 → bank → walk 81 → Barbarian tablet → walk 54 {cooldown:888=1, item:24955=1} withdraw [24955, 590, 13241, 19669]
+guide TELEPORT: Minigame teleport: <col=bebebe>Barbarian Assault</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide EXIT: Dive in the whirlpool
+guide WALK: Kill a confused or lost barbarian
+guide ACT: Kill a confused or lost barbarian
+guide TELEPORT: Break: <col=bebebe>Barbarian teleport tab</col>
+guide WALK_TO_CLUE: Construct a pyre ship
+guide ACT: Construct a pyre ship
+guide ACT: Kill the ferocious barbarian spirit
+target goal 2531,3577,0 r10; row Barbarian Assault Minigame Teleport []; done STEP_CHANGES
+target to 2536,3573,0; done STEP_CHANGES
+target bank items [13241, 19669, 24955, 590]; done STEP_CHANGES
+target to 2511,3516,0; goal 1768,5366,1 r10; done STEP_CHANGES
+target npcs [2920, 2921]; option Attack; to 1761,5322,0; goal 1761,5322,0 r15; done STEP_CHANGES
+target npcs [2920, 2921]; option Attack; stage KEY at 1; done STEP_CHANGES
+target goal 2543,3569,0 r10; row Barbarian tablet []; done STEP_CHANGES
+target npcs [5566]; goal 2505,3488,0 r3; done STEP_CHANGES
+target objects [25286]; option Construct; act items [11337]; done ITEMS_GONE
+target npcs [5566]; option Attack; done STEP_CHANGES
+
+# cryptic:the beasts retreat, for their queen is gone; the song of this town still plays on. dig near the birthplace of a blade, be careful not to melt your spade.
+route best 26t: Max cape: Crafting Guild → walk 4 → bank → Western banner 4: Teleport → walk 6 withdraw [13144]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Western banner 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13144]; done STEP_CHANGES
+target goal 2332,3681,0 r10; row Western banner 4: Teleport []; done STEP_CHANGES
+target goal 2342,3677,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:three rule below and three sit at top. come dig at my entrance.
+route best 48t: Enchanted lyre (i): Waterbirth Island → walk 43
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Waterbirth Island</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2551,3755,0 r10; row Enchanted lyre (i): Waterbirth Island []; done STEP_CHANGES
+target goal 2523,3739,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:varrock is where i reside, not the land of the dead, but i am so old, i should be there instead. let's hope your reward is as good as it says, just 1 gold one and you can have it read.
+route best 20t: Achievement diary cape: D. Toby → walk 14
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK_TO_CLUE: Talk to Aris
+guide ACT: Talk to Aris
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target goal 3203,3424,0 r3; done STEP_CHANGES
+target npcs [11868]; npc names [aris]; option Talk-to; done STEP_CHANGES
+
+# cryptic:w marks the spot.
+route best 6t: Max cape: Warriors' Guild → walk 1
+guide TELEPORT: Max cape: <col=bebebe>Warriors' Guild</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2865,3546,0 r10; row Max cape: Warriors' Guild []; done STEP_CHANGES
+target goal 2867,3546,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# cryptic:with a name like that, you'd expect a little more than just a few scimitars.
+route best 44t: Max cape: Tele to POH → Portal nexus: Marim → walk 27
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Marim</col> - <col=40d0ff>L</col>
+guide WALK_TO_CLUE: Talk to Daga
+guide ACT: Talk to Daga
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2797,2798,1 r10; row Portal nexus: Marim []; done STEP_CHANGES
+target goal 2759,2775,0 r3; done STEP_CHANGES
+target npcs [5250]; npc names [daga]; option Talk-to; done STEP_CHANGES
+
+# cryptic:with drinks and dwarves i make my way, upon my head a glass will stay.
+route best 92t: Max cape: Other Teleports: Hunter Guild → walk 16 → Quetzal: Cam Torum → walk 63
+guide TELEPORT: Max cape: <col=bebebe>Hunter Guild</col>
+guide TELEPORT: Quetzal: <col=bebebe>Cam Torum</col>
+guide WALK_TO_CLUE: Talk to Funbo
+guide ACT: Talk to Funbo
+target goal 1558,3046,0 r10; row Max cape: Other Teleports: Hunter Guild []; done STEP_CHANGES
+target to 1585,3053,0; goal 1446,3108,0 r10; row Quetzal: Cam Torum [Travel]; done STEP_CHANGES
+target goal 1432,9584,1 r3; done STEP_CHANGES
+target npcs [13087]; npc names [funbo]; option Talk-to; done STEP_CHANGES
+
+# cryptic:you might have to turn over a few stones to progress.
+route best 44t: Max cape: Tele to POH → Fairy ring DKS: Fremennik Province: Polar Hunter area → walk 25
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Polar Hunter area</col> - <col=40d0ff>DKS</col>
+guide WALK_TO_CLUE: Kill a rock crab
+guide ACT: Kill a rock crab
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2744,3719,0 r10; row Fairy ring DKS: Fremennik Province: Polar Hunter area []; done STEP_CHANGES
+target npcs [100, 102]; goal 2700,3722,0 r15; done STEP_CHANGES
+target npcs [100, 102]; option Attack; done STEP_CHANGES
+
+# cryptic:you must be 100 to play with me.
+route best 28t (rank 34): Master scroll book: Pest control teleport → walk 23 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Pest control teleport</col>
+guide WALK_TO_CLUE: Talk to Squire (Veteran)
+guide ACT: Talk to Squire (Veteran)
+target goal 2658,2659,0 r10; row Master scroll book: Pest control teleport []; done STEP_CHANGES
+target goal 2638,2656,0 r3; done STEP_CHANGES
+target npcs [1773]; npc names [squire]; option Talk-to; done STEP_CHANGES
+
+# cryptic:you were 3 and i was the 6th. come speak to me.
+route best 47t (rank 50): Max cape: Crafting Guild → walk 4 → bank → Giantsoul amulet: 1. Bryophyta → walk 27 {charge:30638=1} withdraw [30638]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Giantsoul amulet: <col=bebebe>Bryophyta</col> - <col=40d0ff>1</col>
+guide WALK_TO_CLUE: Talk to Vannaka
+guide ACT: Talk to Vannaka
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [30638]; done STEP_CHANGES
+target goal 3174,9898,0 r10; row Giantsoul amulet: 1. Bryophyta []; done STEP_CHANGES
+target goal 3146,9913,0 r3; done STEP_CHANGES
+target npcs [403]; npc names [vannaka]; option Talk-to; done STEP_CHANGES
+
+# cryptic:you will have to fly high where a sword cannot help you.
+route best 34t: walk 1 → bank → Ghommal's hilt: Trollheim → walk 22 withdraw [25932]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Ghommal's hilt: <col=bebebe>Trollheim</col>
+guide WALK_TO_CLUE: Kill an Aviansie
+guide ACT: Kill an Aviansie
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [25932]; done STEP_CHANGES
+target goal 2899,3709,0 r10; row Ghommal's hilt: Trollheim []; done STEP_CHANGES
+target npcs [3169, 3170, 3171, 3172, 3173, 3174, 3175, 3176, 3177, 3178, 3179, 3180, 3181, 3182, 3183]; goal 2882,5311,2 r15; done STEP_CHANGES
+target npcs [3169, 3170, 3171, 3172, 3173, 3174, 3175, 3176, 3177, 3178, 3179, 3180, 3181, 3182, 3183]; option Attack; done STEP_CHANGES
+
+# cryptic:you'll get licked.
+route best 34t: walk 5 → Achievement diary cape: A. Elise → walk 23
+guide EXIT: Climb the anchor
+guide TELEPORT: Achievement diary cape: <col=bebebe>Elise</col> - <col=40d0ff>A</col>
+guide ACT: Equip:
+guide WALK_TO_CLUE: Kill a Bloodveld
+guide ACT: Kill a Bloodveld
+target to 2963,9478,1; goal 2664,3160,0 r10; done STEP_CHANGES
+target goal 1648,3665,0 r10; row Achievement diary cape: A. Elise []; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target npcs [3138, 484, 485, 486, 487, 7276, 9610, 9611]; goal 1672,10071,0 r15; done STEP_CHANGES
+target npcs [3138, 484, 485, 486, 487, 7276, 9610, 9611]; option Attack; done STEP_CHANGES
+
+# cryptic:you'll have to plug your nose if you use this source of herbs.
+route best 17t: walk 17
+guide ACT: Equip:
+guide WALK_TO_CLUE: Kill an Aberrant or Deviant spectre
+guide ACT: Kill an Aberrant or Deviant spectre
+target tab INVENTORY; done WORN
+target npcs [2, 3, 4, 5, 6, 7, 7279, 7402, 7403]; goal 1621,10004,0 r15; done STEP_CHANGES
+target npcs [2, 3, 4, 5, 6, 7, 7279, 7402, 7403]; option Attack; done STEP_CHANGES
+
+# emote:12073
+route best 40t: Max cape: Tele to POH → Portal nexus: West Ardougne → walk 23
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>West Ardougne</col> - <col=40d0ff>S</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Spin
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2500,3290,0 r10; row Portal nexus: West Ardougne []; done STEP_CHANGES
+target to 2527,3294,0; goal 2527,3294,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2530,3290,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12074
+route best 46t: Enchanted lyre (i): Neitiznot → walk 41
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Jump for Joy
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target to 2374,3847,0; goal 2374,3847,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2375,3850,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12075
+route best 90t (rank 96): Enchanted lyre (i): Neitiznot → walk 4 → bank → Master scroll book: Revenant cave teleport: Northern entrance → walk 66 {charge:21389=1} withdraw []
+route note Wilderness target
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide ACT: Take out of the master scroll book:
+guide BANK: Deposit in the bank:
+guide ACT: Deposit in the bank:
+guide WITHDRAW: Close the bank
+guide TELEPORT: Use: <col=bebebe>Revenant cave teleport scroll</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Blow Kiss
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target row Master scroll book: Revenant cave teleport: Northern entrance []; done ITEM_CARRIED
+target to 2335,3807,0; done STEP_CHANGES
+target done ITEM_GONE
+target done STEP_CHANGES
+target goal 3128,3832,0 r10; row Master scroll book: Revenant cave teleport: Northern entrance []; done STEP_CHANGES
+target to 3069,3862,0; goal 3069,3862,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3069,3861,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12076
+route best 85t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Fishing Teleports: Fishing Guild → walk 65 withdraw [28329]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Max cape: <col=bebebe>Fishing Guild</col>
+guide ACT: Equip the Ring of visibility (or ring of shadows)
+guide WALK: Climb down the Shadow Dungeon ladder
+guide ENTER: Climb down the Shadow Dungeon ladder
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Cheer
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [28329]; done STEP_CHANGES
+target goal 2604,3401,0 r10; row Max cape: Fishing Teleports: Fishing Guild []; done STEP_CHANGES
+target tab INVENTORY; act items [28327, 28329, 4657]; way in 6560 Climb-down; done WORN
+target to 2547,3422,0; goal 2547,3422,0 r3; way in 6560 Climb-down; done STEP_CHANGES
+target to 2547,3422,0; way in 6560 Climb-down; done STEP_CHANGES
+target to 2629,5070,0; goal 2629,5070,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2629,5071,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12077
+route best 57t: walk 34 → Lever: Ardougne → Max cape: Warriors' Guild → walk 14
+guide TELEPORT: Lever: <col=bebebe>Ardougne</col>
+guide TELEPORT: Max cape: <col=bebebe>Warriors' Guild</col>
+guide WALK: Walk to the STASH unit
+guide ACT: Take off your head, cape, amulet, body, shield, legs, gloves, boots, ring and ammo
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Salute
+guide ACT: Take off your head, cape, amulet, body, shield, legs, gloves, boots, ring and ammo
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 3153,3923,0; goal 2562,3311,0 r10; row Lever: Ardougne [Ardougne]; done STEP_CHANGES
+target goal 2865,3546,0 r10; row Max cape: Warriors' Guild []; done STEP_CHANGES
+target to 2844,3537,0; goal 2844,3537,0 r3; done STEP_CHANGES
+target tab EQUIPMENT; done SLOTS_EMPTY
+target done STASH_WITHDRAWN
+target goal 2844,3542,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab EQUIPMENT; done SLOTS_EMPTY
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12078
+route best 74t: walk 43 → Lever: Ardougne → Max cape: Tele to POH → Jewellery box: C. Monastery → walk 10
+guide TELEPORT: Lever: <col=bebebe>Ardougne</col>
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Monastery</col> - <col=40d0ff>C</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Bow
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 3153,3923,0; goal 2562,3311,0 r10; row Lever: Ardougne [Ardougne]; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3052,3490,0 r10; row Jewellery box: C. Monastery [Monastery]; done STEP_CHANGES
+target to 3056,3482,0; goal 3056,3482,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3056,3484,1 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12079
+route best 57t: Max cape: Tele to POH → Fairy ring BLR: Kandarin: Legends' Guild → walk 28 → Boat: Fishing Platform
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Legends' Guild</col> - <col=40d0ff>BLR</col>
+guide TELEPORT: Boat: <col=bebebe>Fishing Platform</col>
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Dance
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2740,3351,0 r10; row Fairy ring BLR: Kandarin: Legends' Guild []; done STEP_CHANGES
+target to 2720,3301,0; goal 2782,3273,0 r10; row Boat: Fishing Platform [Travel]; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2782,3273,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12080
+route best 26t: Slayer ring: Slayer Tower → walk 21
+guide TELEPORT: Slayer ring: <col=bebebe>Slayer Tower</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Headbang
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 3421,3537,0 r10; row Slayer ring: Slayer Tower []; done STEP_CHANGES
+target to 3423,3534,2; goal 3423,3534,2 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3421,3537,2 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12081
+route best 19t: Max cape: Tele to POH → Portal nexus: Trollheim → walk 2
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Trollheim</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Yawn
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2890,3679,0 r10; row Portal nexus: Trollheim []; done STEP_CHANGES
+target to 2886,3676,0; goal 2886,3676,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2887,3676,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12082
+route best 51t: Max cape: POH Portals: Taverley → walk 46
+guide TELEPORT: Max cape: <col=bebebe>Taverley</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Laugh
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2894,3465,0 r10; row Max cape: POH Portals: Taverley []; done STEP_CHANGES
+target to 2916,9891,0; goal 2916,9891,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2920,9893,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12083
+route best 45t: Max cape: Fishing Teleports: Otto's Grotto → walk 40
+guide TELEPORT: Max cape: <col=bebebe>Otto's Grotto</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Jump for Joy
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2504,3484,0 r10; row Max cape: Fishing Teleports: Otto's Grotto []; done STEP_CHANGES
+target to 1764,5367,1; goal 1764,5367,1 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 1768,5366,1 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:19787
+route best 5t: walk 5
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Panic
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 2782,3787,0; goal 2782,3787,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2776,3781,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:19788
+route best 50t (rank 53): Book of the dead: History and Hearsay → walk 45 {charge:25818=1}
+guide TELEPORT: Book of the dead: <col=bebebe>History and Hearsay</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Shrug
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1478,3576,0 r10; row Book of the dead: History and Hearsay []; done STEP_CHANGES
+target to 1488,3637,0; goal 1488,3637,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 1487,3635,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:19789
+route best 35t: Max cape: Tele to POH → Fairy ring BLR: Kandarin: Legends' Guild → walk 22
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Legends' Guild</col> - <col=40d0ff>BLR</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Bow
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2740,3351,0 r10; row Fairy ring BLR: Kandarin: Legends' Guild []; done STEP_CHANGES
+target to 2727,3371,0; goal 2727,3371,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2728,3377,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:19790
+route best 20t: Max cape: Tele to POH → Portal nexus: Ardougne → walk 3
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Ardougne</col> - <col=40d0ff>I</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Laugh
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2662,3305,0 r10; row Portal nexus: Ardougne []; done STEP_CHANGES
+target to 2672,3302,0; goal 2672,3302,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2666,3304,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:19791
+route best 46t: Max cape: POH Portals: Yanille → walk 41
+guide TELEPORT: Max cape: <col=bebebe>Yanille</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Headbang
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2544,3095,0 r10; row Max cape: POH Portals: Yanille []; done STEP_CHANGES
+target to 2571,3150,0; goal 2571,3150,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2568,3149,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:25786
+route best 43t: Max cape: POH Portals: Hosidius → walk 38
+guide TELEPORT: Max cape: <col=bebebe>Hosidius</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Salute
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1744,3517,0 r10; row Max cape: POH Portals: Hosidius []; done STEP_CHANGES
+target to 1712,3470,0; goal 1712,3470,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 1714,3467,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:28910
+route best 60t (rank 62): Enchanted lyre (i): Neitiznot → walk 4 → bank → Civitas illa Fortis Teleport → walk 36 {item:557=1, item:554=1, item:563=2} withdraw [557, 554, 563, 28939]
+guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Cast: <col=bebebe>Civitas illa Fortis</col>
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Bow
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
+target to 2335,3807,0; done STEP_CHANGES
+target bank items [28939, 554, 557, 563]; done STEP_CHANGES
+target goal 1681,3133,0 r10; row Civitas illa Fortis Teleport []; done STEP_CHANGES
+target goal 1699,3087,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:31269
+route best none
+route needs Required but not found:
+route needs - Crab helmet
+route needs - Crab claw
+
+# map:12130
+route best 64t: Max cape: Tele to POH → Fairy ring CIQ: Kandarin: North-west of Yanille → walk 45
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>North-west of Yanille</col> - <col=40d0ff>CIQ</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2528,3127,0 r10; row Fairy ring CIQ: Kandarin: North-west of Yanille []; done STEP_CHANGES
+target goal 2449,3130,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# map:19782
+route best 86t (rank 87): Fishing Trawler Minigame Teleport → walk 4 → bank → walk 49 {cooldown:888=1} withdraw [32386]
+guide TELEPORT: Minigame teleport: <col=bebebe>Fishing Trawler</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: Equip the Fishbowl helmet and Diving apparatus
+guide WALK: Talk to Murphy
+guide ENTER: Talk to Murphy
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2658,3157,0 r10; row Fishing Trawler Minigame Teleport []; done STEP_CHANGES
+target to 2661,3162,0; done STEP_CHANGES
+target bank items [32386]; done STEP_CHANGES
+target tab INVENTORY; act items [21723, 32386, 7534, 7535]; way in 5607 Talk-to; done WORN
+target to 2664,3160,0; goal 2664,3160,0 r3; way in 5607 Talk-to; done STEP_CHANGES
+target to 2664,3160,0; way in 5607 Talk-to; done STEP_CHANGES
+target goal 2953,9523,1 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# map:19783
+route best 9t (rank 15): Master scroll book: Zul-andra teleport → walk 4 {charge:21389=1}
+guide TELEPORT: Master scroll book: <col=bebebe>Zul-andra teleport</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2196,3056,0 r10; row Master scroll book: Zul-andra teleport []; done STEP_CHANGES
+target goal 2202,3062,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# map:19784
+route best 59t: Achievement diary cape: E. Lesser Fanatic → walk 53
+guide TELEPORT: Achievement diary cape: <col=bebebe>Lesser Fanatic</col> - <col=40d0ff>E</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 3121,3516,0 r10; row Achievement diary cape: E. Lesser Fanatic []; done STEP_CHANGES
+target goal 1815,3852,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# map:19785
+route best 52t: Max cape: Crafting Guild → walk 4 → bank → Morytania legs: Burgh de Rott → walk 32 withdraw [13115]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Morytania legs: <col=bebebe>Burgh de Rott</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13115]; done STEP_CHANGES
+target goal 3482,3230,0 r10; row Morytania legs: Burgh de Rott []; done STEP_CHANGES
+target goal 3538,3208,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# map:19786
+route best 62t: Max cape: Tele to POH → Portal nexus: Ape Atoll Dungeon → walk 45
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Ape Atoll Dungeon</col> - <col=40d0ff>U</col>
+guide WALK_TO_CLUE: Search the crate
+guide ACT: Search the crate
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2771,9102,0 r10; row Portal nexus: Ape Atoll Dungeon []; done STEP_CHANGES
+target goal 2703,2716,0 r3; done STEP_CHANGES
+target objects [6616]; option Search; done STEP_CHANGES
+
+# music:24773
+route best 21t: Max cape: Tele to POH → Jewellery box: M. Falador Park → walk 5
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Falador Park</col> - <col=40d0ff>M</col>
+guide WALK_TO_CLUE: Play Lament for the Hallowed
+guide ACT: Play Lament for the Hallowed
+guide ACT: Talk to Cecilia
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2995,3375,0 r10; row Jewellery box: M. Falador Park [Falador Park]; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; track Lament for the Hallowed; done TRACK_PLAYING
+target npc names [cecilia]; option Talk-to; done STEP_CHANGES
+
+# music:26943
+route best 69t: walk south 43 → Slayer ring: Stronghold → Max cape: Tele to POH → Jewellery box: M. Falador Park → walk 5
+guide WILDERNESS_EXIT: Walk south out of deep Wilderness
+guide TELEPORT: Slayer ring: <col=bebebe>Stronghold</col>
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Falador Park</col> - <col=40d0ff>M</col>
+guide WALK_TO_CLUE: Play The Pharaoh
+guide ACT: Play The Pharaoh
+guide ACT: Talk to Cecilia
+target to 3215,3759,0; goal 3215,3759,0 r0; done STEP_CHANGES
+target goal 2431,3422,0 r10; row Slayer ring: Stronghold []; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2995,3375,0 r10; row Jewellery box: M. Falador Park [Falador Park]; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; track The Pharaoh; done TRACK_PLAYING
+target npc names [cecilia]; option Talk-to; done STEP_CHANGES
+
+# skill:SHERLOCK:activate the chivalry prayer.
+route best 2t: walk 2
+guide ACT: Activate the chivalry prayer
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target stage TASK at 0; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:burn a yew log.
+route best 25t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [590, 1515]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: Burn a yew log
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [1515, 590]; done STEP_CHANGES
+target stage TASK at 0; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:catch a black warlock.
+route best 16t (rank 19): Max cape: Other Teleports: Feldip Hills → walk 3 → Kandarin headgear 4: Teleport → walk 3 {daily:4819=1}
+guide TELEPORT: Max cape: <col=bebebe>Feldip Hills</col>
+guide WALK: Catch a black warlock
+guide ACT: Catch a black warlock
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2556,2917,0 r10; row Max cape: Other Teleports: Feldip Hills []; done STEP_CHANGES
+target npcs [5553]; option Catch; to 2551,2915,0; goal 2551,2915,0 r3; done STEP_CHANGES
+target npcs [5553]; option Catch; stage TASK at 4; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:catch a mottled eel with aerial fishing in lake molch.
+route best 71t: Max cape: Tele to POH → Fairy ring DJR: Great Kourend: Chasm of Fire → walk 39 → Boat: Molch Island → Kandarin headgear 4: Teleport → walk 3
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Chasm of Fire</col> - <col=40d0ff>DJR</col>
+guide TELEPORT: Boat: <col=bebebe>Molch Island</col>
+guide ACT: Take off your weapon, shield and gloves
+guide ACT: Get a bird from Alry the Angler
+guide ACT: Pick up king worms
+guide ACT: Catch a mottled eel with aerial fishing
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 1455,3658,0 r10; row Fairy ring DJR: Great Kourend: Chasm of Fire []; done STEP_CHANGES
+target to 1408,3612,0; goal 1369,3639,0 r10; row Boat: Molch Island [Board, Molch Island]; done STEP_CHANGES
+target tab EQUIPMENT; done SLOTS_EMPTY
+target npcs [8521]; option Get bird; held when done [22816, 22817]; done ITEM_HELD
+target held when done [11334, 2162]; done ITEM_HELD
+target npcs [8523]; option Catch; stage TASK at 1; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:catch a raw shark.
+route best 10t: walk 2 → Kandarin headgear 4: Teleport → walk 3
+guide WALK: Catch a raw shark
+guide ACT: Catch a raw shark
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target npcs [10514, 12775, 12776, 14037, 14523, 15067, 15068, 15069, 15077, 15080, 15082, 15083, 15087, 1511, 1520, 3419, 3915, 4476, 4477, 5233, 5234, 5821, 7200, 7461, 7466, 8525, 8526, 8527, 9171, 9172]; option Harpoon; to 2602,3415,0; goal 2602,3415,0 r3; done STEP_CHANGES
+target npcs [10514, 12775, 12776, 14037, 14523, 15067, 15068, 15069, 15077, 15080, 15082, 15083, 15087, 1511, 1520, 3419, 3915, 4476, 4477, 5233, 5234, 5821, 7200, 7461, 7466, 8525, 8526, 8527, 9171, 9172]; option Harpoon; stage TASK at 8; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:catch a red chinchompa.
+route best 39t (rank 42): Max cape: Crafting Guild → walk 4 → bank → Max cape: Other Teleports: Feldip Hills → walk 9 → Kandarin headgear 4: Teleport → walk 3 {daily:4819=1} withdraw [13140, 10008]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Max cape: <col=bebebe>Feldip Hills</col>
+guide WALK: Catch a red chinchompa
+guide ACT: Catch a red chinchompa
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [10008, 13140]; done STEP_CHANGES
+target goal 2556,2917,0 r10; row Max cape: Other Teleports: Feldip Hills []; done STEP_CHANGES
+target npcs [2911]; to 2557,2932,0; goal 2557,2932,0 r3; done STEP_CHANGES
+target npcs [2911]; stage TASK at 3; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:complete a lap of ape atoll agility course.
+route best 79t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Marim → walk 39 → Kandarin headgear 4: Teleport → walk 3 withdraw [19525]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Marim</col> - <col=40d0ff>L</col>
+guide ACT: Equip:
+guide WALK: Complete a lap of the Ape Atoll Agility Course
+guide ACT: Complete a lap of the Ape Atoll Agility Course
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [19525]; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2797,2798,1 r10; row Portal nexus: Marim []; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target objects [15412]; option Jump-to; to 2754,2742,0; goal 2754,2742,0 r3; done STEP_CHANGES
+target objects [15412]; option Jump-to; stage TASK at 1; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:cook a swordfish
+route best 34t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: G. Twiggy O'Korn → walk 5 → Kandarin headgear 4: Teleport → walk 3 withdraw [371]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
+guide WALK: Cook a swordfish
+guide ACT: Cook a swordfish
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [371]; done STEP_CHANGES
+target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
+target objects [10377, 114, 21302, 43475]; option Cook; to 3096,3237,0; goal 3096,3237,0 r3; done STEP_CHANGES
+target objects [10377, 114, 21302, 43475]; option Cook; stage TASK at 8; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:craft a green dragonhide body.
+route best 25t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [1745, 29920]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: Craft a green dragonhide body
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [1745, 29920]; done STEP_CHANGES
+target stage TASK at 0; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:craft a nature rune.
+route best 42t: Achievement diary cape: 7. Kaleb Paramaya → walk 28 → Kandarin headgear 4: Teleport → walk 3
+guide TELEPORT: Achievement diary cape: <col=bebebe>Kaleb Paramaya</col> - <col=40d0ff>7</col>
+guide ACT: Equip the Nature talisman or tiara (or a catalytic one, Runecraft or Max cape)
+guide WALK: Enter the Nature Altar's ruins
+guide ENTER: Enter the Nature Altar's ruins
+guide WALK: Craft a nature rune
+guide ACT: Craft a nature rune
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2860,2995,1 r10; row Achievement diary cape: 7. Kaleb Paramaya []; done STEP_CHANGES
+target tab INVENTORY; act items [13280, 13342, 1462, 26798, 26801, 5541, 9765, 9766]; way in 34821 Enter; done WORN
+target to 2868,3016,0; goal 2868,3016,0 r3; way in 34821 Enter; done STEP_CHANGES
+target to 2868,3016,0; way in 34821 Enter; done STEP_CHANGES
+target objects [34768]; option Craft-rune; to 2399,4840,0; goal 2399,4840,0 r3; done STEP_CHANGES
+target objects [34768]; option Craft-rune; stage TASK at 1; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:craft multiple cosmic runes from a single essence.
+route best 79t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: E. Lesser Fanatic → walk 44 → Kandarin headgear 4: Teleport → walk 3 withdraw [19476, 7936]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Lesser Fanatic</col> - <col=40d0ff>E</col>
+guide WALK: Craft multiple cosmic runes from a single essence
+guide ACT: Craft multiple cosmic runes from a single essence
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [19476, 7936]; done STEP_CHANGES
+target goal 3121,3516,0 r10; row Achievement diary cape: E. Lesser Fanatic []; done STEP_CHANGES
+target objects [34766]; option Craft-rune; to 2141,4832,0; goal 2141,4832,0 r3; done STEP_CHANGES
+target objects [34766]; option Craft-rune; stage TASK at 1; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:create a super defence potion.
+route best 31t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [215, 227, 239]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: Create a super defence potion
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [215, 227, 239]; done STEP_CHANGES
+target stage TASK at 0; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:cut a yew log.
+route best 42t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: A. Elise → walk 5 → Kandarin headgear 4: Teleport → walk 3 withdraw [13069, 13140, 13241]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Elise</col> - <col=40d0ff>A</col>
+guide WALK: Cut a yew log
+guide ACT: Cut a yew log
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13069, 13140, 13241]; done STEP_CHANGES
+target goal 1648,3665,0 r10; row Achievement diary cape: A. Elise []; done STEP_CHANGES
+target objects [10822, 10823, 36683, 40756, 42391, 57790]; option Chop down; to 1642,3662,0; goal 1642,3662,0 r3; done STEP_CHANGES
+target objects [10822, 10823, 36683, 40756, 42391, 57790]; option Chop down; stage TASK at 13; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:enchant a piece of dragonstone jewellery.
+route best 31t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [13140, 3054, 4695, 11115, 30843]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: Enchant a piece of dragonstone jewellery
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [11115, 13140, 3054, 30843, 4695]; done STEP_CHANGES
+target stage TASK at 0; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:equip a dragon scimitar.
+route best 69t: walk 39 → Lever: Ardougne → Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [13140, 4587]
+guide TELEPORT: Lever: <col=bebebe>Ardougne</col>
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: Equip a dragon scimitar
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target to 3153,3923,0; goal 2562,3311,0 r10; row Lever: Ardougne [Ardougne]; done STEP_CHANGES
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13140, 4587]; done STEP_CHANGES
+target stage TASK at 0; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:fix a magical lamp in dorgesh-kaan.
+route best 55t (rank 58): Max cape: Crafting Guild → walk 4 → bank → Dorgesh-kaan sphere → walk 27 → Kandarin headgear 4: Teleport → walk 3 {item:10972=1} withdraw [10972]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Use Dorgesh-kaan sphere
+guide WALK: Fix a magical lamp
+guide ACT: Fix a magical lamp
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [10972]; done STEP_CHANGES
+target goal 2703,5256,0 r120; row Dorgesh-kaan sphere []; done STEP_CHANGES
+target objects [22978, 22979, 22980, 22981, 22982, 22983, 22984, 22985, 22986, 22987, 22988, 22989, 22990, 22991, 22992, 22993, 22994, 22995, 22996, 22997, 22998, 22999, 23000, 23001, 23002, 23003, 23004, 23005, 23006, 23007, 23008, 23009, 23010, 23011, 23012, 23013, 23014, 23015, 23016, 23017, 23018, 23019, 23020, 23021, 23022, 23023, 23024, 23025, 23026, 23027, 23028, 23029, 23030, 23031, 23032, 23033, 23034, 23035, 23036, 23037, 23038, 23039, 23040, 23041]; option Fix; to 2735,5278,0; goal 2735,5278,0 r3; done STEP_CHANGES
+target objects [22978, 22979, 22980, 22981, 22982, 22983, 22984, 22985, 22986, 22987, 22988, 22989, 22990, 22991, 22992, 22993, 22994, 22995, 22996, 22997, 22998, 22999, 23000, 23001, 23002, 23003, 23004, 23005, 23006, 23007, 23008, 23009, 23010, 23011, 23012, 23013, 23014, 23015, 23016, 23017, 23018, 23019, 23020, 23021, 23022, 23023, 23024, 23025, 23026, 23027, 23028, 23029, 23030, 23031, 23032, 23033, 23034, 23035, 23036, 23037, 23038, 23039, 23040, 23041]; option Fix; stage TASK at 2; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:mine a mithril ore.
+route best 48t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Jewellery box: F. Mining Guild → walk 10 → Kandarin headgear 4: Teleport → walk 3 withdraw [23680]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Mining Guild</col> - <col=40d0ff>F</col>
+guide WALK: Mine a mithril ore
+guide ACT: Mine a mithril ore
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [23680]; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3049,9763,0 r10; row Jewellery box: F. Mining Guild [Mining Guild]; done STEP_CHANGES
+target objects [11372, 11373]; option Mine; to 3035,9771,0; goal 3035,9771,0 r3; done STEP_CHANGES
+target objects [11372, 11373]; option Mine; stage TASK at 14; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:mine some nickel.
+route best 65t: Max cape: Crafting Guild → walk 4 → bank → Slayer ring: Wyrmscraig Cavern → walk 33 → Kandarin headgear 4: Teleport → walk 3 withdraw [21268, 13140, 23680]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Slayer ring: <col=bebebe>Wyrmscraig Cavern</col>
+guide WALK: Mine some nickel
+guide ACT: Mine some nickel
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13140, 21268, 23680]; done STEP_CHANGES
+target goal 2581,8633,0 r10; row Slayer ring: Wyrmscraig Cavern []; done STEP_CHANGES
+target objects [58923]; option Mine; to 2615,8593,0; goal 2615,8593,0 r3; done STEP_CHANGES
+target objects [58923]; option Mine; stage TASK at 3; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:plant a watermelon seed.
+route best 34t: Max cape: Crafting Guild → walk 4 → bank → Ardougne cloak: Ardougne Farm → walk 2 → Kandarin headgear 4: Teleport → walk 3 withdraw [13124, 13140, 5321]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Ardougne cloak: <col=bebebe>Ardougne Farm</col>
+guide WALK: Clear the patch if needed, then plant the seeds
+guide ACT: Clear the patch if needed, then plant the seeds
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13124, 13140, 5321]; done STEP_CHANGES
+target goal 2665,3374,0 r10; row Ardougne cloak: Ardougne Farm []; done STEP_CHANGES
+target objects [27113, 27114, 33693, 33694, 34921, 34922, 50695, 50696, 8550, 8551, 8552, 8553, 8554, 8555, 8556, 8557]; to 2667,3375,0; goal 2667,3375,0 r3; done STEP_CHANGES
+target objects [27113, 27114, 33693, 33694, 34921, 34922, 50695, 50696, 8550, 8551, 8552, 8553, 8554, 8555, 8556, 8557]; stage TASK at 8; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:score a goal in skullball.
+route best 56t: Max cape: Tele to POH → Fairy ring ALQ: Morytania: Haunted Woods → walk 35 → Kandarin headgear 4: Teleport → walk 3
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Haunted Woods</col> - <col=40d0ff>ALQ</col>
+guide ACT: Equip the Ring of Charos
+guide WALK: Climb down the werewolf trapdoor
+guide ENTER: Climb down the werewolf trapdoor
+guide WALK: Score a goal in skullball
+guide ACT: Score a goal in skullball
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3597,3495,0 r10; row Fairy ring ALQ: Morytania: Haunted Woods []; done STEP_CHANGES
+target tab INVENTORY; act items [4202, 6465]; way in 11637 Climb-down; done WORN
+target to 3543,3463,0; goal 3543,3463,0 r3; way in 11637 Climb-down; done STEP_CHANGES
+target to 3543,3463,0; way in 11637 Climb-down; done STEP_CHANGES
+target npcs [5923]; option Talk-To; to 3549,9867,0; goal 3549,9867,0 r3; done STEP_CHANGES
+target npcs [5923]; option Talk-To; stage TASK at 1; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:slay a dust devil.
+route best 79t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: A. Elise → walk 46 → Kandarin headgear 4: Teleport → walk 3 withdraw [13069, 13140, 33066]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Elise</col> - <col=40d0ff>A</col>
+guide ACT: Equip:
+guide WALK: Slay a dust devil
+guide ACT: Slay a dust devil
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13069, 13140, 33066]; done STEP_CHANGES
+target goal 1648,3665,0 r10; row Achievement diary cape: A. Elise []; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target npcs [423, 7249]; option Attack; to 1712,10016,0; goal 1712,10016,0 r3; done STEP_CHANGES
+target npcs [423, 7249]; option Attack; stage TASK at 2; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:smith a mithril 2h sword.
+route best 31t: walk 8 → bank → walk 9 → Kandarin headgear 4: Teleport → walk 3 withdraw [2359]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide WALK: Smith a mithril 2h sword
+guide ACT: Smith a mithril 2h sword
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target to 2666,2653,0; done STEP_CHANGES
+target bank items [2359]; done STEP_CHANGES
+target objects [2031, 2097, 22725, 28563, 31623, 32215, 39242, 40725, 4306, 44911, 51501, 56368, 58657, 6150, 61859]; option Smith; to 2651,2658,0; goal 2651,2658,0 r3; done STEP_CHANGES
+target objects [2031, 2097, 22725, 28563, 31623, 32215, 39242, 40725, 4306, 44911, 51501, 56368, 58657, 6150, 61859]; option Smith; stage TASK at 40; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:smith a tier 2 or above shayzien platebody.
+route best 38t (rank 41): Max cape: Crafting Guild → walk 4 → bank → Sailors' amulet: Deepfin Point → walk 4 → Kandarin headgear 4: Teleport → walk 3 {charge:32399=1} withdraw [32399, 13140, 13354, 25644]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Sailors' amulet: <col=bebebe>Deepfin Point</col>
+guide WALK: Smith a tier 2 or above shayzien platebody
+guide ACT: Smith a tier 2 or above shayzien platebody
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13140, 13354, 25644, 32399]; done STEP_CHANGES
+target goal 1943,2757,0 r10; row Sailors' amulet: Deepfin Point []; done STEP_CHANGES
+target objects [2031, 2097, 22725, 28563, 31623, 32215, 39242, 40725, 4306, 44911, 51501, 56368, 58657, 6150, 61859]; option Smith; to 1949,2761,0; goal 1949,2761,0 r3; done STEP_CHANGES
+target objects [2031, 2097, 22725, 28563, 31623, 32215, 39242, 40725, 4306, 44911, 51501, 56368, 58657, 6150, 61859]; option Smith; stage TASK at 40; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:steal from a chest in ardougne castle.
+route best 84t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: 1. Two-pints → walk 49 → Kandarin headgear 4: Teleport → walk 3 withdraw [13069, 13140]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Two-pints</col> - <col=40d0ff>1</col>
+guide WALK: Steal from the chest
+guide ACT: Steal from the chest
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [13069, 13140]; done STEP_CHANGES
+target goal 2574,3323,0 r10; row Achievement diary cape: 1. Two-pints []; done STEP_CHANGES
+target objects [11739]; option Search for traps; to 2588,3291,1; goal 2588,3291,1 r3; done STEP_CHANGES
+target objects [11739]; option Search for traps; stage TASK at 2; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
+# skill:SHERLOCK:string a yew longbow.
+route best 27t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [946, 1515, 1777]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide ACT: String a yew longbow
+guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
+guide WALK_TO_CLUE: Talk to Sherlock
+guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; done STEP_CHANGES
+target bank items [1515, 1777, 946]; done STEP_CHANGES
+target stage TASK at 0; done STEP_CHANGES
+target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
+target goal 2733,3415,0 r3; done STEP_CHANGES
+target done STEP_CHANGES
+
