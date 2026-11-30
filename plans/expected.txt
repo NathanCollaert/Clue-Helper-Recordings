@@ -1,1 +1,2 @@
 hotcold-tie-from-the-agility-arena-pen-walks.json	28t: walk 28
+report-fairy-ring-with-a-carried-dramen-staff.txt	17t: walk 1 → Fairy ring AIQ: Asgarnia: Mudskipper Point → walk 3
