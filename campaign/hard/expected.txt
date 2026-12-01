@@ -202,12 +202,12 @@ target npc names [daer krand]; option Talk-to; done CHALLENGE_ITEM
 target done STEP_CHANGES
 
 # anagram:7268
-route best 57t: Slayer ring: Stronghold → walk 52
-guide TELEPORT: Slayer ring: <col=bebebe>Stronghold</col>
-guide WALK_TO_CLUE: Talk to Gnome Coach
+route best 68t: Achievement diary cape: F. Elder Gnome child → walk 62
+guide TELEPORT: Achievement diary cape: <col=bebebe>Elder Gnome child</col> - <col=40d0ff>F</col>
+guide WALK_TO_CLUE: Talk to Gnome Coach (He walks laps of the Gnome Ball field)
 guide ACT: Talk to Gnome Coach
 guide ACT: Talk to Gnome Coach again: answer the challenge
-target goal 2431,3422,0 r10; row Slayer ring: Stronghold []; done STEP_CHANGES
+target goal 2467,3459,0 r10; row Achievement diary cape: F. Elder Gnome child []; done STEP_CHANGES
 target goal 2395,3486,0 r3; done STEP_CHANGES
 target npc names [gnome coach]; option Talk-to; done CHALLENGE_ITEM
 target npc names [gnome coach]; option Talk-to; done STEP_CHANGES
@@ -1177,7 +1177,7 @@ target goal 1820,9935,0 r3; done STEP_CHANGES
 target done STEP_CHANGES
 
 # cryptic:dig where 4 siblings and i all live with our evil overlord.
-route best 24t: Max cape: Tele to POH → Jewellery box: B. Champions' Guild → walk 8
+route best 26t: Max cape: Tele to POH → Jewellery box: B. Champions' Guild → walk 10
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Champions' Guild</col> - <col=40d0ff>B</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -1724,9 +1724,7 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10238
-route best 34t: Max cape: Tele to POH → Fairy ring ALP: Fremennik Province: Lighthouse → walk 15
-guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
-guide FAIRY_RING: Fairy ring: <col=bebebe>Lighthouse</col> - <col=40d0ff>ALP</col>
+route best 12t: walk 12
 guide WALK: Walk to the STASH unit
 guide ACT: Take off your amulet and ring
 guide ACT: Search the STASH unit: take the items
@@ -1736,8 +1734,6 @@ guide ACT: Perform Bow
 guide ACT: Take off your amulet and ring
 guide ACT: Equip the items
 guide ACT: Talk to Uri
-target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
-target to 1858,7051,0; goal 2503,3636,0 r10; row Fairy ring ALP: Fremennik Province: Lighthouse []; done STEP_CHANGES
 target to 2512,3640,2; goal 2512,3640,2 r3; done STEP_CHANGES
 target tab EQUIPMENT; done SLOTS_EMPTY
 target done STASH_WITHDRAWN

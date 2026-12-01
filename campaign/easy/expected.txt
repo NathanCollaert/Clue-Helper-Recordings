@@ -691,7 +691,7 @@ target goal 3228,3433,0 r3; done STEP_CHANGES
 target objects [5106]; option Search; done STEP_CHANGES
 
 # cryptic:search the tents in the imperial guard camp in burthorpe for some boxes.
-route best 26t: Max cape: Warriors' Guild → walk 21
+route best 28t: Max cape: Warriors' Guild → walk 23
 guide TELEPORT: Max cape: <col=bebebe>Warriors' Guild</col>
 guide WALK_TO_CLUE: Search the boxes
 guide ACT: Search the boxes

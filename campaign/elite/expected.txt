@@ -1382,7 +1382,7 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:12082
-route best 51t: Max cape: POH Portals: Taverley → walk 46
+route best 53t: Max cape: POH Portals: Taverley → walk 48
 guide TELEPORT: Max cape: <col=bebebe>Taverley</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1828,9 +1828,12 @@ target goal 2733,3415,0 r3; done STEP_CHANGES
 target done STEP_CHANGES
 
 # skill:SHERLOCK:craft a nature rune.
-route best 42t: Achievement diary cape: 7. Kaleb Paramaya → walk 28 → Kandarin headgear 4: Teleport → walk 3
+route best 63t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: 7. Kaleb Paramaya → walk 28 → Kandarin headgear 4: Teleport → walk 3 withdraw [13140, 7936]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Achievement diary cape: <col=bebebe>Kaleb Paramaya</col> - <col=40d0ff>7</col>
-guide ACT: Equip the Nature talisman or tiara (or a catalytic one, Runecraft or Max cape)
+guide ACT: Equip the Nature talisman or tiara (or a catalytic one, Runecraft or Max cape, or the Hat of the Eye)
 guide WALK: Enter the Nature Altar's ruins
 guide ENTER: Enter the Nature Altar's ruins
 guide WALK: Craft a nature rune
@@ -1838,8 +1841,11 @@ guide ACT: Craft a nature rune
 guide TELEPORT: Kandarin headgear 4: <col=bebebe>Teleport</col>
 guide WALK_TO_CLUE: Talk to Sherlock
 guide ACT: Talk to Sherlock
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Kandarin headgear 4, Pure essence]; done STEP_CHANGES
+target bank items [13140, 7936]; withdraw lines [Kandarin headgear 4, Pure essence]; done STEP_CHANGES
 target goal 2860,2995,1 r10; row Achievement diary cape: 7. Kaleb Paramaya []; done STEP_CHANGES
-target tab INVENTORY; act items [13280, 13342, 1462, 26798, 26801, 5541, 9765, 9766]; way in 34821 Enter; done WORN
+target tab INVENTORY; act items [13280, 13342, 1462, 26798, 26801, 26850, 26858, 26864, 26870, 5541, 9765, 9766]; way in 34821 Enter; done WORN
 target to 2868,3016,0; goal 2868,3016,0 r3; way in 34821 Enter; done STEP_CHANGES
 target to 2868,3016,0; way in 34821 Enter; done STEP_CHANGES
 target objects [34768]; option Craft-rune; to 2399,4840,0; goal 2399,4840,0 r3; done STEP_CHANGES
