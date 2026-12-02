@@ -54,6 +54,7 @@
 449	Adamantite ore
 451	Runite ore
 453	Coal
+526	Bones
 536	Dragon bones
 544	Monk's robe top
 552	Ghostspeak amulet
@@ -251,6 +252,7 @@
 1698	Ruby amulet
 1702	Dragonstone amulet
 1704	Amulet of glory
+1706	Amulet of glory(1)
 1718	Holy symbol
 1725	Amulet of strength
 1731	Amulet of power
@@ -309,6 +311,7 @@
 3051	Grimy snapdragon
 3053	Lava battlestaff
 3054	Mystic lava staff
+3105	Climbing boots
 3122	Granite shield
 3138	Potato cactus
 3140	Dragon chainbody
@@ -539,6 +542,8 @@
 11836	Bandos boots
 11840	Dragon boots
 11849	Mark of Grace
+11864	Slayer helmet
+11920	Dragon pickaxe
 11942	Ecumenical key
 11943	Lava dragon bones
 11951	Extended antifire(4)
@@ -549,6 +554,8 @@
 12019	Coal bag
 12257	Armadyl stole
 12273	Bandos cloak
+12381	Black d'hide body (g)
+12385	Black d'hide body (t)
 12464	Ancient plateskirt
 12480	Bandos platebody
 12524	Black dragon mask
@@ -569,6 +576,7 @@
 12905	Anti-venom(4)
 12926	Toxic blowpipe
 12934	Zulrah's scales
+12954	Dragon defender
 13068	Quest point cape (t)
 13069	Achievement diary cape (t)
 13072	Elite void top
@@ -626,6 +634,7 @@
 19681	Dark totem middle
 19683	Dark totem top
 19685	Dark totem
+19707	Amulet of eternal glory
 19720	Occult necklace (or)
 19816	Clue scroll (easy)
 19835	Clue scroll (master)
@@ -814,6 +823,7 @@
 26374	Zaryte crossbow
 26382	Torva full helm
 26388	Ecumenical key shard
+26720	Bandos boots (or)
 26764	Ring of the gods (i)
 26784	Colossal pouch
 26792	Abyssal pearls
@@ -821,6 +831,7 @@
 26914	Amulet of the Eye
 26948	Pharaoh's sceptre
 26997	Ensouled hellhound head
+27008	Dragon defender (l)(t)
 27235	Masori mask (f)
 27238	Masori body (f)
 27241	Masori chaps (f)
@@ -841,6 +852,14 @@
 27660	Ursine chainmace
 27665	Accursed sceptre
 27690	Voidwaker
+28041	Dragon spear (cr)
+28051	Dragon 2h sword (cr)
+28055	Dragon boots (cr)
+28057	Dragon med helm (cr)
+28059	Dragon sq shield (cr)
+28063	Dragon plateskirt (cr)
+28065	Dragon chainbody (cr)
+28070	Helm of Neitiznot (or)
 28169	Forestry top
 28171	Forestry legs
 28173	Forestry hat
@@ -916,6 +935,7 @@
 30140	Goading potion(3)
 30143	Goading potion(2)
 30146	Goading potion(1)
+30352	Dragon axe (or)
 30638	Giantsoul amulet
 30640	Desiccated page
 30750	Oathplate helm
@@ -928,6 +948,9 @@
 30893	Jewel of Amascut
 30900	Shark lure
 30973	Alan's bones
+31091	Avernic treads (pr)
+31094	Avernic treads (pr)(pe)
+31095	Avernic treads (pr)(et)
 31097	Avernic treads (max)
 31099	Mokhaiotl waystone
 31106	Confliction gauntlets
@@ -943,6 +966,9 @@
 33104	Cowbell amulet
 33120	Perfected quetzal whistle(i)
 33137	Open silklined herb sack
+33330	Iban's staff (o)
+33332	Iban's staff (u) (o)
+33333	Iban's staff (o)
 33342	Demonic quill
 33395	Open gem sack
 33595	Seeking dragon arrow

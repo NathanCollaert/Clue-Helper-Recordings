@@ -17,18 +17,12 @@ target goal 3195,3404,0 r3; done STEP_CHANGES
 target npcs [5036]; npc names [apothecary]; option Talk-to; done STEP_CHANGES
 
 # anagram:char game disorder
-route best 42t (rank 43): Max cape: Crafting Guild → walk 4 → bank → Necklace of passage: Wizards' Tower → walk 22 {charge:21155=1} withdraw [21155]
-guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
-guide BANK: Withdraw from the bank:
-guide WITHDRAW: Withdraw from the bank:
+route best 27t (rank 28): Necklace of passage: Wizards' Tower → walk 22 {charge:21153=1}
 guide TELEPORT: Necklace of passage: <col=bebebe>Wizards' Tower</col>
-guide WALK_TO_CLUE: Talk to Archmage Sedridor
+guide EXIT: Climb down the ladder
 guide ACT: Talk to Archmage Sedridor
-target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; withdraw lines [Necklace of passage(1)]; done STEP_CHANGES
-target bank items [21155]; withdraw lines [Necklace of passage(1)]; done STEP_CHANGES
 target goal 3114,3179,0 r10; row Necklace of passage: Wizards' Tower []; done STEP_CHANGES
-target goal 3102,9570,0 r3; done STEP_CHANGES
+target to 3105,3162,0; goal 3102,9570,0 r10; exit 2147 Climb-down; done STEP_CHANGES
 target npcs [5034]; npc names [archmage sedridor]; option Talk-to; done STEP_CHANGES
 
 # anagram:i cord
@@ -243,7 +237,7 @@ route best 30t: walk 30
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3167,3360,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:w347
 route best 47t: Max cape: Tele to POH → Portal nexus: Senntisten → walk 30
@@ -254,21 +248,21 @@ guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3320,3337,0 r10; row Portal nexus: Senntisten []; done STEP_CHANGES
 target goal 3290,3373,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:w348
 route best 15t: walk 15
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3092,3226,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:w351
 route best 58t: walk 58
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3043,3399,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:w356
 route best 37t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Fairy ring DIS: Misthalin: Wizards' Tower → walk 3 withdraw [952]
@@ -285,7 +279,7 @@ target bank items [952]; withdraw lines [Spade]; done STEP_CHANGES
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 3108,3149,0 r10; row Fairy ring DIS: Misthalin: Wizards' Tower []; done STEP_CHANGES
 target goal 3109,3153,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie a cooked pike.
 route best none
