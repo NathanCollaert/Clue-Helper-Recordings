@@ -1,2 +1,3 @@
 hotcold-tie-from-the-agility-arena-pen-walks.json	28t: walk 28
 report-fairy-ring-with-a-carried-dramen-staff.txt	17t: walk 1 → Fairy ring AIQ: Asgarnia: Mudskipper Point → walk 3
+report-max-cape-to-the-crafting-guild-bank.txt	66t (rank 72): Max cape: Crafting Guild → walk 4 → bank → Nardah teleport → walk 36 {item:12402=1} withdraw [12402, 954]
