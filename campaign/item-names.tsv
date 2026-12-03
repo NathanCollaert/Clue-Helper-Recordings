@@ -296,6 +296,7 @@
 2552	Ring of dueling(8)
 2568	Ring of forging
 2570	Ring of life
+2572	Ring of wealth
 2574	Sextant
 2657	Zamorak full helm
 2890	Elemental shield
@@ -573,6 +574,7 @@
 12785	Ring of wealth (i)
 12788	Magic shortbow (i)
 12821	Spectral spirit shield
+12853	Amulet of the Damned
 12905	Anti-venom(4)
 12926	Toxic blowpipe
 12934	Zulrah's scales
@@ -624,11 +626,13 @@
 19525	Kruk monkey greegree
 19564	Royal seed pod
 19582	Dragon javelin tips
+19629	Barrows teleport
 19631	Ape atoll teleport
 19634	Soul bearer
 19639	Black slayer helmet
 19669	Redwood logs
 19672	Redwood pyre logs
+19675	Arclight
 19677	Ancient shard
 19679	Dark totem base
 19681	Dark totem middle
@@ -699,6 +703,7 @@
 22326	Justiciar faceguard
 22327	Justiciar chestguard
 22328	Justiciar legguards
+22368	Bryophyta's staff (uncharged)
 22400	Drakan's medallion
 22446	Vial of blood
 22461	Bastion potion(4)
@@ -819,6 +824,7 @@
 25981	Keris partisan of breaching
 25985	Elidinis' ward
 26219	Osmumten's fang
+26233	Ancient godsword
 26235	Zaryte vambraces
 26374	Zaryte crossbow
 26382	Torva full helm

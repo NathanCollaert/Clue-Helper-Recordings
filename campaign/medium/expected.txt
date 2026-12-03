@@ -147,13 +147,11 @@ target npc names [gallow]; option Talk-to; done CHALLENGE_ITEM
 target npc names [gallow]; option Talk-to; done STEP_CHANGES
 
 # anagram:19740
-route best 79t (rank 88): Max cape (worn): Spellbook → ARCEUUS → Arceuus Home Teleport → walk 56 {cape=1, cooldown:892=1} leaves you on ARCEUUS
-guide CHANGE_BOOK: Max cape: Spellbook → Arceuus (Right-click the worn cape in the equipment tab)
+route best 77t (rank 78): Arceuus Home Teleport → walk 56 {cooldown:892=1}
 guide TELEPORT: Cast: <col=bebebe>Arceuus Home</col>
 guide WALK_TO_CLUE: Talk to Clerris
 guide ACT: Talk to Clerris
 guide ACT: Talk to Clerris again: answer the challenge
-target book ARCEUUS; change Max cape (worn): Spellbook; done STEP_CHANGES
 target goal 1700,3882,0 r10; row Arceuus Home Teleport []; done STEP_CHANGES
 target goal 1761,3850,0 r3; done STEP_CHANGES
 target npc names [clerris]; option Talk-to; done CHALLENGE_ITEM
@@ -266,7 +264,7 @@ guide ACT: Talk to Aretha
 guide ACT: Talk to Aretha again: answer the challenge
 target goal 3121,3516,0 r10; row Achievement diary cape: E. Lesser Fanatic []; done STEP_CHANGES
 target to 3106,3559,0; goal 3035,4852,0 r10; exit 2581 Teleport; done STEP_CHANGES
-target to 3050,4829,0; goal 1814,3851,0 r10; exit 25377 Exit-through; done STEP_CHANGES
+target to 3050,4829,0; goal 1816,3856,0 r10; exit 25377 Exit-through; done STEP_CHANGES
 target npc names [aretha]; option Talk-to; done CHALLENGE_ITEM
 target npc names [aretha]; option Talk-to; done STEP_CHANGES
 
@@ -299,14 +297,14 @@ target npc names [madame caldarium]; option Talk-to; done CHALLENGE_ITEM
 target npc names [madame caldarium]; option Talk-to; done STEP_CHANGES
 
 # anagram:25784
-route best 44t: Max cape: Tele to POH → Mounted Xeric's talisman: 1. Lookout → walk 26
+route best 45t: Max cape: Tele to POH → Mounted Xeric's talisman: 1. Lookout → walk 26
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Mounted Xeric's talisman: <col=bebebe>Lookout</col> - <col=40d0ff>1</col>
 guide WALK_TO_CLUE: Talk to Drunken soldier
 guide ACT: Talk to Drunken soldier
 guide ACT: Talk to Drunken soldier again: answer the challenge
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
-target goal 1579,3530,0 r10; row Mounted Xeric's talisman: 1. Lookout [1: Lookout]; done STEP_CHANGES
+target goal 1579,3530,0 r10; row Mounted Xeric's talisman: 1. Lookout [1. Lookout]; done STEP_CHANGES
 target goal 1551,3565,0 r3; done STEP_CHANGES
 target npc names [drunken soldier]; option Talk-to; done CHALLENGE_ITEM
 target npc names [drunken soldier]; option Talk-to; done STEP_CHANGES
@@ -631,7 +629,7 @@ guide EXIT: Climb down the trapdoor
 guide ACT: Talk to Drezel
 guide ACT: Talk to Drezel again: answer the challenge
 target goal 3465,3478,0 r10; row Achievement diary cape: C. Le-sabrè []; done STEP_CHANGES
-target to 3423,3485,0; goal 3440,9895,0 r10; exit 3433 Climb-down; done STEP_CHANGES
+target to 3423,3485,0; goal 3440,9887,0 r10; exit 3433 Climb-down; done STEP_CHANGES
 target npc names [drezel]; option Talk-to; done CHALLENGE_ITEM
 target npc names [drezel]; option Talk-to; done STEP_CHANGES
 
@@ -733,13 +731,15 @@ target goal 2585,3505,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12051
-route best 37t (rank 43): walk 1 → bank → Master scroll book: Digsite teleport → walk 22 {charge:21389=1} withdraw [21389]
+route best 42t (rank 48): Max cape: Crafting Guild → walk 4 → bank → Master scroll book: Digsite teleport → walk 22 {charge:21389=1} withdraw [21389]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Master scroll book: <col=bebebe>Digsite teleport</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target to 3162,3489,0; withdraw lines [Master scroll book]; done STEP_CHANGES
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
 target bank items [21389]; withdraw lines [Master scroll book]; done STEP_CHANGES
 target goal 3325,3412,0 r10; row Master scroll book: Digsite teleport []; done STEP_CHANGES
 target goal 3312,3375,0 r3; done STEP_CHANGES
@@ -1120,14 +1120,14 @@ target goal 3498,3507,0 r3; done STEP_CHANGES
 target objects [24344]; option Search; done STEP_CHANGES
 
 # cryptic:are you somewhat entertained?
-route best 20t: Max cape: Tele to POH → Jewellery box: 4. Fortis Colosseum → walk 5
+route best 21t: Max cape: Tele to POH → Jewellery box: 4. Fortis Colosseum → walk 5
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Fortis Colosseum</col> - <col=40d0ff>4</col>
 guide EXIT: Enter the colosseum entrance
 guide ACT: Talk to Gloria
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 1793,3107,0 r10; row Jewellery box: 4. Fortis Colosseum [Fortis Colosseum]; done STEP_CHANGES
-target to 1795,3107,0; goal 1802,9504,0 r10; exit 50749 Enter; done STEP_CHANGES
+target to 1795,3107,0; goal 1799,9506,0 r10; exit 50749 Enter; done STEP_CHANGES
 target npcs [12809]; npc names [gloria]; option Talk-to; done STEP_CHANGES
 
 # cryptic:find a crate close to the monks that like to paaarty!
@@ -1712,7 +1712,10 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:12021
-route best 17t (rank 20): Ring of the elements: Water → walk 12 {charge:26818=1}
+route best 32t (rank 35): Max cape: Crafting Guild → walk 4 → bank → Ring of the elements: Water → walk 12 {charge:26818=1} withdraw [26818]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Ring of the elements: <col=bebebe>Water</col>
 guide EXIT: Climb down the dark hole
 guide ACT: Search the STASH unit: take the items
@@ -1721,8 +1724,11 @@ guide ACT: Equip the items
 guide ACT: Perform Dance, then Blow Kiss
 guide ACT: Equip the items
 guide ACT: Talk to Uri
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Ring of the elements]; done STEP_CHANGES
+target bank items [26818]; withdraw lines [Ring of the elements]; done STEP_CHANGES
 target goal 3170,3155,0 r10; row Ring of the elements: Water []; done STEP_CHANGES
-target to 3169,3171,0; goal 3168,9571,0 r10; exit 5947 Climb-down; done STEP_CHANGES
+target to 3169,3171,0; goal 3169,9571,0 r10; exit 5947 Climb-down; done STEP_CHANGES
 target done STASH_WITHDRAWN
 target goal 3168,9571,0 r3; done STEP_CHANGES
 target tab INVENTORY; done WORN
@@ -1773,7 +1779,7 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:12027
-route best 49t: Max cape: Tele to POH → Portal nexus: Catherby → walk 32
+route best 48t: Max cape: Tele to POH → Portal nexus: Catherby → walk 32
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Catherby</col> - <col=40d0ff>2</col>
 guide WALK: Search the STASH unit: take the items

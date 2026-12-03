@@ -17,12 +17,16 @@ target goal 3195,3404,0 r3; done STEP_CHANGES
 target npcs [5036]; npc names [apothecary]; option Talk-to; done STEP_CHANGES
 
 # anagram:char game disorder
-route best 27t (rank 28): Necklace of passage: Wizards' Tower → walk 22 {charge:21153=1}
+route best 33t (rank 35): walk 1 → bank → Necklace of passage: Wizards' Tower → walk 22 {charge:21149=1} withdraw [21149]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Necklace of passage: <col=bebebe>Wizards' Tower</col>
 guide EXIT: Climb down the ladder
 guide ACT: Talk to Archmage Sedridor
+target to 3162,3489,0; withdraw lines [Necklace of passage(4)]; done STEP_CHANGES
+target bank items [21149]; withdraw lines [Necklace of passage(4)]; done STEP_CHANGES
 target goal 3114,3179,0 r10; row Necklace of passage: Wizards' Tower []; done STEP_CHANGES
-target to 3105,3162,0; goal 3102,9570,0 r10; exit 2147 Climb-down; done STEP_CHANGES
+target to 3105,3162,0; goal 3104,9576,0 r10; exit 2147 Climb-down; done STEP_CHANGES
 target npcs [5034]; npc names [archmage sedridor]; option Talk-to; done STEP_CHANGES
 
 # anagram:i cord
@@ -233,7 +237,7 @@ target tab EMOTES; done URI_HERE
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # map:w346
-route best 30t: walk 30
+route best 31t: walk 31
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3167,3360,0 r3; done STEP_CHANGES
@@ -340,9 +344,17 @@ target goal 3209,3392,0 r3; done STEP_CHANGES
 target withdraw lines [Raw trout]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie one iron dagger.
-route best none
-route needs Required but not found:
-route needs - Iron dagger
+route best 35t: walk 6 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [1203]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK_TO_CLUE: Give Charlie:
+guide ACT: Give Charlie:
+target to 3162,3489,0; withdraw lines [Iron dagger]; done STEP_CHANGES
+target bank items [1203]; withdraw lines [Iron dagger]; done STEP_CHANGES
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target goal 3209,3392,0 r3; done STEP_CHANGES
+target withdraw lines [Iron dagger]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie some leather chaps.
 route best none
