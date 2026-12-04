@@ -129,6 +129,7 @@ target npcs [4642]; npc names [shantay]; option Talk-to; done STEP_CHANGES
 
 # cryptic:talk to charlie the tramp in varrock.
 route best 85t: walk 57 → Lever: Mage Arena → Achievement diary cape: D. Toby → walk 18
+route note goes into level 55 Wilderness
 guide TELEPORT: Lever: <col=bebebe>Mage Arena</col>
 guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
 guide WALK_TO_CLUE: Talk to Charlie the Tramp

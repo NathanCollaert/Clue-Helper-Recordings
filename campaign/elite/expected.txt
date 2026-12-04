@@ -30,7 +30,7 @@ target npc names [ambassador alvijar]; option Talk-to; done STEP_CHANGES
 
 # anagram:12134
 route best 59t: Achievement diary cape: 1. Two-pints → walk 12 → Lever: Deserted Keep → walk 36
-route note Wilderness target
+route note goes into level 54 Wilderness
 guide TELEPORT: Achievement diary cape: <col=bebebe>Two-pints</col> - <col=40d0ff>1</col>
 guide TELEPORT: Lever: <col=bebebe>Deserted Keep</col>
 guide WALK_TO_CLUE: Talk to Mandrith
@@ -277,7 +277,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12093
 route best 74t: Max cape: Tele to POH → House obelisk: Level 50 Wilderness → walk 56
-route note Wilderness target
+route note goes into level 56 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 50 Wilderness</col> - <col=40d0ff>6</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -304,7 +304,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12095
 route best 69t: Achievement diary cape: 1. Two-pints → walk 12 → Lever: Deserted Keep → walk 46
-route note Wilderness target
+route note goes into level 52 Wilderness
 guide TELEPORT: Achievement diary cape: <col=bebebe>Two-pints</col> - <col=40d0ff>1</col>
 guide TELEPORT: Lever: <col=bebebe>Deserted Keep</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -329,7 +329,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12097
 route best 76t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 46 withdraw []
-route note Wilderness target
+route note goes into level 53 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -378,7 +378,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12101
 route best 26t: Max cape: Crafting Guild → walk 4 → bank → Wilderness sword 4: Teleport → walk 6 withdraw [13111]
-route note Wilderness target
+route note goes into level 47 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -475,7 +475,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12109
 route best 73t (rank 76): Enchanted lyre (i): Neitiznot → walk 4 → bank → Max cape: Other Teleports: Black chinchompa → walk 54 {daily:4819=1} withdraw []
-route note Wilderness target
+route note goes into level 40 Wilderness
 guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -535,7 +535,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:23146
 route best 27t: Max cape: Tele to POH → House obelisk: Level 27 Wilderness → walk 9
-route note Wilderness target
+route note goes into level 28 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 27 Wilderness</col> - <col=40d0ff>3</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -806,6 +806,7 @@ target objects [14934]; option Search; done STEP_CHANGES
 
 # cryptic:ghostly bones.
 route best 33t (rank 34): Max cape: Crafting Guild → walk 4 → bank → Cemetery Teleport → walk 9 {item:565=1, item:563=1, item:566=1} withdraw [565, 563, 566]
+route note goes into level 31 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -940,7 +941,7 @@ target npcs [13010, 13488, 260, 261, 262, 263, 264, 2918, 7868, 7869, 7870]; opt
 
 # cryptic:more resources than i can handle, but in a very dangerous area. can't wait to strike gold!
 route best 73t: walk 4 → bank → Achievement diary cape: 1. Two-pints → walk 12 → Lever: Deserted Keep → walk 41 withdraw []
-route note Wilderness target
+route note goes into level 53 Wilderness
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
 guide WITHDRAW: Close the bank
@@ -995,6 +996,7 @@ target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:scattered coins and gems fill the floor. the chest you seek is in the north east.
 route best 64t: Max cape: Tele to POH → Portal nexus: Ghorrock → walk 28 → Lever: King Black Dragon Lair → walk 9 → walk 8
+route note goes into level 45 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Ghorrock</col> - <col=40d0ff>D</col>
 guide EXIT: Climb down the ladder
@@ -1179,6 +1181,7 @@ target npcs [403]; npc names [vannaka]; option Talk-to; done STEP_CHANGES
 
 # cryptic:you will have to fly high where a sword cannot help you.
 route best 103t: walk 33 → Obelisk: Level 13 Wilderness → walk 24 → bank → Ghommal's hilt: Trollheim → walk 22 withdraw [25932]
+route note goes into level 31 Wilderness
 guide TELEPORT: Obelisk: <col=bebebe>Level 13 Wilderness</col> - <col=40d0ff>1</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -1260,7 +1263,7 @@ target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STE
 
 # emote:12075
 route best 90t (rank 96): Enchanted lyre (i): Neitiznot → walk 4 → bank → Master scroll book: Revenant cave teleport: Northern entrance → walk 66 {charge:21389=1} withdraw []
-route note Wilderness target
+route note goes into level 43 Wilderness
 guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
 guide ACT: Take out of the master scroll book:
 guide BANK: Deposit in the bank:
@@ -1321,6 +1324,7 @@ target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STE
 
 # emote:12077
 route best 57t: walk 34 → Lever: Ardougne → Max cape: Warriors' Guild → walk 14
+route note goes into level 54 Wilderness
 guide TELEPORT: Lever: <col=bebebe>Ardougne</col>
 guide TELEPORT: Max cape: <col=bebebe>Warriors' Guild</col>
 guide WALK: Walk to the STASH unit
@@ -1346,6 +1350,7 @@ target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STE
 
 # emote:12078
 route best 74t: walk 43 → Lever: Ardougne → Max cape: Tele to POH → Jewellery box: C. Monastery → walk 10
+route note goes into level 52 Wilderness
 guide TELEPORT: Lever: <col=bebebe>Ardougne</col>
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Monastery</col> - <col=40d0ff>C</col>
@@ -1637,6 +1642,7 @@ route needs - Crab claw
 
 # map:12130
 route best 64t: Max cape: Tele to POH → Fairy ring CIQ: Kandarin: North-west of Yanille → walk 45
+route note goes into level 12 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide FAIRY_RING: Fairy ring: <col=bebebe>North-west of Yanille</col> - <col=40d0ff>CIQ</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -2011,6 +2017,7 @@ target done STEP_CHANGES
 
 # skill:SHERLOCK:equip a dragon scimitar.
 route best 69t: walk 39 → Lever: Ardougne → Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [13140, 4587]
+route note goes into level 53 Wilderness
 guide TELEPORT: Lever: <col=bebebe>Ardougne</col>
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:

@@ -318,6 +318,7 @@ target npc names [fairy godfather]; option Talk-to; done STEP_CHANGES
 
 # cipher:19910
 route best 114t: walk 52 → Obelisk: Level 13 Wilderness → Max cape: Tele to POH → Fairy ring AIR-DLR-DJQ-AJS → walk 17
+route note goes into level 46 Wilderness
 guide TELEPORT: Obelisk: <col=bebebe>Level 13 Wilderness</col> - <col=40d0ff>1</col>
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide FAIRY_RING: Fairy ring: <col=40d0ff>AIR</col> (Code 1 of 4, then dial the next where you land)
@@ -407,6 +408,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12558
 route best 22t: Max cape: Tele to POH → Fairy ring AIR: Islands: South-east of Ardougne → walk 3
+route note goes into level 14 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide FAIRY_RING: Fairy ring: <col=bebebe>South-east of Ardougne</col> - <col=40d0ff>AIR</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -438,7 +440,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:12564
 route best 47t (rank 49): Burning amulet: Chaos Temple → walk 42 {charge:21175=1}
-route note Wilderness target
+route note goes into level 23 Wilderness
 guide TELEPORT: Burning amulet: <col=bebebe>Chaos Temple</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -531,7 +533,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:23168
 route best 6t (rank 9): Max cape: Other Teleports: Black chinchompa → walk 1 {daily:4819=1}
-route note Wilderness target
+route note goes into level 32 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Black chinchompa</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -541,7 +543,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:23169
 route best 43t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 14 withdraw []
-route note Wilderness target
+route note goes into level 53 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -570,7 +572,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2723
 route best 62t: Max cape: Tele to POH → House obelisk: Level 44 Wilderness → walk 44
-route note Wilderness target
+route note goes into level 46 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 44 Wilderness</col> - <col=40d0ff>5</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -582,7 +584,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2725
 route best 49t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 14 withdraw []
-route note Wilderness target
+route note goes into level 56 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -602,7 +604,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2727
 route best 57t (rank 58): Max cape: Crafting Guild → walk 4 → bank → Respawn Teleport → walk 5 → Lever: Deserted Keep → walk 26 {item:563=1, item:566=1} withdraw [563, 566, 13111]
-route note Wilderness target
+route note goes into level 55 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -620,7 +622,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2729
 route best 90t: Max cape: Tele to POH → House obelisk: Level 50 Wilderness → walk 72
-route note Wilderness target
+route note goes into level 56 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 50 Wilderness</col> - <col=40d0ff>6</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -632,7 +634,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2731
 route best 18t: Max cape: Tele to POH → Portal nexus: Annakarl → walk 1
-route note Wilderness target
+route note goes into level 47 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Annakarl</col> - <col=40d0ff>C</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -644,7 +646,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2733
 route best 23t (rank 26): Max cape: Other Teleports: Black chinchompa → walk 18 {daily:4819=1}
-route note Wilderness target
+route note goes into level 36 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Black chinchompa</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -654,7 +656,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2735
 route best 67t: Enchanted lyre (i): Neitiznot → walk 4 → bank → Max cape: Tele to POH → House obelisk: Level 44 Wilderness → walk 35 withdraw []
-route note Wilderness target
+route note goes into level 44 Wilderness
 guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -674,7 +676,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2737
 route best 26t (rank 27): Burning amulet: Lava Maze → walk 21 {charge:21169=1}
-route note Wilderness target
+route note goes into level 41 Wilderness
 guide TELEPORT: Burning amulet: <col=bebebe>Lava Maze</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -684,7 +686,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2739
 route best 85t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 54 withdraw []
-route note Wilderness target
+route note goes into level 56 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -704,7 +706,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2741
 route best 62t (rank 65): Max cape: Other Teleports: Black chinchompa → walk 57 {daily:4819=1}
-route note Wilderness target
+route note goes into level 35 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Black chinchompa</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -714,7 +716,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2743
 route best 24t: Max cape: Tele to POH → Portal nexus: Carrallanger → walk 8
-route note Wilderness target
+route note goes into level 20 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Carrallanger</col> - <col=40d0ff>B</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -726,7 +728,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2745
 route best 53t (rank 54): Max cape: Crafting Guild → walk 4 → bank → Burning amulet: Bandit Camp → walk 29 {charge:21173=1} withdraw [21173]
-route note Wilderness target
+route note goes into level 23 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -742,7 +744,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2747
 route best 85t (rank 86): Burning amulet: Chaos Temple → walk 80 {charge:21171=1}
-route note Wilderness target
+route note goes into level 32 Wilderness
 guide TELEPORT: Burning amulet: <col=bebebe>Chaos Temple</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -926,7 +928,7 @@ target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3556
 route best 34t (rank 37): Max cape: Other Teleports: Black chinchompa → walk 29 {daily:4819=1}
-route note Wilderness target
+route note goes into level 32 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Black chinchompa</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -936,7 +938,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:3558
 route best 40t: House obelisk: Level 50 Wilderness → walk 28
-route note Wilderness target
+route note goes into level 53 Wilderness
 guide TELEPORT: House obelisk: <col=bebebe>Level 50 Wilderness</col> - <col=40d0ff>6</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -996,7 +998,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:7260
 route best 26t: Max cape: Tele to POH → Portal nexus: Cemetery → walk 9
-route note Wilderness target
+route note goes into level 31 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Cemetery</col> - <col=40d0ff>T</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -1008,7 +1010,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:7262
 route best 46t: Max cape: Tele to POH → House obelisk: Level 13 Wilderness → walk 27
-route note Wilderness target
+route note goes into level 13 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 13 Wilderness</col> - <col=40d0ff>1</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -1020,7 +1022,7 @@ target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:7264
 route best 62t: Max cape: Tele to POH → House obelisk: Level 19 Wilderness → walk 44
-route note Wilderness target
+route note goes into level 22 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 19 Wilderness</col> - <col=40d0ff>2</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -1063,7 +1065,7 @@ target npcs [6080]; npc names [gnome trainer]; option Talk-to; done STEP_CHANGES
 
 # cryptic:46 is my number. my body is the colour of burnt orange and crawls among those with eight. three mouths i have, yet i cannot eat. my blinking blue eye hides my grave.
 route best 50t (rank 56): Max cape: Crafting Guild → walk 4 → bank → Revenant cave teleport → walk 30 {item:21802=1} withdraw [21802]
-route note Wilderness target
+route note goes into level 46 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -1270,7 +1272,7 @@ target objects [1293, 26259]; option Talk-to; done STEP_CHANGES
 
 # cryptic:i lie lonely and forgotten in mid wilderness, where the dead rise from their beds. feel free to quarrel and wind me up, and dig while you shoot their heads.
 route best 28t (rank 30): walk 0 → bank → Carrallanger Teleport → walk 9 {item:563=2, item:566=2} withdraw [563, 566, 952]
-route note Wilderness target
+route note goes into level 19 Wilderness
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Cast: <col=bebebe>Carrallanger</col>
@@ -1462,6 +1464,7 @@ target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:snah? i feel all confused, like one of those cakes...
 route best 26t: walk south 10 → Max cape: Tele to POH → Portal nexus: Lumbridge
+route note goes into level 23 Wilderness
 guide WILDERNESS_EXIT: Walk south out of deep Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Lumbridge</col> - <col=40d0ff>E</col>
@@ -1676,7 +1679,7 @@ target objects [357]; option Search; done STEP_CHANGES
 
 # emote:10234
 route best 27t: Max cape: Tele to POH → House obelisk: Level 19 Wilderness → walk 8
-route note Wilderness target
+route note goes into level 20 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 19 Wilderness</col> - <col=40d0ff>2</col>
 guide WALK: Search the STASH unit: take the items
@@ -1780,7 +1783,7 @@ target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STE
 
 # emote:10244
 route best 49t (rank 50): Max cape: Crafting Guild → walk 4 → bank → Burning amulet: Bandit Camp → walk 29 {charge:21175=1} withdraw [21175]
-route note Wilderness target
+route note goes into level 23 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -1932,7 +1935,7 @@ target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STE
 
 # emote:12546
 route best 78t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → House obelisk: Level 50 Wilderness → walk 46 withdraw []
-route note Wilderness target
+route note goes into level 52 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
@@ -2223,7 +2226,7 @@ target objects [18506]; option Search; done STEP_CHANGES
 
 # map:3525
 route best 52t (rank 54): Max cape: Crafting Guild → walk 4 → bank → Burning amulet: Bandit Camp → walk 32 {charge:21166=1} withdraw [21166]
-route note Wilderness target
+route note goes into level 17 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -2239,7 +2242,7 @@ target objects [354]; option Search; done STEP_CHANGES
 
 # map:7239
 route best 51t: Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 34
-route note Wilderness target
+route note goes into level 53 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Ice Plateau</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -2321,6 +2324,7 @@ target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 
 # music:23179
 route best 21t: Max cape: Tele to POH → Jewellery box: M. Falador Park → walk 5
+route note goes into level 11 Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Falador Park</col> - <col=40d0ff>M</col>
 guide WALK_TO_CLUE: Play La Mort
