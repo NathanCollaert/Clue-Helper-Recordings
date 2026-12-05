@@ -542,9 +542,8 @@ target goal 3143,3774,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:23169
-route best 43t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 14 withdraw []
+route best 36t: walk 1 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 14 withdraw []
 route note goes into level 53 Wilderness
-guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Deposit in the bank:
 guide ACT: Deposit in the bank:
 guide WITHDRAW: Close the bank
@@ -552,9 +551,8 @@ guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Ice Plateau</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
-target withdraw lines [Master scroll book]; done ITEM_GONE
+target to 3162,3489,0; withdraw lines [Bandos godsword, Coins, Master scroll book]; done STEP_CHANGES
+target tab INVENTORY; act items [11804, 21389, 995]; withdraw lines [Bandos godsword, Coins, Master scroll book]; done ITEMS_GONE
 target done STEP_CHANGES
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2975,3938,0 r10; row Portal nexus: Ice Plateau []; done STEP_CHANGES
@@ -583,20 +581,12 @@ target goal 3058,3884,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2725
-route best 49t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 14 withdraw []
+route best 31t: Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 14
 route note goes into level 56 Wilderness
-guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
-guide BANK: Deposit in the bank:
-guide ACT: Deposit in the bank:
-guide WITHDRAW: Close the bank
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Ice Plateau</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
-target withdraw lines [Master scroll book]; done ITEM_GONE
-target done STEP_CHANGES
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2975,3938,0 r10; row Portal nexus: Ice Plateau []; done STEP_CHANGES
 target goal 2987,3963,0 r3; done STEP_CHANGES
@@ -655,22 +645,12 @@ target goal 3140,3804,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2735
-route best 67t: Enchanted lyre (i): Neitiznot → walk 4 → bank → Max cape: Tele to POH → House obelisk: Level 44 Wilderness → walk 35 withdraw []
-route note goes into level 44 Wilderness
-guide TELEPORT: Enchanted lyre (i): <col=bebebe>Neitiznot</col>
-guide BANK: Deposit in the bank:
-guide ACT: Deposit in the bank:
-guide WITHDRAW: Close the bank
-guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
-guide TELEPORT: House obelisk: <col=bebebe>Level 44 Wilderness</col> - <col=40d0ff>5</col>
+route best 100t: walk 52 → Obelisk: Level 44 Wilderness → walk 35
+route note goes into level 46 Wilderness
+guide TELEPORT: Obelisk: <col=bebebe>Level 44 Wilderness</col> - <col=40d0ff>5</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 2336,3802,0 r10; row Enchanted lyre (i): Neitiznot []; done STEP_CHANGES
-target to 2335,3807,0; withdraw lines [Master scroll book]; done STEP_CHANGES
-target withdraw lines [Master scroll book]; done ITEM_GONE
-target done STEP_CHANGES
-target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
-target goal 2980,3866,0 r10; row House obelisk: Level 44 Wilderness [Set Destination, 5: Level 44 Wilderness]; done STEP_CHANGES
+target to 3105,3793,0; goal 2980,3866,0 r10; row Obelisk: Level 44 Wilderness [Set Destination, 5: Level 44 Wilderness]; done STEP_CHANGES
 target goal 2946,3819,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
@@ -685,22 +665,10 @@ target goal 3013,3846,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
 # coordinate:2739
-route best 85t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Ice Plateau → walk 54 withdraw []
+route best 68t: walk 68
 route note goes into level 56 Wilderness
-guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
-guide BANK: Deposit in the bank:
-guide ACT: Deposit in the bank:
-guide WITHDRAW: Close the bank
-guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
-guide TELEPORT: Portal nexus: <col=bebebe>Ice Plateau</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
-target withdraw lines [Master scroll book]; done ITEM_GONE
-target done STEP_CHANGES
-target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
-target goal 2975,3938,0 r10; row Portal nexus: Ice Plateau []; done STEP_CHANGES
 target goal 3039,3960,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; fights yes; done STEP_CHANGES
 
@@ -1064,18 +1032,16 @@ target goal 2476,3428,0 r3; done STEP_CHANGES
 target npcs [6080]; npc names [gnome trainer]; option Talk-to; done STEP_CHANGES
 
 # cryptic:46 is my number. my body is the colour of burnt orange and crawls among those with eight. three mouths i have, yet i cannot eat. my blinking blue eye hides my grave.
-route best 50t (rank 56): Max cape: Crafting Guild → walk 4 → bank → Revenant cave teleport → walk 30 {item:21802=1} withdraw [21802]
-route note goes into level 46 Wilderness
-guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
-guide BANK: Deposit in the bank:
-guide ACT: Deposit in the bank:
+route best 94t (rank 100): walk 46 → Lever: Mage Arena → walk 3 → bank → Revenant cave teleport → walk 30 {item:21802=1} withdraw [21802]
+route note goes into level 56 Wilderness
+guide TELEPORT: Lever: <col=bebebe>Mage Arena</col>
+guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Use: <col=bebebe>Revenant cave teleport scroll</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
-target withdraw lines [Master scroll book]; done ITEM_GONE
+target to 3090,3956,0; goal 2539,4712,0 r10; row Lever: Mage Arena [Pull]; done STEP_CHANGES
+target to 2534,4712,0; withdraw lines [Revenant cave teleport]; done STEP_CHANGES
 target bank items [21802]; withdraw lines [Revenant cave teleport]; done STEP_CHANGES
 target goal 3128,3832,0 r10; row Revenant cave teleport []; done STEP_CHANGES
 target goal 3170,3885,0 r3; done STEP_CHANGES
@@ -1463,7 +1429,7 @@ target goal 3547,3183,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:snah? i feel all confused, like one of those cakes...
-route best 26t: walk south 10 → Max cape: Tele to POH → Portal nexus: Lumbridge
+route best 28t: walk south 12 → Max cape: Tele to POH → Portal nexus: Lumbridge
 route note goes into level 23 Wilderness
 guide WILDERNESS_EXIT: Walk south out of deep Wilderness
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
@@ -1934,12 +1900,9 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:12546
-route best 78t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → House obelisk: Level 50 Wilderness → walk 46 withdraw []
-route note goes into level 52 Wilderness
-guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
-guide BANK: Deposit in the bank:
-guide ACT: Deposit in the bank:
-guide WITHDRAW: Close the bank
+route best 115t: walk 46 → Lever: Mage Arena → Max cape: Tele to POH → House obelisk: Level 50 Wilderness → walk 46
+route note goes into level 56 Wilderness
+guide TELEPORT: Lever: <col=bebebe>Mage Arena</col>
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: House obelisk: <col=bebebe>Level 50 Wilderness</col> - <col=40d0ff>6</col>
 guide WALK: Search the STASH unit: take the items
@@ -1949,10 +1912,7 @@ guide ACT: Equip the items
 guide ACT: Perform Panic
 guide ACT: Equip the items
 guide ACT: Talk to Uri
-target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
-target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
-target withdraw lines [Master scroll book]; done ITEM_GONE
-target done STEP_CHANGES
+target to 3090,3956,0; goal 2539,4712,0 r10; row Lever: Mage Arena [Pull]; done STEP_CHANGES
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3307,3916,0 r10; row House obelisk: Level 50 Wilderness [Set Destination, 6: Level 50 Wilderness]; done STEP_CHANGES
 target to 3368,3930,0; goal 3368,3930,0 r3; done STEP_CHANGES
