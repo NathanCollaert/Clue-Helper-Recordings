@@ -306,6 +306,28 @@ target to 3304,3124,0; way in 4642 Talk-to; done STEP_CHANGES
 target goal 3013,3180,0 r3; done STEP_CHANGES
 target objects [9568]; option Search; done STEP_CHANGES
 
+# cryptic:search the bucket in the port sarim jail. @start 1
+route best 12t: Achievement diary cape: 2. Jarr → walk 6
+guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
+guide ENTER: Get jailed by Shantay
+guide WALK_TO_CLUE: Search the bucket
+guide ACT: Search the bucket
+target goal 3302,3122,0 r10; row Achievement diary cape: 2. Jarr []; done STEP_CHANGES
+target to 3304,3124,0; way in 4642 Talk-to; done STEP_CHANGES
+target goal 3013,3180,0 r3; done STEP_CHANGES
+target objects [9568]; option Search; done STEP_CHANGES
+
+# cryptic:search the bucket in the port sarim jail. @start 2
+route best 12t: Achievement diary cape: 2. Jarr → walk 6
+guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
+guide ENTER: Get jailed by Shantay
+guide WALK_TO_CLUE: Search the bucket
+guide ACT: Search the bucket
+target goal 3302,3122,0 r10; row Achievement diary cape: 2. Jarr []; done STEP_CHANGES
+target to 3304,3124,0; way in 4642 Talk-to; done STEP_CHANGES
+target goal 3013,3180,0 r3; done STEP_CHANGES
+target objects [9568]; option Search; done STEP_CHANGES
+
 # cryptic:search the bush at the digsite centre.
 route best 32t (rank 38): Master scroll book: Digsite teleport → walk 27 {charge:21389=1}
 guide TELEPORT: Master scroll book: <col=bebebe>Digsite teleport</col>
@@ -1042,6 +1064,25 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10182
+route best 27t: Achievement diary cape: G. Twiggy O'Korn → walk 21
+guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Clap
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
+target to 3115,3194,0; goal 3115,3194,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3113,3196,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10182 @start 1
 route best 27t: Achievement diary cape: G. Twiggy O'Korn → walk 21
 guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
 guide WALK: Search the STASH unit: take the items

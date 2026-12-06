@@ -1,4 +1,13 @@
 # anagram:an earl
+route best 35t: Achievement diary cape: 2. Jarr → walk 29
+guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
+guide WALK_TO_CLUE: Talk to Ranael
+guide ACT: Talk to Ranael
+target goal 3302,3122,0 r10; row Achievement diary cape: 2. Jarr []; done STEP_CHANGES
+target goal 3315,3163,0 r3; done STEP_CHANGES
+target npcs [2878]; npc names [ranael]; option Talk-to; done STEP_CHANGES
+
+# anagram:an earl @start 1
 route best 37t: Max cape: Tele to POH → Jewellery box: R. Al Kharid → walk 22
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Al Kharid</col> - <col=40d0ff>R</col>
@@ -6,6 +15,15 @@ guide WALK_TO_CLUE: Talk to Ranael
 guide ACT: Talk to Ranael
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3293,3163,0 r10; row Jewellery box: R. Al Kharid [Al Kharid]; done STEP_CHANGES
+target goal 3315,3163,0 r3; done STEP_CHANGES
+target npcs [2878]; npc names [ranael]; option Talk-to; done STEP_CHANGES
+
+# anagram:an earl @start 2
+route best 35t: Achievement diary cape: 2. Jarr → walk 29
+guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
+guide WALK_TO_CLUE: Talk to Ranael
+guide ACT: Talk to Ranael
+target goal 3302,3122,0 r10; row Achievement diary cape: 2. Jarr []; done STEP_CHANGES
 target goal 3315,3163,0 r3; done STEP_CHANGES
 target npcs [2878]; npc names [ranael]; option Talk-to; done STEP_CHANGES
 
@@ -17,6 +35,17 @@ target goal 3195,3404,0 r3; done STEP_CHANGES
 target npcs [5036]; npc names [apothecary]; option Talk-to; done STEP_CHANGES
 
 # anagram:char game disorder
+route best 43t: Max cape: Tele to POH → Fairy ring DIS: Misthalin: Wizards' Tower → walk 30
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Wizards' Tower</col> - <col=40d0ff>DIS</col>
+guide EXIT: Climb down the ladder
+guide ACT: Talk to Archmage Sedridor
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3108,3149,0 r10; row Fairy ring DIS: Misthalin: Wizards' Tower []; done STEP_CHANGES
+target to 3105,3162,0; goal 3104,9576,0 r10; exit 2147 Climb-down; done STEP_CHANGES
+target npcs [5034]; npc names [archmage sedridor]; option Talk-to; done STEP_CHANGES
+
+# anagram:char game disorder @start 1
 route best 33t (rank 35): walk 1 → bank → Necklace of passage: Wizards' Tower → walk 22 {charge:21149=1} withdraw [21149]
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -47,7 +76,38 @@ target goal 3018,3231,0 r10; row Rat Pits Minigame Teleport: 4. Port Sarim []; d
 target goal 3026,3246,0 r3; done STEP_CHANGES
 target npcs [2892]; npc names [brian]; option Talk-to; done STEP_CHANGES
 
+# anagram:in bar @start 1
+route best 32t (rank 34): Rat Pits Minigame Teleport: 4. Port Sarim → walk 9 {cooldown:888=1}
+guide TELEPORT: Minigame teleport: <col=bebebe>Rat Pits: Port Sarim</col> - <col=40d0ff>4</col>
+guide WALK_TO_CLUE: Talk to Brian
+guide ACT: Talk to Brian
+target goal 3018,3231,0 r10; row Rat Pits Minigame Teleport: 4. Port Sarim []; done STEP_CHANGES
+target goal 3026,3246,0 r3; done STEP_CHANGES
+target npcs [2892]; npc names [brian]; option Talk-to; done STEP_CHANGES
+
 # anagram:rain cove
+route best 29t: Max cape: Tele to POH → Portal nexus: Draynor Manor → walk 12
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Draynor Manor</col> - <col=40d0ff>X</col>
+guide WALK_TO_CLUE: Talk to Veronica
+guide ACT: Talk to Veronica
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3109,3351,0 r10; row Portal nexus: Draynor Manor []; done STEP_CHANGES
+target goal 3110,3330,0 r3; done STEP_CHANGES
+target npcs [3561]; npc names [veronica]; option Talk-to; done STEP_CHANGES
+
+# anagram:rain cove @start 1
+route best 29t: Max cape: Tele to POH → Portal nexus: Draynor Manor → walk 12
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Draynor Manor</col> - <col=40d0ff>X</col>
+guide WALK_TO_CLUE: Talk to Veronica
+guide ACT: Talk to Veronica
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3109,3351,0 r10; row Portal nexus: Draynor Manor []; done STEP_CHANGES
+target goal 3110,3330,0 r3; done STEP_CHANGES
+target npcs [3561]; npc names [veronica]; option Talk-to; done STEP_CHANGES
+
+# anagram:rain cove @start 2
 route best 29t: Max cape: Tele to POH → Portal nexus: Draynor Manor → walk 12
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Draynor Manor</col> - <col=40d0ff>X</col>
@@ -150,6 +210,48 @@ guide ACT: Perform Raspberry
 guide ACT: Equip the items
 guide ACT: Talk to Uri
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target to 3206,3422,0; goal 3206,3422,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3203,3424,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:blow a raspberry at aris in her tent. equip a gold ring and a gold necklace. @start 1
+route best 20t: Achievement diary cape: D. Toby → walk 14
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Raspberry
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target to 3206,3422,0; goal 3206,3422,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3203,3424,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:blow a raspberry at aris in her tent. equip a gold ring and a gold necklace. @start 2
+route best 17t (rank 20): walk 1 → bank → Varrock tablet → walk 6 {item:8007=1} withdraw [8007]
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Break: <col=bebebe>Varrock teleport tab</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Raspberry
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 3162,3489,0; withdraw lines [Varrock teleport]; done STEP_CHANGES
+target bank items [8007]; withdraw lines [Varrock teleport]; done STEP_CHANGES
+target goal 3213,3424,0 r10; row Varrock tablet []; done STEP_CHANGES
 target to 3206,3422,0; goal 3206,3422,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
 target goal 3203,3424,0 r3; done STEP_CHANGES
@@ -270,6 +372,34 @@ target goal 3043,3399,0 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:w356
+route best 16t: Max cape: Tele to POH → Fairy ring DIS: Misthalin: Wizards' Tower → walk 3
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Wizards' Tower</col> - <col=40d0ff>DIS</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3108,3149,0 r10; row Fairy ring DIS: Misthalin: Wizards' Tower []; done STEP_CHANGES
+target goal 3109,3153,0 r3; done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
+
+# map:w356 @start 1
+route best 37t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Fairy ring DIS: Misthalin: Wizards' Tower → walk 3 withdraw [952]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Wizards' Tower</col> - <col=40d0ff>DIS</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Spade]; done STEP_CHANGES
+target bank items [952]; withdraw lines [Spade]; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 3108,3149,0 r10; row Fairy ring DIS: Misthalin: Wizards' Tower []; done STEP_CHANGES
+target goal 3109,3153,0 r3; done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
+
+# map:w356 @start 2
 route best 37t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Fairy ring DIS: Misthalin: Wizards' Tower → walk 3 withdraw [952]
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
@@ -314,9 +444,39 @@ target to 2935,3280,0; withdraw lines [Iron ore]; done STEP_CHANGES
 target bank items [440]; withdraw lines [Iron ore]; done STEP_CHANGES
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target goal 3209,3392,0 r3; done STEP_CHANGES
-target withdraw lines [Iron ore]; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Iron ore]; done STEP_CHANGES
+
+# skill:CHARLIE:i need to give charlie a piece of iron ore. @start 1
+route best 38t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [440]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK_TO_CLUE: Give Charlie:
+guide ACT: Give Charlie:
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Iron ore]; done STEP_CHANGES
+target bank items [440]; withdraw lines [Iron ore]; done STEP_CHANGES
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target goal 3209,3392,0 r3; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Iron ore]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie a raw herring.
+route best 38t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [345]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK_TO_CLUE: Give Charlie:
+guide ACT: Give Charlie:
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Raw herring]; done STEP_CHANGES
+target bank items [345]; withdraw lines [Raw herring]; done STEP_CHANGES
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target goal 3209,3392,0 r3; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Raw herring]; done STEP_CHANGES
+
+# skill:CHARLIE:i need to give charlie a raw herring. @start 1
 route best 34t: walk 5 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [345]
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -327,9 +487,18 @@ target to 3092,3243,0; withdraw lines [Raw herring]; done STEP_CHANGES
 target bank items [345]; withdraw lines [Raw herring]; done STEP_CHANGES
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target goal 3209,3392,0 r3; done STEP_CHANGES
-target withdraw lines [Raw herring]; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Raw herring]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie a raw trout.
+route best 23t: Achievement diary cape: D. Toby → walk 17
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK_TO_CLUE: Give Charlie:
+guide ACT: Give Charlie:
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target goal 3209,3392,0 r3; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Raw trout]; done STEP_CHANGES
+
+# skill:CHARLIE:i need to give charlie a raw trout. @start 1
 route best 38t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [335]
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
@@ -342,9 +511,24 @@ target to 2935,3280,0; withdraw lines [Raw trout]; done STEP_CHANGES
 target bank items [335]; withdraw lines [Raw trout]; done STEP_CHANGES
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target goal 3209,3392,0 r3; done STEP_CHANGES
-target withdraw lines [Raw trout]; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Raw trout]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie one iron dagger.
+route best 42t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [1203]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
+guide WALK_TO_CLUE: Give Charlie:
+guide ACT: Give Charlie:
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Iron dagger]; done STEP_CHANGES
+target bank items [1203]; withdraw lines [Iron dagger]; done STEP_CHANGES
+target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
+target goal 3209,3392,0 r3; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Iron dagger]; done STEP_CHANGES
+
+# skill:CHARLIE:i need to give charlie one iron dagger. @start 1
 route best 38t: walk 3 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [19476, 1203]
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -355,7 +539,7 @@ target to 3162,3489,0; withdraw lines [Achievement diary cape, Iron dagger]; don
 target bank items [1203, 19476]; withdraw lines [Achievement diary cape, Iron dagger]; done STEP_CHANGES
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target goal 3209,3392,0 r3; done STEP_CHANGES
-target withdraw lines [Iron dagger]; done STEP_CHANGES
+target npcs [5209]; option Use; withdraw lines [Iron dagger]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie some leather chaps.
 route best none

@@ -1418,6 +1418,27 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:show your anger towards the statue of saradomin in ellamaria's garden. beware of double agents! equip a zamorak godsword.
+route best 56t (rank 59): Max cape: Crafting Guild → walk 4 → bank → Varrock tablet → walk 34 {item:8007=1} withdraw [8007, 11808]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Break: <col=bebebe>Varrock teleport tab</col>
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Angry
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Varrock teleport, Zamorak godsword]; done STEP_CHANGES
+target bank items [11808, 8007]; withdraw lines [Varrock teleport, Zamorak godsword]; done STEP_CHANGES
+target goal 3213,3424,0 r10; row Varrock tablet []; done STEP_CHANGES
+target goal 3230,3478,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; fights yes; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:show your anger towards the statue of saradomin in ellamaria's garden. beware of double agents! equip a zamorak godsword. @start 1
 route best 51t (rank 54): walk 4 → bank → Varrock tablet → walk 34 {item:8007=1} withdraw [8007, 11808]
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -1855,7 +1876,7 @@ target npcs [6825]; option Bait; to 1827,3771,0; goal 1827,3771,0 r3; done STEP_
 target npcs [6825]; option Bait; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:bind a blood rune at the blood altar.
 route best 59t: Achievement diary cape: E. Lesser Fanatic → walk 45 → Kandarin headgear 4: Teleport → walk 3
@@ -1872,7 +1893,7 @@ target to 3027,4834,0; goal 3229,4834,0 r10; exit 43825 Exit-through; done STEP_
 target objects [27978, 43479]; option Bind; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:burn a magic log.
 route best 27t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [13140, 590, 1513]
@@ -1889,7 +1910,7 @@ target bank items [13140, 1513, 590]; withdraw lines [Kandarin headgear 4, Magic
 target stage TASK at 0; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:burn a redwood log.
 route best 25t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [590, 19669]
@@ -1906,7 +1927,7 @@ target bank items [19669, 590]; withdraw lines [Redwood logs, Tinderbox]; done S
 target stage TASK at 0; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:catch a tecu salamander.
 route best 56t: Max cape: Other Teleports: Hunter Guild → walk 16 → Quetzal: Cam Torum → walk 19 → Kandarin headgear 4: Teleport → walk 3
@@ -1923,7 +1944,7 @@ target objects [50721]; option Set-trap; to 1472,3092,0; goal 1472,3092,0 r3; do
 target objects [50721]; option Set-trap; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:chop a redwood log whilst sporting the finest lumberjack gear.
 route best 56t: walk 2 → bank → Max cape: Tele to POH → Spirit tree: Farming Guild → walk 12 → Kandarin headgear 4: Teleport → walk 3 withdraw [13140, 10933, 10939, 10940, 10941, 13241]
@@ -1946,7 +1967,7 @@ target objects [29668, 29670, 34633, 34635, 34637, 34639]; option Cut; to 1232,3
 target objects [29668, 29670, 34633, 34635, 34637, 34639]; option Cut; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:complete a lap of the rellekka rooftop agility course whilst sporting the finest amount of grace.
 route best 48t: Max cape: Crafting Guild → walk 4 → bank → Fremennik sea boots: Teleport → walk 10 → Kandarin headgear 4: Teleport → walk 3 withdraw [13132, 24743, 24749, 24752, 24755, 24758]
@@ -1969,7 +1990,7 @@ target objects [14946]; option Climb; to 2625,3677,0; goal 2625,3677,0 r3; done 
 target objects [14946]; option Climb; stage TASK at 1; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:craft a light orb in the dorgesh-kaan bank.
 route best 92t (rank 95): Max cape: Crafting Guild → walk 4 → bank → Dorgesh-kaan sphere → walk 64 → Kandarin headgear 4: Teleport → walk 3 {item:10972=1} withdraw [10972]
@@ -1990,7 +2011,7 @@ target to 2702,5350,0; goal 2702,5350,0 r3; done STEP_CHANGES
 target stage TASK at 1; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:create a barrows teleport tablet.
 route best 55t (rank 58): Max cape: Crafting Guild → walk 4 → bank → Book of the dead: A Dark Disposition → walk 21 → Kandarin headgear 4: Teleport → walk 3 {charge:25818=1} withdraw [563, 565, 13446, 30843]
@@ -2011,7 +2032,7 @@ target objects [28802]; option Study; to 1679,3765,0; goal 1679,3765,0 r3; done 
 target objects [28802]; option Study; stage TASK at 1; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:create an unstrung dragonstone amulet at a furnace.
 route best 34t (rank 37): Sailors' amulet: Deepfin Point → walk 4 → bank → walk 7 → Kandarin headgear 4: Teleport → walk 3 {charge:32399=1} withdraw [1595, 1615, 2357]
@@ -2030,7 +2051,7 @@ target objects [12100, 12655, 12805, 16469, 2030, 21303, 24009, 28565, 29662, 34
 target objects [12100, 12655, 12805, 16469, 2030, 21303, 24009, 28565, 29662, 34342, 34591, 36555, 39241, 4304, 50698, 51496, 60145]; option Smelt; stage TASK at 22; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:cremate a set of fiyr remains.
 route best 26t (rank 32): Master scroll book: Mort'ton teleport → walk 13 → Kandarin headgear 4: Teleport → walk 3 {charge:21389=1}
@@ -2047,7 +2068,7 @@ target objects [28865, 28866, 4093, 4099, 4105]; option Light; to 3507,3275,0; g
 target objects [28865, 28866, 4093, 4099, 4105]; option Light; stage TASK at 6; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:dissect a sacred eel.
 route best 41t (rank 53): Master scroll book: Lunar isle teleport → walk 5 → bank → Master scroll book: Zul-andra teleport → walk 6 → Kandarin headgear 4: Teleport → walk 3 {charge:21389=2} withdraw [13140, 307, 313, 946]
@@ -2070,7 +2091,7 @@ target npcs [6488]; option Bait; held when done [13339]; done ITEM_HELD
 target npcs [6488]; option Bait; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:equip an abyssal whip in front of the abyssal demons of the slayer tower.
 route best 40t: Max cape: Crafting Guild → walk 4 → bank → Slayer ring: Slayer Tower → walk 10 → Kandarin headgear 4: Teleport → walk 3 withdraw [21268, 4151]
@@ -2093,7 +2114,7 @@ target to 3418,9941,3; goal 3418,9941,3 r3; done STEP_CHANGES
 target stage TASK at 3; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:equip an abyssal whip in front of the abyssal demons of the slayer tower. @start 1
 route best 39t: Max cape: Crafting Guild → walk 4 → bank → Slayer ring: Slayer Tower → walk 10 → Kandarin headgear 4: Teleport → walk 3 withdraw [4151] deposit first
@@ -2116,7 +2137,7 @@ target to 3418,9941,3; goal 3418,9941,3 r3; done STEP_CHANGES
 target stage TASK at 3; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:fletch a rune dart.
 route best 29t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [314, 824]
@@ -2133,7 +2154,7 @@ target bank items [314, 824]; withdraw lines [Feather, Rune dart tip]; done STEP
 target stage TASK at 0; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:kill a fiyr shade inside mort'tons shade catacombs.
 route best 64t (rank 70): Master scroll book: Mort'ton teleport → walk 51 → Kandarin headgear 4: Teleport → walk 3 {charge:21389=1}
@@ -2150,7 +2171,7 @@ target npcs [1285, 1286]; option Attack; to 3463,9709,0; goal 3463,9709,0 r3; do
 target npcs [1285, 1286]; option Attack; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:kill a lizardman shaman.
 route best 70t: Max cape: Tele to POH → Fairy ring DJR: Great Kourend: Chasm of Fire → walk 43 → Kandarin headgear 4: Teleport → walk 3
@@ -2167,7 +2188,7 @@ target npcs [6766, 6767, 7744, 7745]; option Attack; to 1434,3711,0; goal 1434,3
 target npcs [6766, 6767, 7744, 7745]; option Attack; stage TASK at 3; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:kill a reanimated abyssal.
 route best 50t (rank 52): Max cape: Crafting Guild → walk 4 → bank → Arceuus Home Teleport → Kandarin headgear 4: Teleport → walk 3 {cooldown:892=1} withdraw [561, 565, 13508, 30843]
@@ -2186,7 +2207,7 @@ target goal 1700,3882,0 r10; row Arceuus Home Teleport []; done STEP_CHANGES
 target npcs [7038]; option Attack; stage TASK at 3; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:kill the spiritual, magic and godly whilst representing their own god.
 route best 50t: Max cape: Crafting Guild → walk 4 → bank → Ghommal's hilt: Trollheim → walk 22 → Kandarin headgear 4: Teleport → walk 3 withdraw [21776]
@@ -2209,7 +2230,7 @@ target to 2916,3745,0; goal 2882,5311,2 r10; exit 26419 Climb-down; done STEP_CH
 target npcs [2212]; option Attack; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:mine a piece of runite ore whilst sporting the finest mining gear.
 route best 12t: walk 4 → Kandarin headgear 4: Teleport → walk 3
@@ -2224,7 +2245,7 @@ target objects [11376, 11377, 36209]; option Mine; to 1938,9019,1; goal 1938,901
 target objects [11376, 11377, 36209]; option Mine; stage TASK at 10; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:mine a piece of runite ore whilst sporting the finest mining gear. @start 1
 route best 47t: Max cape: Crafting Guild → walk 4 → bank → Mythical cape → walk 9 → Kandarin headgear 4: Teleport → walk 3 withdraw [24855, 23680, 25549, 25551, 25553, 25555]
@@ -2249,7 +2270,7 @@ target objects [11376, 11377, 36209]; option Mine; to 1938,9019,1; goal 1938,901
 target objects [11376, 11377, 36209]; option Mine; stage TASK at 10; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:mix a ranging mix potion.
 route best 25t: Max cape: Crafting Guild → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [171, 11326]
@@ -2266,7 +2287,7 @@ target bank items [11326, 171]; withdraw lines [Caviar, Ranging potion(2)]; done
 target stage TASK at 0; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:mix an anti-venom potion.
 route best 25t: Enchanted lyre (i): Neitiznot → walk 4 → bank → Kandarin headgear 4: Teleport → walk 3 withdraw [5952, 12934]
@@ -2283,7 +2304,7 @@ target bank items [12934, 5952]; withdraw lines [20 x Zulrah's scales, Antidote+
 target stage TASK at 0; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:pickpocket an elf.
 route best 33t: Max cape: Crafting Guild → walk 4 → bank → Eternal teleport crystal: Lletya → walk 3 → Kandarin headgear 4: Teleport → walk 3 withdraw [23946, 13140]
@@ -2304,7 +2325,7 @@ target npcs [5297, 5299, 5300, 9054, 9055, 9056, 9057, 9058, 9059, 9060, 9061, 9
 target npcs [5297, 5299, 5300, 9054, 9055, 9056, 9057, 9058, 9059, 9060, 9061, 9062, 9063, 9064, 9065, 9066, 9067, 9068, 9069, 9070, 9071, 9072, 9073, 9074, 9075, 9076, 9077, 9078, 9079, 9080, 9081, 9082, 9083, 9084, 9085, 9086, 9087, 9088, 9089, 9090, 9106, 9107, 9108, 9109, 9110, 9111, 9112, 9113, 9114, 9115, 9116, 9117]; option Pickpocket; stage TASK at 9; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:slay a nechryael in the slayer tower.
 route best 68t: Max cape: Crafting Guild → walk 4 → bank → Slayer ring: Slayer Tower → walk 40 → Kandarin headgear 4: Teleport → walk 3 withdraw [21268]
@@ -2325,7 +2346,7 @@ target npcs [8]; option Attack; to 3445,3563,2; goal 3445,3563,2 r3; done STEP_C
 target npcs [8]; option Attack; stage TASK at 2; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:smith a runite med helm.
 route best 31t (rank 34): Sailors' amulet: Deepfin Point → walk 4 → bank → walk 8 → Kandarin headgear 4: Teleport → walk 3 {charge:32399=1} withdraw [2363]
@@ -2344,7 +2365,7 @@ target objects [2031, 2097, 22725, 28563, 31623, 32215, 39242, 40725, 4306, 4491
 target objects [2031, 2097, 22725, 28563, 31623, 32215, 39242, 40725, 4306, 44911, 51501, 56368, 58657, 6150, 61859]; option Smith; stage TASK at 40; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:steal a gem from the ardougne market.
 route best 25t: walk 17 → Kandarin headgear 4: Teleport → walk 3
@@ -2357,7 +2378,7 @@ target objects [11731]; option Steal-from; to 2668,3303,0; goal 2668,3303,0 r3; 
 target objects [11731]; option Steal-from; stage TASK at 1; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
 # skill:SHERLOCK:teleport to a spirit tree you planted yourself.
 route best 14t: Max cape: Tele to POH → Kandarin headgear 4: Teleport → walk 3
@@ -2370,5 +2391,5 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3058,3257,0 r10; row Spirit tree: Port Sarim [Tree, 7: Port Sarim]; done STEP_CHANGES
 target goal 2730,3420,0 r10; row Kandarin headgear 4: Teleport []; done STEP_CHANGES
 target goal 2733,3415,0 r3; done STEP_CHANGES
-target done STEP_CHANGES
+target npcs [6586]; npc names [sherlock]; option Talk-to; done STEP_CHANGES
 
