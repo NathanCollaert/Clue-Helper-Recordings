@@ -345,14 +345,14 @@ target goal 3209,3392,0 r3; done STEP_CHANGES
 target withdraw lines [Raw trout]; done STEP_CHANGES
 
 # skill:CHARLIE:i need to give charlie one iron dagger.
-route best 35t: walk 6 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [1203]
+route best 38t: walk 3 → bank → Achievement diary cape: D. Toby → walk 17 withdraw [19476, 1203]
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
 guide WALK_TO_CLUE: Give Charlie:
 guide ACT: Give Charlie:
-target to 3162,3489,0; withdraw lines [Iron dagger]; done STEP_CHANGES
-target bank items [1203]; withdraw lines [Iron dagger]; done STEP_CHANGES
+target to 3162,3489,0; withdraw lines [Achievement diary cape, Iron dagger]; done STEP_CHANGES
+target bank items [1203, 19476]; withdraw lines [Achievement diary cape, Iron dagger]; done STEP_CHANGES
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target goal 3209,3392,0 r3; done STEP_CHANGES
 target withdraw lines [Iron dagger]; done STEP_CHANGES

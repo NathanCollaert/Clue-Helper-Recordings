@@ -1292,6 +1292,19 @@ target npcs [521, 522, 523, 524]; option Attack; stage KEY at 3; done STEP_CHANG
 target goal 2809,3165,1 r3; done STEP_CHANGES
 target objects [348]; option Search; done STEP_CHANGES
 
+# cryptic:search the upstairs drawers of a house in a village where pirates are known to have a good time. @start 1
+route best 40t: Achievement diary cape: 6. Pirate Jackie the Fruit → walk 16 → walk 19
+guide TELEPORT: Achievement diary cape: <col=bebebe>Pirate Jackie the Fruit</col> - <col=40d0ff>6</col>
+guide WALK: Kill a pirate to get a key
+guide ACT: Kill a pirate to get a key
+guide WALK_TO_CLUE: Search the drawers
+guide ACT: Search the drawers
+target goal 2808,3192,0 r10; row Achievement diary cape: 6. Pirate Jackie the Fruit []; done STEP_CHANGES
+target npcs [521, 522, 523, 524]; option Attack; to 2794,3185,0; goal 2794,3185,0 r15; done STEP_CHANGES
+target npcs [521, 522, 523, 524]; option Attack; stage KEY at 3; done STEP_CHANGES
+target goal 2809,3165,1 r3; done STEP_CHANGES
+target objects [348]; option Search; done STEP_CHANGES
+
 # cryptic:speak to a referee.
 route best 52t: Slayer ring: Stronghold → walk 47
 guide TELEPORT: Slayer ring: <col=bebebe>Stronghold</col>
