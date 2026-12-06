@@ -796,6 +796,19 @@ target goal 2914,5300,1 r3; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:if you're feeling brave, dig beneath the dragon's eye.
+route best 76t: Achievement diary cape: 8. Jungle forester → walk 70
+guide TELEPORT: Achievement diary cape: <col=bebebe>Jungle forester</col> - <col=40d0ff>8</col>
+guide EXIT: Search the rocks
+guide EXIT: Climb down the winch
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2795,2945,0 r10; row Achievement diary cape: 8. Jungle forester []; done STEP_CHANGES
+target to 2783,2934,0; goal 2773,9341,0 r10; exit 2902 Search; done STEP_CHANGES
+target to 2763,9333,0; goal 2377,4712,0 r10; exit 2935 Climb-down; done STEP_CHANGES
+target goal 2410,4714,0 r3; done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
+
+# cryptic:if you're feeling brave, dig beneath the dragon's eye. @start 1
 route best 93t: Max cape: Crafting Guild → walk 4 → bank → Achievement diary cape: 8. Jungle forester → walk 70 withdraw [1359, 6317]
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
@@ -1251,6 +1264,35 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:do a jig at the barrows chest. beware of double agents! equip any full barrows set.
+route best 115t: Max cape: Crafting Guild → walk 4 → bank → Max cape: Tele to POH → Portal nexus: Barrows → walk 83 withdraw [24738]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Barrows</col> - <col=40d0ff>1</col>
+guide ENTER: Dig into a crypt
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Jig
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Strange old lockpick]; done STEP_CHANGES
+target bank items [24738]; withdraw lines [Strange old lockpick]; done STEP_CHANGES
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3564,3315,0 r10; row Portal nexus: Barrows []; done STEP_CHANGES
+target to 3565,3289,0; way in -1 Search; done STEP_CHANGES
+target to 3547,9690,0; goal 3547,9690,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3551,9694,0 r3; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; fights yes; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:do a jig at the barrows chest. beware of double agents! equip any full barrows set. @start 1
 route best 98t: walk 0 → House portal: Home → Portal nexus: Barrows → walk 83
 guide TELEPORT: Enter: <col=bebebe>Home portal</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Barrows</col> - <col=40d0ff>1</col>
