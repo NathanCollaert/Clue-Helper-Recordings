@@ -639,7 +639,7 @@ guide TELEPORT: Max cape: <col=bebebe>Feldip Hills</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2556,2917,0 r10; row Max cape: Other Teleports: Feldip Hills []; done STEP_CHANGES
-target goal 2594,2899,0 r3; done STEP_CHANGES
+target goal 2594,2899,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12035
@@ -650,7 +650,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 3423,3016,0 r10; row Fairy ring DLQ: Kharidian Desert: North of Nardah []; done STEP_CHANGES
-target goal 3510,3074,0 r3; done STEP_CHANGES
+target goal 3510,3074,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12037
@@ -661,7 +661,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3548,3529,0 r10; row Portal nexus: Fenken' Castle []; done STEP_CHANGES
-target goal 3548,3560,0 r3; done STEP_CHANGES
+target goal 3548,3560,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12039
@@ -670,7 +670,7 @@ guide TELEPORT: Max cape: <col=bebebe>Rellekka</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2670,3632,0 r10; row Max cape: POH Portals: Rellekka []; done STEP_CHANGES
-target goal 2681,3653,0 r3; done STEP_CHANGES
+target goal 2681,3653,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12041
@@ -681,7 +681,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2385,3035,0 r10; row Fairy ring BKP: Feldip Hills: South of Castle Wars []; done STEP_CHANGES
-target goal 2322,3061,0 r3; done STEP_CHANGES
+target goal 2322,3061,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12043
@@ -690,7 +690,7 @@ guide TELEPORT: Use Skull sceptre
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3081,3421,0 r10; row Skull sceptre []; done STEP_CHANGES
-target goal 3121,3384,0 r3; done STEP_CHANGES
+target goal 3121,3384,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12045
@@ -705,7 +705,7 @@ target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
 target to 2935,3280,0; withdraw lines [Slayer ring (eternal)]; done STEP_CHANGES
 target bank items [21268]; withdraw lines [Slayer ring (eternal)]; done STEP_CHANGES
 target goal 2431,3422,0 r10; row Slayer ring: Stronghold []; done STEP_CHANGES
-target goal 2381,3468,0 r3; done STEP_CHANGES
+target goal 2381,3468,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12047
@@ -716,7 +716,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2339,3649,0 r10; row Master scroll book: Piscatoris teleport []; done STEP_CHANGES
 target to 2357,3641,0; goal 2368,3486,0 r10; row Boat: Gnome Stronghold [Travel]; done STEP_CHANGES
-target goal 2363,3531,0 r3; done STEP_CHANGES
+target goal 2363,3531,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12049
@@ -727,7 +727,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2653,3439,0 r10; row Jewellery box: D. Ranging Guild [Ranging Guild]; done STEP_CHANGES
-target goal 2585,3505,0 r3; done STEP_CHANGES
+target goal 2585,3505,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12051
@@ -742,7 +742,7 @@ target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
 target to 2935,3280,0; withdraw lines [Master scroll book]; done STEP_CHANGES
 target bank items [21389]; withdraw lines [Master scroll book]; done STEP_CHANGES
 target goal 3325,3412,0 r10; row Master scroll book: Digsite teleport []; done STEP_CHANGES
-target goal 3312,3375,0 r3; done STEP_CHANGES
+target goal 3312,3375,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:12053
@@ -751,7 +751,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Le-sabrè</col> - <col=40d0f
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3465,3478,0 r10; row Achievement diary cape: C. Le-sabrè []; done STEP_CHANGES
-target goal 3429,3523,0 r3; done STEP_CHANGES
+target goal 3429,3523,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:19774
@@ -760,7 +760,7 @@ guide TELEPORT: Book of the dead: <col=bebebe>History and Hearsay</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1478,3576,0 r10; row Book of the dead: History and Hearsay []; done STEP_CHANGES
-target goal 1476,3566,0 r3; done STEP_CHANGES
+target goal 1476,3566,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:23135
@@ -769,14 +769,14 @@ guide TELEPORT: Max cape: <col=bebebe>Farming Guild</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1248,3725,0 r10; row Max cape: Other Teleports: Farming Guild []; done STEP_CHANGES
-target goal 1247,3726,0 r3; done STEP_CHANGES
+target goal 1247,3726,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:23136
 route best 45t: walk 45
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 2828,3234,0 r3; done STEP_CHANGES
+target goal 2828,3234,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:23137
@@ -787,7 +787,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3763,3869,1 r10; row Mounted digsite pendant: 2. Fossil Island (left-click) [Fossil Island]; done STEP_CHANGES
-target goal 3764,3900,0 r3; done STEP_CHANGES
+target goal 3764,3900,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2801
@@ -796,7 +796,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=4
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
-target goal 3160,3251,0 r3; done STEP_CHANGES
+target goal 3160,3251,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2803
@@ -807,7 +807,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2682,3081,0 r10; row Fairy ring CLS: Kandarin: Hazelmere's home []; done STEP_CHANGES
-target goal 2679,3110,0 r3; done STEP_CHANGES
+target goal 2679,3110,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2805
@@ -816,7 +816,7 @@ guide TELEPORT: Max cape: <col=bebebe>Brimhaven</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2758,3178,0 r10; row Max cape: POH Portals: Brimhaven []; done STEP_CHANGES
-target goal 2697,3207,0 r3; done STEP_CHANGES
+target goal 2697,3207,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2807
@@ -825,7 +825,7 @@ guide TELEPORT: Necklace of passage: <col=bebebe>The Outpost</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2430,3349,0 r10; row Necklace of passage: The Outpost []; done STEP_CHANGES
-target goal 2383,3370,0 r3; done STEP_CHANGES
+target goal 2383,3370,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2809
@@ -836,7 +836,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2528,3127,0 r10; row Fairy ring CIQ: Kandarin: North-west of Yanille []; done STEP_CHANGES
-target goal 2479,3158,0 r3; done STEP_CHANGES
+target goal 2479,3158,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2811
@@ -845,7 +845,7 @@ guide TELEPORT: Max cape: <col=bebebe>Otto's Grotto</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2504,3484,0 r10; row Max cape: Fishing Teleports: Otto's Grotto []; done STEP_CHANGES
-target goal 2512,3467,0 r3; done STEP_CHANGES
+target goal 2512,3467,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2813
@@ -856,7 +856,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2658,3230,0 r10; row Fairy ring DJP: Kandarin: Tower of Life []; done STEP_CHANGES
-target goal 2643,3252,0 r3; done STEP_CHANGES
+target goal 2643,3252,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2815
@@ -875,7 +875,7 @@ target bank items [952]; withdraw lines [Spade]; done STEP_CHANGES
 target goal 2455,5133,0 r10; row Achievement diary cape: 9. TzHaar-Mej []; done STEP_CHANGES
 target to 2480,5175,0; goal 2862,9572,0 r10; exit 11836 Enter; done STEP_CHANGES
 target to 2834,9657,0; goal 2834,3258,0 r10; exit 25213 Climb; done STEP_CHANGES
-target goal 2848,3296,0 r3; done STEP_CHANGES
+target goal 2848,3296,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2817
@@ -884,7 +884,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Kaleb Paramaya</col> - <col=
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2860,2995,1 r10; row Achievement diary cape: 7. Kaleb Paramaya []; done STEP_CHANGES
-target goal 2849,3033,0 r3; done STEP_CHANGES
+target goal 2849,3033,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2819
@@ -893,7 +893,7 @@ guide FAIRY_RING: Fairy ring: <col=bebebe>Mudskipper Point</col> - <col=40d0ff>A
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target to 2740,3351,0; goal 2996,3114,0 r10; row Fairy ring AIQ: Asgarnia: Mudskipper Point []; done STEP_CHANGES
-target goal 3007,3144,0 r3; done STEP_CHANGES
+target goal 3007,3144,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2821
@@ -902,7 +902,7 @@ guide TELEPORT: Max cape: <col=bebebe>Taverley</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2894,3465,0 r10; row Max cape: POH Portals: Taverley []; done STEP_CHANGES
-target goal 2920,3403,0 r3; done STEP_CHANGES
+target goal 2920,3403,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2823
@@ -911,7 +911,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Mikasi</col> - <col=40d0ff>B
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3239,3220,0 r10; row Achievement diary cape: B. Mikasi []; done STEP_CHANGES
-target goal 3217,3177,0 r3; done STEP_CHANGES
+target goal 3217,3177,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:2825
@@ -922,7 +922,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3192,3368,0 r10; row Jewellery box: B. Champions' Guild [Champions' Guild]; done STEP_CHANGES
-target goal 3179,3344,0 r3; done STEP_CHANGES
+target goal 3179,3344,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:28909
@@ -933,7 +933,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 1681,3133,0 r10; row Portal nexus: Civitas illa Fortis []; done STEP_CHANGES
-target goal 1659,3111,0 r3; done STEP_CHANGES
+target goal 1659,3111,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:31275
@@ -950,7 +950,7 @@ target to 2935,3280,0; withdraw lines [Spade]; done STEP_CHANGES
 target bank items [952]; withdraw lines [Spade]; done STEP_CHANGES
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 3178,2447,0 r10; row Fairy ring CJQ: Islands: The Great Conch []; done STEP_CHANGES
-target goal 3183,2453,0 r3; done STEP_CHANGES
+target goal 3183,2453,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3582
@@ -959,7 +959,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Le-sabrè</col> - <col=40d0f
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3465,3478,0 r10; row Achievement diary cape: C. Le-sabrè []; done STEP_CHANGES
-target goal 3443,3515,0 r3; done STEP_CHANGES
+target goal 3443,3515,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3584
@@ -970,7 +970,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 3469,3431,0 r10; row Fairy ring BKR: Morytania: Mort Myre []; done STEP_CHANGES
-target goal 3430,3388,0 r3; done STEP_CHANGES
+target goal 3430,3388,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3586
@@ -981,7 +981,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2899,3553,0 r10; row Jewellery box: 5. Burthorpe [Burthorpe]; done STEP_CHANGES
-target goal 2919,3535,0 r3; done STEP_CHANGES
+target goal 2919,3535,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3588
@@ -992,7 +992,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2918,3176,0 r10; row Jewellery box: P. Karamja [Karamja]; done STEP_CHANGES
-target goal 2887,3154,0 r3; done STEP_CHANGES
+target goal 2887,3154,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3590
@@ -1001,7 +1001,7 @@ guide TELEPORT: Max cape: <col=bebebe>Brimhaven</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2758,3178,0 r10; row Max cape: POH Portals: Brimhaven []; done STEP_CHANGES
-target goal 2743,3151,0 r3; done STEP_CHANGES
+target goal 2743,3151,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3592
@@ -1010,7 +1010,7 @@ guide TELEPORT: Slayer ring: <col=bebebe>Stronghold</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2431,3422,0 r10; row Slayer ring: Stronghold []; done STEP_CHANGES
-target goal 2387,3435,0 r3; done STEP_CHANGES
+target goal 2387,3435,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:3594
@@ -1019,7 +1019,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Elder Gnome child</col> - <c
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2467,3459,0 r10; row Achievement diary cape: F. Elder Gnome child []; done STEP_CHANGES
-target goal 2416,3516,0 r3; done STEP_CHANGES
+target goal 2416,3516,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7305
@@ -1030,7 +1030,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2534,3862,0 r10; row Jewellery box: K. Miscellania [Miscellania]; done STEP_CHANGES
-target goal 2537,3881,0 r3; done STEP_CHANGES
+target goal 2537,3881,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7307
@@ -1041,7 +1041,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2571,2956,0 r10; row Fairy ring AKS: Feldip Hills: Jungle Hunter area []; done STEP_CHANGES
-target goal 2583,2990,0 r3; done STEP_CHANGES
+target goal 2583,2990,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7309
@@ -1052,7 +1052,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2900,3111,0 r10; row Fairy ring DKP: Karamja: Gnome Glider []; done STEP_CHANGES
-target goal 2896,3119,0 r3; done STEP_CHANGES
+target goal 2896,3119,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7311
@@ -1063,7 +1063,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3004,3470,0 r10; row Portal nexus: Lassar []; done STEP_CHANGES
-target goal 3005,3475,0 r3; done STEP_CHANGES
+target goal 3005,3475,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7313
@@ -1072,7 +1072,7 @@ guide TELEPORT: Ring of the elements: <col=bebebe>Water</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3170,3155,0 r10; row Ring of the elements: Water []; done STEP_CHANGES
-target goal 3184,3150,0 r3; done STEP_CHANGES
+target goal 3184,3150,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7315
@@ -1081,7 +1081,7 @@ guide TELEPORT: Max cape: <col=bebebe>Rellekka</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2670,3632,0 r10; row Max cape: POH Portals: Rellekka []; done STEP_CHANGES
-target goal 2735,3638,0 r3; done STEP_CHANGES
+target goal 2735,3638,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # coordinate:7317
@@ -1090,7 +1090,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Kaleb Paramaya</col> - <col=
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2860,2995,1 r10; row Achievement diary cape: 7. Kaleb Paramaya []; done STEP_CHANGES
-target goal 2875,3046,0 r3; done STEP_CHANGES
+target goal 2875,3046,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:a graceful man of many colours, his crates must be full of many delights.
@@ -1978,7 +1978,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=4
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
-target goal 3091,3227,0 r3; done STEP_CHANGES
+target goal 3091,3227,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:3596
@@ -1987,7 +1987,7 @@ guide TELEPORT: Max cape: <col=bebebe>Rimmington</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2954,3224,0 r10; row Max cape: POH Portals: Rimmington []; done STEP_CHANGES
-target goal 2907,3295,0 r3; done STEP_CHANGES
+target goal 2907,3295,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:3598
@@ -2009,7 +2009,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2658,3230,0 r10; row Fairy ring DJP: Kandarin: Tower of Life []; done STEP_CHANGES
-target goal 2651,3231,0 r3; done STEP_CHANGES
+target goal 2651,3231,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:3601
@@ -2029,7 +2029,7 @@ guide TELEPORT: Max cape: <col=bebebe>Rimmington</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2954,3224,0 r10; row Max cape: POH Portals: Rimmington []; done STEP_CHANGES
-target goal 2924,3210,0 r3; done STEP_CHANGES
+target goal 2924,3210,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:7286
@@ -2040,7 +2040,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2534,3862,0 r10; row Jewellery box: K. Miscellania [Miscellania]; done STEP_CHANGES
-target goal 2536,3865,0 r3; done STEP_CHANGES
+target goal 2536,3865,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:7288
@@ -2051,7 +2051,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 3410,3324,0 r10; row Fairy ring BIP: Islands: River Salve []; done STEP_CHANGES
-target goal 3434,3265,0 r3; done STEP_CHANGES
+target goal 3434,3265,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:7290
@@ -2062,7 +2062,7 @@ guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2468,3246,0 r10; row Portal nexus: Ourania []; done STEP_CHANGES
-target goal 2454,3230,0 r3; done STEP_CHANGES
+target goal 2454,3230,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:7292
@@ -2071,7 +2071,7 @@ guide TELEPORT: Max cape: <col=bebebe>Rellekka</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2670,3632,0 r10; row Max cape: POH Portals: Rellekka []; done STEP_CHANGES
-target goal 2578,3597,0 r3; done STEP_CHANGES
+target goal 2578,3597,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:7294
@@ -2080,7 +2080,7 @@ guide TELEPORT: Achievement diary cape: <col=bebebe>Thorodin</col> - <col=40d0ff
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2659,3627,0 r10; row Achievement diary cape: 4. Thorodin []; done STEP_CHANGES
-target goal 2666,3562,0 r3; done STEP_CHANGES
+target goal 2666,3562,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # music:23138
