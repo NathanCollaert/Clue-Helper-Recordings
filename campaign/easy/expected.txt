@@ -1,19 +1,19 @@
 # cryptic:a crate found in the tower of a church is your next location.
-route best 26t: walk 26
+route best 25t: walk 25
 guide WALK_TO_CLUE: Search the crate
 guide ACT: Search the crate
 target goal 2612,3304,1 r3; done STEP_CHANGES
 target objects [357]; option Search; done STEP_CHANGES
 
 # cryptic:belladonna, my dear. if only i had gloves, then i could hold you at last.
-route best 23t: walk 14
+route best 21t: walk 12
 guide WALK_TO_CLUE: Talk to Tool Leprechaun
 guide ACT: Talk to Tool Leprechaun
 target goal 3088,3357,0 r15; done STEP_CHANGES
 target npcs [12109]; npc names [tool leprechaun]; option Talk-to; done STEP_CHANGES
 
 # cryptic:dig at a waterfall by the pines in the serpent's shadow.
-route best 50t: Max cape: Other Teleports: Hunter Guild → walk 16 → Quetzal: Quetzacalli Gorge → walk 21
+route best 49t: Max cape: Other Teleports: Hunter Guild → walk 16 → Quetzal: Quetzacalli Gorge → walk 20
 guide TELEPORT: Max cape: <col=bebebe>Hunter Guild</col>
 guide TELEPORT: Quetzal: <col=bebebe>Quetzacalli Gorge</col>
 guide WALK_TO_CLUE: Walk to the dig spot
@@ -24,14 +24,14 @@ target goal 1490,3257,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:dig between some ominous stones in falador.
-route best 4t: walk 4
+route best 3t: walk 3
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3040,3399,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:dig by the giant's den entrance, looking out over lake molch.
-route best 62t: Max cape: Crafting Guild → walk 4 → bank → Rada's blessing: Kourend Woodland → walk 13 → Minecart: Shayzien West → walk 21 withdraw [22947, 952]
+route best 60t: Max cape: Crafting Guild → walk 4 → bank → Rada's blessing: Kourend Woodland → walk 13 → Minecart: Shayzien West → walk 19 withdraw [22947, 952]
 guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
@@ -48,7 +48,7 @@ target goal 1418,3591,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:dig in the centre of a great kingdom of 5 cities.
-route best 11t: Achievement diary cape: A. Elise → walk 5
+route best 9t: Achievement diary cape: A. Elise → walk 3
 guide TELEPORT: Achievement diary cape: <col=bebebe>Elise</col> - <col=40d0ff>A</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -66,7 +66,7 @@ target goal 2458,3504,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:dig outside the bank on aldarin.
-route best 36t: Max cape: POH Portals: Aldarin → walk 31
+route best 35t: Max cape: POH Portals: Aldarin → walk 30
 guide TELEPORT: Max cape: <col=bebebe>Aldarin</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
@@ -86,7 +86,7 @@ target goal 2529,2838,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # cryptic:dig where only the skilled, the wealthy, or the brave can choose not to visit again.
-route best 9t: walk 9
+route best 6t: walk 6
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3221,3219,0 r0; done STEP_CHANGES
@@ -131,7 +131,7 @@ target goal 1734,3576,0 r3; done STEP_CHANGES
 target npcs [6955]; npc names [father jean]; option Talk-to; done STEP_CHANGES
 
 # cryptic:look in the ground floor crates of houses in falador.
-route best 15t: walk 15
+route best 14t: walk 14
 guide WALK_TO_CLUE: Search the crates
 guide ACT: Search the crates
 target goal 3029,3355,0 r3; done STEP_CHANGES
@@ -296,7 +296,7 @@ target goal 2955,3390,0 r3; done STEP_CHANGES
 target objects [24088]; option Search; done STEP_CHANGES
 
 # cryptic:search the bucket in the port sarim jail.
-route best 12t: Achievement diary cape: 2. Jarr → walk 6
+route best 11t: Achievement diary cape: 2. Jarr → walk 5
 guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
 guide ENTER: Get jailed by Shantay
 guide WALK_TO_CLUE: Search the bucket
@@ -307,7 +307,7 @@ target goal 3013,3180,0 r3; done STEP_CHANGES
 target objects [9568]; option Search; done STEP_CHANGES
 
 # cryptic:search the bucket in the port sarim jail. @start 1
-route best 12t: Achievement diary cape: 2. Jarr → walk 6
+route best 11t: Achievement diary cape: 2. Jarr → walk 5
 guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
 guide ENTER: Get jailed by Shantay
 guide WALK_TO_CLUE: Search the bucket
@@ -318,7 +318,7 @@ target goal 3013,3180,0 r3; done STEP_CHANGES
 target objects [9568]; option Search; done STEP_CHANGES
 
 # cryptic:search the bucket in the port sarim jail. @start 2
-route best 12t: Achievement diary cape: 2. Jarr → walk 6
+route best 11t: Achievement diary cape: 2. Jarr → walk 5
 guide TELEPORT: Achievement diary cape: <col=bebebe>Jarr</col> - <col=40d0ff>2</col>
 guide ENTER: Get jailed by Shantay
 guide WALK_TO_CLUE: Search the bucket
@@ -345,14 +345,14 @@ target goal 3085,3429,0 r3; done STEP_CHANGES
 target objects [375]; option Search; done STEP_CHANGES
 
 # cryptic:search the chest in fred the farmer's bedroom.
-route best 29t: walk 29
+route best 26t: walk 26
 guide WALK_TO_CLUE: Search the closed chest
 guide ACT: Search the closed chest
 target goal 3185,3274,0 r3; done STEP_CHANGES
 target objects [375]; option Search; done STEP_CHANGES
 
 # cryptic:search the chest in the duke of lumbridge's bedroom.
-route best 23t: walk 23
+route best 22t: walk 22
 guide WALK_TO_CLUE: Search the closed chest
 guide ACT: Search the closed chest
 target goal 3209,3218,1 r3; done STEP_CHANGES
@@ -447,7 +447,7 @@ target goal 2598,3105,0 r3; done STEP_CHANGES
 target objects [357]; option Search; done STEP_CHANGES
 
 # cryptic:search the crates in canifis.
-route best 32t: Achievement diary cape: C. Le-sabrè → walk 26
+route best 28t: Achievement diary cape: C. Le-sabrè → walk 22
 guide TELEPORT: Achievement diary cape: <col=bebebe>Le-sabrè</col> - <col=40d0ff>C</col>
 guide WALK_TO_CLUE: Search the crate
 guide ACT: Search the crate
@@ -557,7 +557,7 @@ target goal 3226,3452,0 r3; done STEP_CHANGES
 target objects [5107]; option Search; done STEP_CHANGES
 
 # cryptic:search the drawers above varrock's shops.
-route best 23t: walk 23
+route best 21t: walk 21
 guide WALK_TO_CLUE: Search the drawers
 guide ACT: Search the drawers
 target goal 3206,3419,1 r3; done STEP_CHANGES
@@ -605,7 +605,7 @@ target goal 2969,3311,0 r3; done STEP_CHANGES
 target objects [348]; option Search; done STEP_CHANGES
 
 # cryptic:search the drawers in one of gertrude's bedrooms.
-route best 37t: Max cape: Tele to POH → Jewellery box: H. Cooking Guild → walk 21
+route best 35t: Max cape: Tele to POH → Jewellery box: H. Cooking Guild → walk 19
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Cooking Guild</col> - <col=40d0ff>H</col>
 guide WALK_TO_CLUE: Search the drawers
@@ -632,7 +632,7 @@ target goal 3024,3259,0 r3; done STEP_CHANGES
 target objects [348]; option Search; done STEP_CHANGES
 
 # cryptic:search the drawers in the upstairs of a house in catherby.
-route best 23t: walk 23
+route best 22t: walk 22
 guide WALK_TO_CLUE: Search the drawers
 guide ACT: Search the drawers
 target goal 2809,3451,1 r3; done STEP_CHANGES
@@ -709,7 +709,7 @@ target goal 3228,3433,0 r3; done STEP_CHANGES
 target objects [5106]; option Search; done STEP_CHANGES
 
 # cryptic:search the tents in the imperial guard camp in burthorpe for some boxes.
-route best 28t: Max cape: Warriors' Guild → walk 23
+route best 27t: Max cape: Warriors' Guild → walk 22
 guide TELEPORT: Max cape: <col=bebebe>Warriors' Guild</col>
 guide WALK_TO_CLUE: Search the boxes
 guide ACT: Search the boxes
@@ -796,7 +796,7 @@ target goal 2884,3450,0 r3; done STEP_CHANGES
 target npcs [7798]; npc names [gaius]; option Talk-to; done STEP_CHANGES
 
 # cryptic:speak to hans to solve the clue.
-route best 16t: Achievement diary cape: B. Mikasi → walk 10
+route best 15t: Achievement diary cape: B. Mikasi → walk 9
 guide TELEPORT: Achievement diary cape: <col=bebebe>Mikasi</col> - <col=40d0ff>B</col>
 guide WALK_TO_CLUE: Talk to Hans (He walks round the castle, clockwise)
 guide ACT: Talk to Hans
@@ -859,14 +859,14 @@ target goal 3226,3399,0 r15; done STEP_CHANGES
 target npcs [1312]; npc names [bartender]; option Talk-to; done STEP_CHANGES
 
 # cryptic:speak to the lady of the lake.
-route best 39t: walk 39
+route best 36t: walk 36
 guide WALK_TO_CLUE: Talk to The Lady of the Lake
 guide ACT: Talk to The Lady of the Lake
 target goal 2924,3405,0 r3; done STEP_CHANGES
 target npcs [3530]; npc names [the lady of the lake]; option Talk-to; done STEP_CHANGES
 
 # cryptic:speak to the staff of sinclair mansion.
-route best 28t: walk 28
+route best 26t: walk 26
 guide WALK_TO_CLUE: Talk to Louisa
 guide ACT: Talk to Louisa
 target goal 2736,3578,0 r3; done STEP_CHANGES
@@ -882,14 +882,14 @@ target goal 3194,3403,0 r3; done STEP_CHANGES
 target npcs [5036]; npc names [apothecary]; option Talk-to; done STEP_CHANGES
 
 # cryptic:surrounded by white walls and gems.
-route best 26t: walk 26
+route best 25t: walk 25
 guide WALK_TO_CLUE: Talk to Herquin
 guide ACT: Talk to Herquin
 target goal 2945,3335,0 r3; done STEP_CHANGES
 target npcs [6529]; npc names [herquin]; option Talk-to; done STEP_CHANGES
 
 # cryptic:talk to a party-goer in falador.
-route best 46t: Max cape: Tele to POH → Jewellery box: F. Mining Guild → walk 31
+route best 40t: Max cape: Tele to POH → Jewellery box: F. Mining Guild → walk 25
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Mining Guild</col> - <col=40d0ff>F</col>
 guide EXIT: Climb up the staircase
@@ -965,7 +965,7 @@ target goal 2945,3379,0 r3; done STEP_CHANGES
 target npcs [1305]; npc names [hairdresser]; option Talk-to; done STEP_CHANGES
 
 # cryptic:talk to the bartender of the rusty anchor in port sarim.
-route best 33t: walk 24
+route best 32t: walk 23
 guide WALK_TO_CLUE: Talk to Bartender
 guide ACT: Talk to Bartender
 target goal 3045,3256,0 r15; done STEP_CHANGES
@@ -1045,10 +1045,11 @@ target goal 3019,3232,0 r3; done STEP_CHANGES
 target npcs [4590]; npc names [the face]; option Talk-to; done STEP_CHANGES
 
 # emote:10180
-route best 26t (rank 29): Ring of the elements: Water → walk 21 {charge:26818=1}
+route best 25t: Ring of the elements: Water → walk 18 → walk 2 {charge:26818=1}
 guide TELEPORT: Ring of the elements: <col=bebebe>Water</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
+guide ENTER: Open the shed door
 guide WALK_TO_CLUE: Walk to the clue
 guide ACT: Equip the items
 guide ACT: Perform Dance
@@ -1057,15 +1058,40 @@ guide ACT: Talk to Uri
 target goal 3170,3155,0 r10; row Ring of the elements: Water []; done STEP_CHANGES
 target to 3201,3171,0; goal 3201,3171,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3203,3169,0 r3; done STEP_CHANGES
+target to 3201,3169,0; way in 2406 Open; done STEP_CHANGES
+target goal 3203,3169,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10180 @start 1
+route best 25t (rank 28): Ring of the elements: Water → walk 18 → walk 2 {charge:26818=1}
+guide TELEPORT: Ring of the elements: <col=bebebe>Water</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide ENTER: Open the shed door
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Dance
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 3170,3155,0 r10; row Ring of the elements: Water []; done STEP_CHANGES
+target to 3201,3171,0; goal 3201,3171,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target to 3201,3169,0; way in 2406 Open; done STEP_CHANGES
+target goal 3203,3169,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10182
-route best 27t: Achievement diary cape: G. Twiggy O'Korn → walk 21
-guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
+route best 20t: Max cape: Crafting Guild → walk 4 → bank → Necklace of passage: Wizards' Tower → walk 0 {charge:21146=1} withdraw [21146]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Necklace of passage: <col=bebebe>Wizards' Tower</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1073,17 +1099,20 @@ guide ACT: Equip the items
 guide ACT: Perform Clap
 guide ACT: Equip the items
 guide ACT: Talk to Uri
-target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Necklace of passage(5)]; done STEP_CHANGES
+target bank items [21146]; withdraw lines [Necklace of passage(5)]; done STEP_CHANGES
+target goal 3114,3179,0 r10; row Necklace of passage: Wizards' Tower []; done STEP_CHANGES
 target to 3115,3194,0; goal 3115,3194,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3113,3196,0 r3; done STEP_CHANGES
+target goal 3113,3196,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10182 @start 1
-route best 27t: Achievement diary cape: G. Twiggy O'Korn → walk 21
+route best 19t: Achievement diary cape: G. Twiggy O'Korn → walk 13
 guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1095,14 +1124,52 @@ guide ACT: Talk to Uri
 target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
 target to 3115,3194,0; goal 3115,3194,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3113,3196,0 r3; done STEP_CHANGES
+target goal 3113,3196,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10182 @start 2
+route best 16t: walk 10 → walk 6
+guide EXIT: Climb up the ladder
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Clap
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 3104,9576,0; goal 3105,3162,0 r10; exit 2148 Climb-up; done STEP_CHANGES
+target to 3115,3194,0; goal 3115,3194,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3113,3196,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10182 @start 3
+route best 19t: Achievement diary cape: G. Twiggy O'Korn → walk 13
+guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Clap
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
+target to 3115,3194,0; goal 3115,3194,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3113,3196,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10184
-route best 23t: Achievement diary cape: G. Twiggy O'Korn → walk 17
+route best 18t: Achievement diary cape: G. Twiggy O'Korn → walk 12
 guide TELEPORT: Achievement diary cape: <col=bebebe>Twiggy O'Korn</col> - <col=40d0ff>G</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1114,14 +1181,14 @@ guide ACT: Talk to Uri
 target goal 3096,3227,0 r10; row Achievement diary cape: G. Twiggy O'Korn []; done STEP_CHANGES
 target to 3083,3254,0; goal 3083,3254,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3083,3253,0 r3; done STEP_CHANGES
+target goal 3083,3253,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10186
-route best 54t: walk 54
+route best 51t: walk 51
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1131,14 +1198,35 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 3373,3498,0; goal 3373,3498,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3372,3498,0 r3; done STEP_CHANGES
+target goal 3372,3498,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10188
-route best 17t: walk 1 → bank → Quest point cape: Legends' Guild → walk 1 withdraw [13068]
+route best 23t: Max cape: Tele to POH → Fairy ring BLR: Kandarin: Legends' Guild → walk 3 → walk 1
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide FAIRY_RING: Fairy ring: <col=bebebe>Legends' Guild</col> - <col=40d0ff>BLR</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Bow
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target to 1858,7051,0; goal 2740,3351,0 r10; row Fairy ring BLR: Kandarin: Legends' Guild []; done STEP_CHANGES
+target to 2735,3350,0; goal 2735,3350,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2729,3349,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10188 @start 1
+route best 20t: walk 1 → bank → Quest point cape: Legends' Guild → walk 3 → walk 1 withdraw [13068]
 guide BANK: Withdraw from the bank:
 guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Quest point cape: <col=bebebe>Legends' Guild</col>
@@ -1154,14 +1242,14 @@ target bank items [13068]; withdraw lines [Quest point cape (t)]; done STEP_CHAN
 target goal 2729,3348,0 r10; row Quest point cape: Legends' Guild []; done STEP_CHANGES
 target to 2735,3350,0; goal 2735,3350,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2729,3349,0 r3; done STEP_CHANGES
+target goal 2729,3349,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10190
-route best 23t: Max cape: Tele to POH → Fairy ring AIQ: Asgarnia: Mudskipper Point → walk 4
+route best 19t: Max cape: Tele to POH → Fairy ring AIQ: Asgarnia: Mudskipper Point → walk 0
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide FAIRY_RING: Fairy ring: <col=bebebe>Mudskipper Point</col> - <col=40d0ff>AIQ</col>
 guide WALK: Search the STASH unit: take the items
@@ -1175,14 +1263,14 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target to 1858,7051,0; goal 2996,3114,0 r10; row Fairy ring AIQ: Asgarnia: Mudskipper Point []; done STEP_CHANGES
 target to 2988,3111,0; goal 2988,3111,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2989,3110,0 r3; done STEP_CHANGES
+target goal 2989,3110,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10192
-route best 35t: Max cape: Tele to POH → Spirit tree: Port Sarim → walk 19
+route best 34t: Max cape: Tele to POH → Spirit tree: Port Sarim → walk 18
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Spirit tree: <col=bebebe>Port Sarim</col> - <col=40d0ff>7</col>
 guide WALK: Search the STASH unit: take the items
@@ -1196,14 +1284,14 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3058,3257,0 r10; row Spirit tree: Port Sarim [Tree, 7: Port Sarim]; done STEP_CHANGES
 target to 3050,3237,0; goal 3050,3237,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3047,3237,0 r3; done STEP_CHANGES
+target goal 3047,3237,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10194
-route best 1t: walk 1
+route best 0t: walk 0
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1213,14 +1301,35 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 3303,3289,0; goal 3303,3289,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3299,3289,0 r3; done STEP_CHANGES
+target goal 3299,3289,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10196
-route best 36t: walk 36
+route best 66t: Max cape: Tele to POH → Portal nexus: Draynor Manor → walk 24 → walk 25
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Draynor Manor</col> - <col=40d0ff>X</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Spin
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3109,3351,0 r10; row Portal nexus: Draynor Manor []; done STEP_CHANGES
+target to 3089,3331,0; goal 3089,3331,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3088,3336,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10196 @start 1
+route best 50t: walk 25 → walk 25
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1230,14 +1339,14 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 3089,3331,0; goal 3089,3331,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3088,3336,0 r3; done STEP_CHANGES
+target goal 3088,3336,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10198
-route best 56t: walk 56
+route best 53t: walk 52 → walk 1
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1247,7 +1356,24 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 3163,3297,0; goal 3163,3297,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3159,3298,0 r3; done STEP_CHANGES
+target goal 3159,3298,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10198 @start 1
+route best 54t: walk 53 → walk 1
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Think
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 3163,3297,0; goal 3163,3297,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3159,3298,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
@@ -1260,7 +1386,7 @@ route needs - Iron chainbody
 route needs - Longbow
 
 # emote:10202
-route best 20t: Max cape: POH Portals: Rimmington → walk 15
+route best 14t: Max cape: POH Portals: Rimmington → walk 9
 guide TELEPORT: Max cape: <col=bebebe>Rimmington</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1272,14 +1398,14 @@ guide ACT: Talk to Uri
 target goal 2954,3224,0 r10; row Max cape: POH Portals: Rimmington []; done STEP_CHANGES
 target to 2976,3239,0; goal 2976,3239,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2976,3238,0 r3; done STEP_CHANGES
+target goal 2976,3238,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10204
-route best 51t: Achievement diary cape: D. Toby → walk 45
+route best 48t: Achievement diary cape: D. Toby → walk 42
 guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1291,14 +1417,14 @@ guide ACT: Talk to Uri
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target to 3214,3490,0; goal 3214,3490,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3209,3492,0 r3; done STEP_CHANGES
+target goal 3209,3492,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10206
-route best 37t: Max cape: Fishing Teleports: Fishing Guild → walk 32
+route best 33t: Max cape: Fishing Teleports: Fishing Guild → walk 28
 guide TELEPORT: Max cape: <col=bebebe>Fishing Guild</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1310,14 +1436,14 @@ guide ACT: Talk to Uri
 target goal 2604,3401,0 r10; row Max cape: Fishing Teleports: Fishing Guild []; done STEP_CHANGES
 target to 2635,3386,2; goal 2635,3386,2 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2635,3385,2 r3; done STEP_CHANGES
+target goal 2635,3385,2 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10208
-route best 9t: walk 9
+route best 4t: walk 4
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1327,14 +1453,14 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 3043,3371,0; goal 3043,3371,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3045,3376,0 r3; done STEP_CHANGES
+target goal 3045,3376,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10210
-route best 26t: Max cape: POH Portals: Taverley → walk 21
+route best 26t: Max cape: POH Portals: Taverley → walk 20 → walk 1
 guide TELEPORT: Max cape: <col=bebebe>Taverley</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1346,14 +1472,33 @@ guide ACT: Talk to Uri
 target goal 2894,3465,0 r10; row Max cape: POH Portals: Taverley []; done STEP_CHANGES
 target to 2924,3477,0; goal 2924,3477,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2924,3478,0 r3; done STEP_CHANGES
+target goal 2924,3478,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10210 @start 1
+route best 26t: Max cape: POH Portals: Taverley → walk 20 → walk 1
+guide TELEPORT: Max cape: <col=bebebe>Taverley</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Cheer
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2894,3465,0 r10; row Max cape: POH Portals: Taverley []; done STEP_CHANGES
+target to 2924,3477,0; goal 2924,3477,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2924,3478,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10212
-route best 36t: Max cape: Tele to POH → Jewellery box: 5. Burthorpe → walk 21
+route best 32t: Max cape: Tele to POH → Jewellery box: 5. Burthorpe → walk 17
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Burthorpe</col> - <col=40d0ff>5</col>
 guide EXIT: Climb down the stairs
@@ -1367,7 +1512,7 @@ guide ACT: Talk to Uri
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2899,3553,0 r10; row Jewellery box: 5. Burthorpe [Burthorpe]; done STEP_CHANGES
 target to 2899,3565,0; goal 2205,4933,1 r10; exit 4624 Climb-down; done STEP_CHANGES
-target goal 2207,4952,0 r3; done STEP_CHANGES
+target goal 2207,4952,0 r0; done STEP_CHANGES
 target tab EQUIPMENT; done SLOTS_EMPTY
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
@@ -1376,7 +1521,7 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10214
-route best 15t: Achievement diary cape: 5. Flax keeper → walk 9
+route best 11t: Achievement diary cape: 5. Flax keeper → walk 5
 guide TELEPORT: Achievement diary cape: <col=bebebe>Flax keeper</col> - <col=40d0ff>5</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1388,14 +1533,14 @@ guide ACT: Talk to Uri
 target goal 2744,3443,0 r10; row Achievement diary cape: 5. Flax keeper []; done STEP_CHANGES
 target to 2764,3438,0; goal 2764,3438,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2759,3445,0 r3; done STEP_CHANGES
+target goal 2759,3445,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10216
-route best 14t: walk 14
+route best 13t: walk 13
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1405,15 +1550,16 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 2608,3284,0; goal 2608,3284,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2607,3282,0 r3; done STEP_CHANGES
+target goal 2607,3282,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10218
-route best 5t (rank 8): Ring of the elements: Air {charge:26818=1}
+route best 5t: Ring of the elements: Air → walk 0 {charge:26818=1}
 guide TELEPORT: Ring of the elements: <col=bebebe>Air</col>
+guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
 guide ACT: Equip the items
@@ -1421,15 +1567,54 @@ guide ACT: Perform Spin
 guide ACT: Equip the items
 guide ACT: Talk to Uri
 target goal 2981,3276,0 r10; row Ring of the elements: Air []; done STEP_CHANGES
+target to 2981,3278,0; goal 2981,3278,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2981,3276,0 r3; done STEP_CHANGES
+target goal 2981,3276,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10218 @start 1
+route best 5t (rank 8): Ring of the elements: Air → walk 0 {charge:26818=1}
+guide TELEPORT: Ring of the elements: <col=bebebe>Air</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Spin
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2981,3276,0 r10; row Ring of the elements: Air []; done STEP_CHANGES
+target to 2981,3278,0; goal 2981,3278,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2981,3276,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10218 @start 2
+route best 5t: Ring of the elements: Air → walk 0 {charge:26818=1}
+guide TELEPORT: Ring of the elements: <col=bebebe>Air</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Spin
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 2981,3276,0 r10; row Ring of the elements: Air []; done STEP_CHANGES
+target to 2981,3278,0; goal 2981,3278,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2981,3276,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10220
-route best 15t: Max cape: Fishing Teleports: Fishing Guild → walk 10
+route best 14t: Max cape: Fishing Teleports: Fishing Guild → walk 9
 guide TELEPORT: Max cape: <col=bebebe>Fishing Guild</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1441,14 +1626,14 @@ guide ACT: Talk to Uri
 target goal 2604,3401,0 r10; row Max cape: Fishing Teleports: Fishing Guild []; done STEP_CHANGES
 target to 2608,3393,0; goal 2608,3393,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2610,3391,0 r3; done STEP_CHANGES
+target goal 2610,3391,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10222
-route best 32t: walk 32
+route best 34t: walk 32 → walk 3
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1458,14 +1643,14 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 2756,3399,0; goal 2756,3399,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2757,3401,0 r3; done STEP_CHANGES
+target goal 2757,3401,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10224
-route best 37t (rank 39): Fishing Trawler Minigame Teleport → walk 14 {cooldown:888=1}
+route best 34t (rank 35): Fishing Trawler Minigame Teleport → walk 11 {cooldown:888=1}
 guide TELEPORT: Minigame teleport: <col=bebebe>Fishing Trawler</col>
 guide WALK_TO_CLUE: Walk to the clue
 guide ACT: Take off everything
@@ -1475,7 +1660,7 @@ guide ACT: Take off everything
 guide ACT: Equip the items
 guide ACT: Talk to Uri
 target goal 2658,3157,0 r10; row Fishing Trawler Minigame Teleport []; done STEP_CHANGES
-target goal 2676,3169,0 r3; done STEP_CHANGES
+target goal 2676,3169,0 r0; done STEP_CHANGES
 target tab EQUIPMENT; done SLOTS_EMPTY
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
@@ -1484,7 +1669,7 @@ target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10226
-route best 49t: Max cape: Tele to POH → Portal nexus: Seers' Village → walk 32
+route best 50t: Max cape: Tele to POH → Portal nexus: Seers' Village → walk 31 → walk 2
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Seers' Village</col> - <col=40d0ff>H</col>
 guide WALK: Search the STASH unit: take the items
@@ -1498,14 +1683,35 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2726,3487,0 r10; row Portal nexus: Seers' Village []; done STEP_CHANGES
 target to 2735,3534,0; goal 2735,3534,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2741,3536,0 r3; done STEP_CHANGES
+target goal 2741,3536,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10226 @start 1
+route best 50t: Max cape: Tele to POH → Portal nexus: Seers' Village → walk 31 → walk 2
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Seers' Village</col> - <col=40d0ff>H</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Laugh
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 2726,3487,0 r10; row Portal nexus: Seers' Village []; done STEP_CHANGES
+target to 2735,3534,0; goal 2735,3534,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2741,3536,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10228
-route best 43t: Max cape: Tele to POH → Portal nexus: Senntisten → walk 26
+route best 39t: Max cape: Tele to POH → Portal nexus: Senntisten → walk 19 → walk 3
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Senntisten</col> - <col=40d0ff>9</col>
 guide WALK: Search the STASH unit: take the items
@@ -1519,14 +1725,35 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3320,3337,0 r10; row Portal nexus: Senntisten []; done STEP_CHANGES
 target to 3353,3343,0; goal 3353,3343,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3361,3339,0 r3; done STEP_CHANGES
+target goal 3362,3340,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10228 @start 1
+route best 39t: Max cape: Tele to POH → Portal nexus: Senntisten → walk 19 → walk 3
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Senntisten</col> - <col=40d0ff>9</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Clap
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3320,3337,0 r10; row Portal nexus: Senntisten []; done STEP_CHANGES
+target to 3353,3343,0; goal 3353,3343,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3362,3340,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10230
-route best 19t (rank 22): Ring of the elements: Earth → walk 14 {charge:26818=1}
+route best 19t: Ring of the elements: Earth → walk 12 → walk 3 {charge:26818=1}
 guide TELEPORT: Ring of the elements: <col=bebebe>Earth</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1538,14 +1765,33 @@ guide ACT: Talk to Uri
 target goal 3288,3468,0 r10; row Ring of the elements: Earth []; done STEP_CHANGES
 target to 3298,3490,0; goal 3298,3490,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3307,3491,0 r3; done STEP_CHANGES
+target goal 3307,3491,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:10230 @start 1
+route best 19t (rank 22): Ring of the elements: Earth → walk 12 → walk 3 {charge:26818=1}
+guide TELEPORT: Ring of the elements: <col=bebebe>Earth</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Wave
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 3288,3468,0 r10; row Ring of the elements: Earth []; done STEP_CHANGES
+target to 3298,3490,0; goal 3298,3490,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3307,3491,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:10232
-route best 21t: Max cape: Tele to POH → Jewellery box: 1. Emir's Arena → walk 5
+route best 20t: Max cape: Tele to POH → Jewellery box: 1. Emir's Arena → walk 4
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Emir's Arena</col> - <col=40d0ff>1</col>
 guide WALK: Search the STASH unit: take the items
@@ -1559,14 +1805,14 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3315,3235,0 r10; row Jewellery box: 1. Emir's Arena [Emir's Arena]; done STEP_CHANGES
 target to 3316,3242,0; goal 3316,3242,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3314,3241,0 r3; done STEP_CHANGES
+target goal 3314,3241,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:12162
-route best 21t: walk 21
+route best 40t: walk 37 → walk 4
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1576,14 +1822,31 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 3211,3456,0; goal 3211,3456,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3213,3463,0 r3; done STEP_CHANGES
+target goal 3213,3463,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12162 @start 1
+route best 29t: walk 26 → walk 4
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Spin
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 3211,3456,0; goal 3211,3456,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3213,3463,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:12164
-route best 1t: walk 1
+route best 44t: walk 41 → walk 4
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
 guide WALK_TO_CLUE: Walk to the clue
@@ -1593,14 +1856,31 @@ guide ACT: Equip the items
 guide ACT: Talk to Uri
 target to 2941,3339,0; goal 2941,3339,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 2945,3335,0 r3; done STEP_CHANGES
+target goal 2945,3335,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:12164 @start 1
+route best 8t: walk 5 → walk 4
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Wave
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target to 2941,3339,0; goal 2941,3339,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 2945,3335,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:19831
-route best 22t: Max cape: Tele to POH → Jewellery box: L. Grand Exchange → walk 6
+route best 27t: Max cape: Tele to POH → Jewellery box: L. Grand Exchange → walk 9 → walk 2
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Grand Exchange</col> - <col=40d0ff>L</col>
 guide WALK: Search the STASH unit: take the items
@@ -1614,14 +1894,35 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3163,3478,0 r10; row Jewellery box: L. Grand Exchange [Grand Exchange]; done STEP_CHANGES
 target to 3159,3464,0; goal 3159,3464,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3165,3467,0 r3; done STEP_CHANGES
+target goal 3165,3467,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:19831 @start 1
+route best 27t: Max cape: Tele to POH → Jewellery box: L. Grand Exchange → walk 9 → walk 2
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Jewellery box: <col=bebebe>Grand Exchange</col> - <col=40d0ff>L</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Dance
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 3163,3478,0 r10; row Jewellery box: L. Grand Exchange [Grand Exchange]; done STEP_CHANGES
+target to 3159,3464,0; goal 3159,3464,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 3165,3467,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:19833
-route best 29t: Achievement diary cape: D. Toby → walk 23
+route best 28t: Achievement diary cape: D. Toby → walk 22
 guide TELEPORT: Achievement diary cape: <col=bebebe>Toby</col> - <col=40d0ff>D</col>
 guide WALK: Search the STASH unit: take the items
 guide ACT: Search the STASH unit: take the items
@@ -1633,14 +1934,14 @@ guide ACT: Talk to Uri
 target goal 3224,3415,0 r10; row Achievement diary cape: D. Toby []; done STEP_CHANGES
 target to 3252,3404,0; goal 3252,3404,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 3253,3401,0 r3; done STEP_CHANGES
+target goal 3253,3401,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
 target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
 
 # emote:28914
-route best 46t: Max cape: Tele to POH → Portal nexus: Civitas illa Fortis → walk 29
+route best 53t: Max cape: Tele to POH → Portal nexus: Civitas illa Fortis → walk 28 → walk 8
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Civitas illa Fortis</col> - <col=40d0ff>6</col>
 guide WALK: Search the STASH unit: take the items
@@ -1654,7 +1955,28 @@ target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 1681,3133,0 r10; row Portal nexus: Civitas illa Fortis []; done STEP_CHANGES
 target to 1723,3153,0; goal 1723,3153,0 r3; done STEP_CHANGES
 target done STASH_WITHDRAWN
-target goal 1712,3163,0 r3; done STEP_CHANGES
+target goal 1712,3163,0 r0; done STEP_CHANGES
+target tab INVENTORY; done WORN
+target tab EMOTES; done URI_HERE
+target tab INVENTORY; done WORN
+target npcs [1774, 1775, 1776, 6584, 7311, 7313, 8638]; option Talk-to; done STEP_CHANGES
+
+# emote:28914 @start 1
+route best 53t: Max cape: Tele to POH → Portal nexus: Civitas illa Fortis → walk 28 → walk 8
+guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
+guide TELEPORT: Portal nexus: <col=bebebe>Civitas illa Fortis</col> - <col=40d0ff>6</col>
+guide WALK: Search the STASH unit: take the items
+guide ACT: Search the STASH unit: take the items
+guide WALK_TO_CLUE: Walk to the clue
+guide ACT: Equip the items
+guide ACT: Perform Yawn
+guide ACT: Equip the items
+guide ACT: Talk to Uri
+target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
+target goal 1681,3133,0 r10; row Portal nexus: Civitas illa Fortis []; done STEP_CHANGES
+target to 1723,3153,0; goal 1723,3153,0 r3; done STEP_CHANGES
+target done STASH_WITHDRAWN
+target goal 1712,3163,0 r0; done STEP_CHANGES
 target tab INVENTORY; done WORN
 target tab EMOTES; done URI_HERE
 target tab INVENTORY; done WORN
@@ -1667,10 +1989,38 @@ route needs - Right eye patch
 route needs - Bronze scimitar
 
 # map:12179
-route best 20t (rank 23): Ring of the elements: Fire → walk 15 {charge:26818=1}
+route best 23t: Max cape: Crafting Guild → walk 4 → bank → Ring of the elements: Fire → walk 1 {charge:26818=1} withdraw [26818, 952]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
 guide TELEPORT: Ring of the elements: <col=bebebe>Fire</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Ring of the elements, Spade]; done STEP_CHANGES
+target bank items [26818, 952]; withdraw lines [Ring of the elements, Spade]; done STEP_CHANGES
+target goal 3314,3279,0 r10; row Ring of the elements: Fire []; done STEP_CHANGES
+target goal 3300,3291,0 r0; done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
+
+# map:12179 @start 1
+route best 7t: walk 7
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 3300,3291,0 r0; done STEP_CHANGES
+target act items [27873, 952]; act option Dig; done STEP_CHANGES
+
+# map:12179 @start 2
+route best 21t: Max cape: Crafting Guild → walk 4 → bank → Ring of the elements: Fire → walk 1 {charge:26818=1} withdraw [26818]
+guide TELEPORT: Max cape: <col=bebebe>Crafting Guild</col>
+guide BANK: Withdraw from the bank:
+guide WITHDRAW: Withdraw from the bank:
+guide TELEPORT: Ring of the elements: <col=bebebe>Fire</col>
+guide WALK_TO_CLUE: Walk to the dig spot
+guide ACT: Dig
+target goal 2931,3286,0 r10; row Max cape: Crafting Guild []; done STEP_CHANGES
+target to 2935,3280,0; withdraw lines [Ring of the elements]; done STEP_CHANGES
+target bank items [26818]; withdraw lines [Ring of the elements]; done STEP_CHANGES
 target goal 3314,3279,0 r10; row Ring of the elements: Fire []; done STEP_CHANGES
 target goal 3300,3291,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
@@ -1683,29 +2033,29 @@ target goal 3108,3262,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:2713
-route best 31t: Max cape: Tele to POH → Jewellery box: B. Champions' Guild → walk 15
+route best 30t: Max cape: Tele to POH → Jewellery box: B. Champions' Guild → walk 14
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Champions' Guild</col> - <col=40d0ff>B</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3192,3368,0 r10; row Jewellery box: B. Champions' Guild [Champions' Guild]; done STEP_CHANGES
-target goal 3166,3361,0 r0; done STEP_CHANGES
+target goal 3167,3360,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:2716
-route best 47t: Max cape: Tele to POH → Portal nexus: Senntisten → walk 30
+route best 46t: Max cape: Tele to POH → Portal nexus: Senntisten → walk 29
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Portal nexus: <col=bebebe>Senntisten</col> - <col=40d0ff>9</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 3320,3337,0 r10; row Portal nexus: Senntisten []; done STEP_CHANGES
-target goal 3290,3374,0 r0; done STEP_CHANGES
+target goal 3290,3373,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:2719
-route best 41t: walk 41
+route best 39t: walk 39
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3043,3398,0 r0; done STEP_CHANGES
@@ -1723,21 +2073,21 @@ target goal 2612,3482,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:3518
-route best 17t: walk 17
+route best 4t: walk 4
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
-target goal 3110,3152,0 r0; done STEP_CHANGES
+target goal 3109,3153,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:7236
-route best 29t: walk 29
+route best 27t: walk 27
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 2970,3415,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # music:23155
-route best 19t: Max cape: Tele to POH → Jewellery box: M. Falador Park → walk 5
+route best 17t: Max cape: Tele to POH → Jewellery box: M. Falador Park → walk 3
 guide TELEPORT: Max cape: <col=bebebe>Tele to POH</col>
 guide TELEPORT: Jewellery box: <col=bebebe>Falador Park</col> - <col=40d0ff>M</col>
 guide WALK_TO_CLUE: Play Vision
@@ -1745,52 +2095,52 @@ guide ACT: Play Vision
 guide ACT: Talk to Cecilia
 target goal 1858,7051,0 r10; row Max cape: Tele to POH []; done STEP_CHANGES
 target goal 2995,3375,0 r10; row Jewellery box: M. Falador Park [Falador Park]; done STEP_CHANGES
-target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r0; done STEP_CHANGES
 target tab MUSIC; track Vision; done TRACK_PLAYING
 target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 
 # music:23156
-route best 1t: walk 1
+route best 0t: walk 0
 guide WALK_TO_CLUE: Play The Forlorn Homestead
 guide ACT: Play The Forlorn Homestead
 guide ACT: Talk to Cecilia
-target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r0; done STEP_CHANGES
 target tab MUSIC; track The Forlorn Homestead; done TRACK_PLAYING
 target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 
 # music:23157
-route best 1t: walk 1
+route best 0t: walk 0
 guide WALK_TO_CLUE: Play Tiptoe
 guide ACT: Play Tiptoe
 guide ACT: Talk to Cecilia
-target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r0; done STEP_CHANGES
 target tab MUSIC; track Tiptoe; done TRACK_PLAYING
 target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 
 # music:23158
-route best 1t: walk 1
+route best 0t: walk 0
 guide WALK_TO_CLUE: Play Rugged Terrain
 guide ACT: Play Rugged Terrain
 guide ACT: Talk to Cecilia
-target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r0; done STEP_CHANGES
 target tab MUSIC; track Rugged Terrain; done TRACK_PLAYING
 target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 
 # music:23159
-route best 1t: walk 1
+route best 0t: walk 0
 guide WALK_TO_CLUE: Play On the Shore
 guide ACT: Play On the Shore
 guide ACT: Talk to Cecilia
-target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r0; done STEP_CHANGES
 target tab MUSIC; track On the Shore; done TRACK_PLAYING
 target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 
 # music:23160
-route best 1t: walk 1
+route best 0t: walk 0
 guide WALK_TO_CLUE: Play Alone
 guide ACT: Play Alone
 guide ACT: Talk to Cecilia
-target tab MUSIC; goal 2990,3384,0 r3; done STEP_CHANGES
+target tab MUSIC; goal 2990,3384,0 r0; done STEP_CHANGES
 target tab MUSIC; track Alone; done TRACK_PLAYING
 target npc names [cecilia]; option Talk-to; done STEP_CHANGES
 

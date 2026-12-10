@@ -12,11 +12,11 @@ target goal 3230,3209,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
 # map:23068
-route best 30t: Achievement diary cape: B. Mikasi → walk 24
+route best 28t: Achievement diary cape: B. Mikasi → walk 22
 guide TELEPORT: Achievement diary cape: <col=bebebe>Mikasi</col> - <col=40d0ff>B</col>
 guide WALK_TO_CLUE: Walk to the dig spot
 guide ACT: Dig
 target goal 3239,3220,0 r10; row Achievement diary cape: B. Mikasi []; done STEP_CHANGES
-target goal 3203,3213,0 r0; done STEP_CHANGES
+target goal 3202,3212,0 r0; done STEP_CHANGES
 target act items [27873, 952]; act option Dig; done STEP_CHANGES
 
