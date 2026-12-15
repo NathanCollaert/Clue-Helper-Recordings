@@ -483,6 +483,126 @@ maxed	Penance healers runners and more, obtaining this body often gives much dep
 maxed	Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.	3221 3218 0	59		TELEPORT | Quest point cape: Legends' Guild | 3221 3218 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3041 4532 0 | 26 >> WALK |  | 3041 4532 0 | 3030 4522 0 | 12
 maxed	Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.	2662 3305 0	59		TELEPORT | Quest point cape: Legends' Guild | 2662 3305 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3041 4532 0 | 26 >> WALK |  | 3041 4532 0 | 3030 4522 0 | 12
 maxed	Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.	1697 3140 0	59		TELEPORT | Quest point cape: Legends' Guild | 1697 3140 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3041 4532 0 | 26 >> WALK |  | 3041 4532 0 | 3030 4522 0 | 12
+maxed, every teleport	10180	3221 3218 0	47		TELEPORT | Ring of the elements: Water | 3221 3218 0 | 3170 3155 0 | 10 >> WALK |  | 3170 3155 0 | 3203 3169 0 | 37
+maxed, every teleport	10180	2662 3305 0	47		TELEPORT | Ring of the elements: Water | 2662 3305 0 | 3170 3155 0 | 10 >> WALK |  | 3170 3155 0 | 3203 3169 0 | 37
+maxed, every teleport	10180	1697 3140 0	47		TELEPORT | Ring of the elements: Water | 1697 3140 0 | 3170 3155 0 | 10 >> WALK |  | 3170 3155 0 | 3203 3169 0 | 37
+maxed, every teleport	10218	3221 3218 0	10		TELEPORT | Ring of the elements: Air | 3221 3218 0 | 2981 3276 0 | 10 >> WALK |  | 2981 3276 0 | 2981 3276 0 | 0
+maxed, every teleport	10218	2662 3305 0	10		TELEPORT | Ring of the elements: Air | 2662 3305 0 | 2981 3276 0 | 10 >> WALK |  | 2981 3276 0 | 2981 3276 0 | 0
+maxed, every teleport	10218	1697 3140 0	10		TELEPORT | Ring of the elements: Air | 1697 3140 0 | 2981 3276 0 | 10 >> WALK |  | 2981 3276 0 | 2981 3276 0 | 0
+maxed, every teleport	10256	3221 3218 0	90		TELEPORT | Fenkenstrain's Castle tablet | 3221 3218 0 | 3548 3529 0 | 10 >> WALK |  | 3548 3529 0 | 3504 3576 0 | 80
+maxed, every teleport	10256	2662 3305 0	90		TELEPORT | Fenkenstrain's Castle tablet | 2662 3305 0 | 3548 3529 0 | 10 >> WALK |  | 3548 3529 0 | 3504 3576 0 | 80
+maxed, every teleport	10256	1697 3140 0	90		TELEPORT | Fenkenstrain's Castle tablet | 1697 3140 0 | 3548 3529 0 | 10 >> WALK |  | 3548 3529 0 | 3504 3576 0 | 80
+maxed, every teleport	12035	3221 3218 0	137		TELEPORT | Necklace of passage: Eagle's Eyrie | 3221 3218 0 | 3405 3158 0 | 10 >> WALK |  | 3405 3158 0 | 3510 3074 0 | 127
+maxed, every teleport	12035	2662 3305 0	137		TELEPORT | Necklace of passage: Eagle's Eyrie | 2662 3305 0 | 3405 3158 0 | 10 >> WALK |  | 3405 3158 0 | 3510 3074 0 | 127
+maxed, every teleport	12035	1697 3140 0	137		TELEPORT | Necklace of passage: Eagle's Eyrie | 1697 3140 0 | 3405 3158 0 | 10 >> WALK |  | 3405 3158 0 | 3510 3074 0 | 127
+maxed, every teleport	12074	3221 3218 0	87		TELEPORT | Enchanted lyre (i): Neitiznot | 3221 3218 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2375 3850 0 | 77
+maxed, every teleport	12074	2662 3305 0	87		TELEPORT | Enchanted lyre (i): Neitiznot | 2662 3305 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2375 3850 0 | 77
+maxed, every teleport	12074	1697 3140 0	87		TELEPORT | Enchanted lyre (i): Neitiznot | 1697 3140 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2375 3850 0 | 77
+maxed, every teleport	12094	3221 3218 0	36		TELEPORT | Enchanted lyre (i): Neitiznot | 3221 3218 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2359 3799 0 | 26
+maxed, every teleport	12094	2662 3305 0	36		TELEPORT | Enchanted lyre (i): Neitiznot | 2662 3305 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2359 3799 0 | 26
+maxed, every teleport	12094	1697 3140 0	36		TELEPORT | Enchanted lyre (i): Neitiznot | 1697 3140 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2359 3799 0 | 26
+maxed, every teleport	12132	3221 3218 0	86		TELEPORT | Moonclan tablet | 3221 3218 0 | 2113 3915 0 | 10 >> WALK |  | 2113 3915 0 | 2150 3866 0 | 76
+maxed, every teleport	12132	2662 3305 0	86		TELEPORT | Moonclan tablet | 2662 3305 0 | 2113 3915 0 | 10 >> WALK |  | 2113 3915 0 | 2150 3866 0 | 76
+maxed, every teleport	12132	1697 3140 0	86		TELEPORT | Moonclan tablet | 1697 3140 0 | 2113 3915 0 | 10 >> WALK |  | 2113 3915 0 | 2150 3866 0 | 76
+maxed, every teleport	12152	3221 3218 0	38		TELEPORT | Catherby tablet | 3221 3218 0 | 2801 3449 0 | 10 >> WALK |  | 2801 3449 0 | 2799 3438 0 | 28
+maxed, every teleport	12152	2662 3305 0	38		TELEPORT | Catherby tablet | 2662 3305 0 | 2801 3449 0 | 10 >> WALK |  | 2801 3449 0 | 2799 3438 0 | 28
+maxed, every teleport	12152	1697 3140 0	38		TELEPORT | Catherby tablet | 1697 3140 0 | 2801 3449 0 | 10 >> WALK |  | 2801 3449 0 | 2799 3438 0 | 28
+maxed, every teleport	12177	3221 3218 0	18		TELEPORT | Combat bracelet: Monastery | 3221 3218 0 | 3052 3490 0 | 10 >> WALK |  | 3052 3490 0 | 3054 3484 0 | 8
+maxed, every teleport	12177	2662 3305 0	18		TELEPORT | Combat bracelet: Monastery | 2662 3305 0 | 3052 3490 0 | 10 >> WALK |  | 3052 3490 0 | 3054 3484 0 | 8
+maxed, every teleport	12177	1697 3140 0	18		TELEPORT | Combat bracelet: Monastery | 1697 3140 0 | 3052 3490 0 | 10 >> WALK |  | 3052 3490 0 | 3054 3484 0 | 8
+maxed, every teleport	12548	3221 3218 0	106		TELEPORT | Ring of dueling: Castle Wars | 3221 3218 0 | 2440 3090 0 | 10 >> WALK |  | 2440 3090 0 | 2477 3047 0 | 96
+maxed, every teleport	12548	2662 3305 0	106		TELEPORT | Ring of dueling: Castle Wars | 2662 3305 0 | 2440 3090 0 | 10 >> WALK |  | 2440 3090 0 | 2477 3047 0 | 96
+maxed, every teleport	12548	1697 3140 0	106		TELEPORT | Ring of dueling: Castle Wars | 1697 3140 0 | 2440 3090 0 | 10 >> WALK |  | 2440 3090 0 | 2477 3047 0 | 96
+maxed, every teleport	12590	3221 3218 0	10		TELEPORT | Skull sceptre | 3221 3218 0 | 3081 3421 0 | 10 >> WALK |  | 3081 3421 0 | 3081 3421 0 | 0
+maxed, every teleport	12590	2662 3305 0	10		TELEPORT | Skull sceptre | 2662 3305 0 | 3081 3421 0 | 10 >> WALK |  | 3081 3421 0 | 3081 3421 0 | 0
+maxed, every teleport	12590	1697 3140 0	10		TELEPORT | Skull sceptre | 1697 3140 0 | 3081 3421 0 | 10 >> WALK |  | 3081 3421 0 | 3081 3421 0 | 0
+maxed, every teleport	19760	3221 3218 0	178		TELEPORT | Quest point cape: Legends' Guild | 3221 3218 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 1455 3658 0 | 26 >> WALK |  | 1455 3658 0 | 1444 3613 0 | 55 >> TELEPORT | Kharedst's memoirs: History and Hearsay | 1444 3613 0 | 1478 3576 0 | 10 >> WALK |  | 1478 3576 0 | 1506 3590 2 | 66
+maxed, every teleport	19760	2662 3305 0	178		TELEPORT | Quest point cape: Legends' Guild | 2662 3305 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 1455 3658 0 | 26 >> WALK |  | 1455 3658 0 | 1444 3613 0 | 55 >> TELEPORT | Book of the dead: History and Hearsay | 1444 3613 0 | 1478 3576 0 | 10 >> WALK |  | 1478 3576 0 | 1506 3590 2 | 66
+maxed, every teleport	19760	1697 3140 0	178		TELEPORT | Quest point cape: Legends' Guild | 1697 3140 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 1455 3658 0 | 26 >> WALK |  | 1455 3658 0 | 1444 3613 0 | 55 >> TELEPORT | Kharedst's memoirs: History and Hearsay | 1444 3613 0 | 1478 3576 0 | 10 >> WALK |  | 1478 3576 0 | 1506 3590 2 | 66
+maxed, every teleport	19790	3221 3218 0	10		TELEPORT | Ardougne Teleport | 3221 3218 0 | 2662 3305 0 | 8 >> WALK |  | 2662 3305 0 | 2666 3304 0 | 2
+maxed, every teleport	19790	2662 3305 0	2		WALK |  | 2662 3305 0 | 2666 3304 0 | 2
+maxed, every teleport	19790	1697 3140 0	10		TELEPORT | Ardougne Teleport | 1697 3140 0 | 2662 3305 0 | 8 >> WALK |  | 2662 3305 0 | 2666 3304 0 | 2
+maxed, every teleport	19822	3221 3218 0	42		TELEPORT | Construction cape: Rimmington | 3221 3218 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 2932 3212 0 | 32
+maxed, every teleport	19822	2662 3305 0	42		TELEPORT | Construction cape: Rimmington | 2662 3305 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 2932 3212 0 | 32
+maxed, every teleport	19822	1697 3140 0	42		TELEPORT | Construction cape: Rimmington | 1697 3140 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 2932 3212 0 | 32
+maxed, every teleport	19856	3221 3218 0	18		TELEPORT | Enchanted lyre (i): Neitiznot | 3221 3218 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2336 3799 0 | 8
+maxed, every teleport	19856	2662 3305 0	18		TELEPORT | Enchanted lyre (i): Neitiznot | 2662 3305 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2336 3799 0 | 8
+maxed, every teleport	19856	1697 3140 0	18		TELEPORT | Enchanted lyre (i): Neitiznot | 1697 3140 0 | 2336 3802 0 | 10 >> WALK |  | 2336 3802 0 | 2336 3799 0 | 8
+maxed, every teleport	21525	3221 3218 0	16		TELEPORT | Volcanic Mine tablet | 3221 3218 0 | 3811 3813 0 | 10 >> WALK |  | 3811 3813 0 | 3816 3810 0 | 6
+maxed, every teleport	21525	2662 3305 0	16		TELEPORT | Volcanic Mine tablet | 2662 3305 0 | 3811 3813 0 | 10 >> WALK |  | 3811 3813 0 | 3816 3810 0 | 6
+maxed, every teleport	21525	1697 3140 0	16		TELEPORT | Volcanic Mine tablet | 1697 3140 0 | 3811 3813 0 | 10 >> WALK |  | 3811 3813 0 | 3816 3810 0 | 6
+maxed, every teleport	23140	3221 3218 0	16		TELEPORT | Ring of wealth: Falador Park | 3221 3218 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23140	2662 3305 0	16		TELEPORT | Ring of wealth: Falador Park | 2662 3305 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23140	1697 3140 0	16		TELEPORT | Ring of wealth: Falador Park | 1697 3140 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23159	3221 3218 0	16		TELEPORT | Ring of wealth: Falador Park | 3221 3218 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23159	2662 3305 0	16		TELEPORT | Ring of wealth: Falador Park | 2662 3305 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23159	1697 3140 0	16		TELEPORT | Ring of wealth: Falador Park | 1697 3140 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23180	3221 3218 0	16		TELEPORT | Ring of wealth: Falador Park | 3221 3218 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23180	2662 3305 0	16		TELEPORT | Ring of wealth: Falador Park | 2662 3305 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	23180	1697 3140 0	16		TELEPORT | Ring of wealth: Falador Park | 1697 3140 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 2990 3384 0 | 6
+maxed, every teleport	2678	3221 3218 0	15		WALK |  | 3221 3218 0 | 3228 3212 1 | 15
+maxed, every teleport	2678	2662 3305 0	23		TELEPORT | Lumbridge Teleport | 2662 3305 0 | 3221 3218 0 | 8 >> WALK |  | 3221 3218 0 | 3228 3212 1 | 15
+maxed, every teleport	2678	1697 3140 0	23		TELEPORT | Lumbridge Teleport | 1697 3140 0 | 3221 3218 0 | 8 >> WALK |  | 3221 3218 0 | 3228 3212 1 | 15
+maxed, every teleport	2695	3221 3218 0	84		TELEPORT | Construction cape: Rimmington | 3221 3218 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 3012 3222 0 | 74
+maxed, every teleport	2695	2662 3305 0	84		TELEPORT | Construction cape: Rimmington | 2662 3305 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 3012 3222 0 | 74
+maxed, every teleport	2695	1697 3140 0	84		TELEPORT | Construction cape: Rimmington | 1697 3140 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 3012 3222 0 | 74
+maxed, every teleport	2716	3221 3218 0	68		TELEPORT | Senntisten tablet | 3221 3218 0 | 3320 3337 0 | 10 >> WALK |  | 3320 3337 0 | 3290 3373 0 | 58
+maxed, every teleport	2716	2662 3305 0	68		TELEPORT | Senntisten tablet | 2662 3305 0 | 3320 3337 0 | 10 >> WALK |  | 3320 3337 0 | 3290 3373 0 | 58
+maxed, every teleport	2716	1697 3140 0	68		WALK |  | 1697 3140 0 | 3290 3373 0 | 68
+maxed, every teleport	2778	3221 3218 0	82		TELEPORT | Construction cape: Rimmington | 3221 3218 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 3014 3222 0 | 72
+maxed, every teleport	2778	2662 3305 0	82		TELEPORT | Construction cape: Rimmington | 2662 3305 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 3014 3222 0 | 72
+maxed, every teleport	2778	1697 3140 0	82		TELEPORT | Construction cape: Rimmington | 1697 3140 0 | 2954 3224 0 | 10 >> WALK |  | 2954 3224 0 | 3014 3222 0 | 72
+maxed, every teleport	2811	3221 3218 0	123		TELEPORT | Games necklace: Barbarian Outpost | 3221 3218 0 | 2520 3571 0 | 10 >> WALK |  | 2520 3571 0 | 2512 3467 0 | 113
+maxed, every teleport	2811	2662 3305 0	123		TELEPORT | Games necklace: Barbarian Outpost | 2662 3305 0 | 2520 3571 0 | 10 >> WALK |  | 2520 3571 0 | 2512 3467 0 | 113
+maxed, every teleport	2811	1697 3140 0	123		TELEPORT | Games necklace: Barbarian Outpost | 1697 3140 0 | 2520 3571 0 | 10 >> WALK |  | 2520 3571 0 | 2512 3467 0 | 113
+maxed, every teleport	2847	3221 3218 0	37		TELEPORT | Varrock Teleport | 3221 3218 0 | 3213 3424 0 | 8 >> WALK |  | 3213 3424 0 | 3233 3423 0 | 29
+maxed, every teleport	2847	2662 3305 0	37		TELEPORT | Varrock Teleport | 2662 3305 0 | 3213 3424 0 | 8 >> WALK |  | 3213 3424 0 | 3233 3423 0 | 29
+maxed, every teleport	2847	1697 3140 0	37		TELEPORT | Varrock Teleport | 1697 3140 0 | 3213 3424 0 | 8 >> WALK |  | 3213 3424 0 | 3233 3423 0 | 29
+maxed, every teleport	2934 2727 0	3221 3218 0	125		TELEPORT | Royal seed pod: Grand Tree | 3221 3218 0 | 2465 3495 0 | 22 >> WALK |  | 2465 3495 0 | 2934 2727 0 | 103
+maxed, every teleport	2934 2727 0	2662 3305 0	125		TELEPORT | Royal seed pod: Grand Tree | 2662 3305 0 | 2465 3495 0 | 22 >> WALK |  | 2465 3495 0 | 2934 2727 0 | 103
+maxed, every teleport	2934 2727 0	1697 3140 0	125		TELEPORT | Royal seed pod: Grand Tree | 1697 3140 0 | 2465 3495 0 | 22 >> WALK |  | 2465 3495 0 | 2934 2727 0 | 103
+maxed, every teleport	31270	3221 3218 0	88		TELEPORT | Quest point cape: Legends' Guild | 3221 3218 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3178 2447 0 | 26 >> WALK |  | 3178 2447 0 | 3169 8873 0 | 41
+maxed, every teleport	31270	2662 3305 0	88		TELEPORT | Quest point cape: Legends' Guild | 2662 3305 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3178 2447 0 | 26 >> WALK |  | 3178 2447 0 | 3169 8873 0 | 41
+maxed, every teleport	31270	1697 3140 0	88		TELEPORT | Quest point cape: Legends' Guild | 1697 3140 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3178 2447 0 | 26 >> WALK |  | 3178 2447 0 | 3169 8873 0 | 41
+maxed, every teleport	3498	3221 3218 0	70		TELEPORT | Ring of wealth: Falador Park | 3221 3218 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 3039 3342 0 | 60
+maxed, every teleport	3498	2662 3305 0	70		TELEPORT | Ring of wealth: Falador Park | 2662 3305 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 3039 3342 0 | 60
+maxed, every teleport	3498	1697 3140 0	70		TELEPORT | Ring of wealth: Falador Park | 1697 3140 0 | 2995 3375 0 | 10 >> WALK |  | 2995 3375 0 | 3039 3342 0 | 60
+maxed, every teleport	3520	3221 3218 0	51		TELEPORT | Watchtower Teleport: Yanille | 3221 3218 0 | 2584 3097 0 | 10 >> WALK |  | 2584 3097 0 | 2616 3077 0 | 41
+maxed, every teleport	3520	2662 3305 0	51		TELEPORT | Watchtower Teleport: Yanille | 2662 3305 0 | 2584 3097 0 | 10 >> WALK |  | 2584 3097 0 | 2616 3077 0 | 41
+maxed, every teleport	3520	1697 3140 0	51		TELEPORT | Watchtower Teleport: Yanille | 1697 3140 0 | 2584 3097 0 | 10 >> WALK |  | 2584 3097 0 | 2616 3077 0 | 41
+maxed, every teleport	3558	3221 3218 0	101		TELEPORT | Ghorrock tablet | 3221 3218 0 | 2976 3875 0 | 10 >> WALK |  | 2976 3875 0 | 2979 3865 0 | 11 >> TELEPORT | Obelisk: Level 50 Wilderness | 2979 3865 0 | 3307 3916 0 | 26 >> WALK |  | 3307 3916 0 | 3285 3942 0 | 54
+maxed, every teleport	3558	2662 3305 0	101		TELEPORT | Ghorrock tablet | 2662 3305 0 | 2976 3875 0 | 10 >> WALK |  | 2976 3875 0 | 2979 3865 0 | 11 >> TELEPORT | Obelisk: Level 50 Wilderness | 2979 3865 0 | 3307 3916 0 | 26 >> WALK |  | 3307 3916 0 | 3285 3942 0 | 54
+maxed, every teleport	3558	1697 3140 0	101		TELEPORT | Ghorrock tablet | 1697 3140 0 | 2976 3875 0 | 10 >> WALK |  | 2976 3875 0 | 2979 3865 0 | 11 >> TELEPORT | Obelisk: Level 50 Wilderness | 2979 3865 0 | 3307 3916 0 | 26 >> WALK |  | 3307 3916 0 | 3285 3942 0 | 54
+maxed, every teleport	3592	3221 3218 0	73		TELEPORT | Slayer ring: Stronghold | 3221 3218 0 | 2431 3422 0 | 10 >> WALK |  | 2431 3422 0 | 2387 3435 0 | 63
+maxed, every teleport	3592	2662 3305 0	73		TELEPORT | Slayer ring: Stronghold | 2662 3305 0 | 2431 3422 0 | 10 >> WALK |  | 2431 3422 0 | 2387 3435 0 | 63
+maxed, every teleport	3592	1697 3140 0	73		TELEPORT | Slayer ring: Stronghold | 1697 3140 0 | 2431 3422 0 | 10 >> WALK |  | 2431 3422 0 | 2387 3435 0 | 63
+maxed, every teleport	3617	3221 3218 0	41		TELEPORT | Achievement diary cape: 6. Pirate Jackie the Fruit | 3221 3218 0 | 2808 3192 0 | 12 >> WALK |  | 2808 3192 0 | 2791 3183 0 | 29
+maxed, every teleport	3617	2662 3305 0	41		TELEPORT | Achievement diary cape: 6. Pirate Jackie the Fruit | 2662 3305 0 | 2808 3192 0 | 12 >> WALK |  | 2808 3192 0 | 2791 3183 0 | 29
+maxed, every teleport	3617	1697 3140 0	41		TELEPORT | Achievement diary cape: 6. Pirate Jackie the Fruit | 1697 3140 0 | 2808 3192 0 | 12 >> WALK |  | 2808 3192 0 | 2791 3183 0 | 29
+maxed, every teleport	7256	3221 3218 0	143		TELEPORT | Necklace of passage: The Outpost | 3221 3218 0 | 2430 3349 0 | 10 >> WALK |  | 2430 3349 0 | 2339 3311 0 | 133
+maxed, every teleport	7256	2662 3305 0	143		TELEPORT | Necklace of passage: The Outpost | 2662 3305 0 | 2430 3349 0 | 10 >> WALK |  | 2430 3349 0 | 2339 3311 0 | 133
+maxed, every teleport	7256	1697 3140 0	143		TELEPORT | Necklace of passage: The Outpost | 1697 3140 0 | 2430 3349 0 | 10 >> WALK |  | 2430 3349 0 | 2339 3311 0 | 133
+maxed, every teleport	7296	3221 3218 0	80		TELEPORT | Skull sceptre | 3221 3218 0 | 3081 3421 0 | 10 >> WALK |  | 3081 3421 0 | 3082 3419 0 | 14 >> TELEPORT | Senntisten tablet | 3082 3419 0 | 3320 3337 0 | 10 >> WALK |  | 3320 3337 0 | 3353 3332 0 | 46
+maxed, every teleport	7296	2662 3305 0	80		TELEPORT | Skull sceptre | 2662 3305 0 | 3081 3421 0 | 10 >> WALK |  | 3081 3421 0 | 3082 3419 0 | 14 >> TELEPORT | Senntisten tablet | 3082 3419 0 | 3320 3337 0 | 10 >> WALK |  | 3320 3337 0 | 3353 3332 0 | 46
+maxed, every teleport	7296	1697 3140 0	80		TELEPORT | Skull sceptre | 1697 3140 0 | 3081 3421 0 | 10 >> WALK |  | 3081 3421 0 | 3082 3419 0 | 14 >> TELEPORT | Senntisten tablet | 3082 3419 0 | 3320 3337 0 | 10 >> WALK |  | 3320 3337 0 | 3353 3332 0 | 46
+maxed, every teleport	A book that preaches of some great figure, lending strength, might and vigour.	3221 3218 0	12		TELEPORT | Music cape: Falo the Bard | 3221 3218 0 | 2689 3547 0 | 10 >> WALK |  | 2689 3547 0 | 2689 3550 0 | 2
+maxed, every teleport	A book that preaches of some great figure, lending strength, might and vigour.	2662 3305 0	12		TELEPORT | Music cape: Falo the Bard | 2662 3305 0 | 2689 3547 0 | 10 >> WALK |  | 2689 3547 0 | 2689 3550 0 | 2
+maxed, every teleport	A book that preaches of some great figure, lending strength, might and vigour.	1697 3140 0	12		TELEPORT | Music cape: Falo the Bard | 1697 3140 0 | 2689 3547 0 | 10 >> WALK |  | 2689 3547 0 | 2689 3550 0 | 2
+maxed, every teleport	Beckon by a collection of crystalline maple trees. Beware of double agents! Equip Bryophyta's staff and a nature tiara.	3221 3218 0	147		TELEPORT | Achievement diary cape: F. Elder Gnome child | 3221 3218 0 | 2467 3459 0 | 12 >> WALK |  | 2467 3459 0 | 2461 3444 0 | 19 >> TELEPORT | Spirit tree: Prifddinas | 2461 3444 0 | 3274 6123 0 | 18 >> WALK |  | 3274 6123 0 | 2211 3427 0 | 98
+maxed, every teleport	Beckon by a collection of crystalline maple trees. Beware of double agents! Equip Bryophyta's staff and a nature tiara.	2662 3305 0	147		TELEPORT | Achievement diary cape: F. Elder Gnome child | 2662 3305 0 | 2467 3459 0 | 12 >> WALK |  | 2467 3459 0 | 2461 3444 0 | 19 >> TELEPORT | Spirit tree: Prifddinas | 2461 3444 0 | 3274 6123 0 | 18 >> WALK |  | 3274 6123 0 | 2211 3427 0 | 98
+maxed, every teleport	Beckon by a collection of crystalline maple trees. Beware of double agents! Equip Bryophyta's staff and a nature tiara.	1697 3140 0	147		TELEPORT | Achievement diary cape: F. Elder Gnome child | 1697 3140 0 | 2467 3459 0 | 12 >> WALK |  | 2467 3459 0 | 2461 3444 0 | 19 >> TELEPORT | Spirit tree: Prifddinas | 2461 3444 0 | 3274 6123 0 | 18 >> WALK |  | 3274 6123 0 | 2211 3427 0 | 98
+maxed, every teleport	DED WAR	3221 3218 0	102		TELEPORT | Ghorrock tablet | 3221 3218 0 | 2976 3875 0 | 10 >> WALK |  | 2976 3875 0 | 2979 3865 0 | 11 >> TELEPORT | Obelisk: Level 50 Wilderness | 2979 3865 0 | 3307 3916 0 | 26 >> WALK |  | 3307 3916 0 | 3284 3943 0 | 55
+maxed, every teleport	DED WAR	2662 3305 0	102		TELEPORT | Ghorrock tablet | 2662 3305 0 | 2976 3875 0 | 10 >> WALK |  | 2976 3875 0 | 2979 3865 0 | 11 >> TELEPORT | Obelisk: Level 50 Wilderness | 2979 3865 0 | 3307 3916 0 | 26 >> WALK |  | 3307 3916 0 | 3284 3943 0 | 55
+maxed, every teleport	DED WAR	1697 3140 0	102		TELEPORT | Ghorrock tablet | 1697 3140 0 | 2976 3875 0 | 10 >> WALK |  | 2976 3875 0 | 2979 3865 0 | 11 >> TELEPORT | Obelisk: Level 50 Wilderness | 2979 3865 0 | 3307 3916 0 | 26 >> WALK |  | 3307 3916 0 | 3284 3943 0 | 55
+maxed, every teleport	I CORD	3221 3218 0	74		TELEPORT | Goblin village sphere | 3221 3218 0 | 2956 3505 0 | 10 >> WALK |  | 2956 3505 0 | 2951 3450 0 | 64
+maxed, every teleport	I CORD	2662 3305 0	74		TELEPORT | Goblin village sphere | 2662 3305 0 | 2956 3505 0 | 10 >> WALK |  | 2956 3505 0 | 2951 3450 0 | 64
+maxed, every teleport	I CORD	1697 3140 0	74		TELEPORT | Goblin village sphere | 1697 3140 0 | 2956 3505 0 | 10 >> WALK |  | 2956 3505 0 | 2951 3450 0 | 64
+maxed, every teleport	Penance healers runners and more, obtaining this body often gives much deplore.	3221 3218 0	12		TELEPORT | Music cape: Falo the Bard | 3221 3218 0 | 2689 3547 0 | 10 >> WALK |  | 2689 3547 0 | 2689 3550 0 | 2
+maxed, every teleport	Penance healers runners and more, obtaining this body often gives much deplore.	2662 3305 0	12		TELEPORT | Music cape: Falo the Bard | 2662 3305 0 | 2689 3547 0 | 10 >> WALK |  | 2689 3547 0 | 2689 3550 0 | 2
+maxed, every teleport	Penance healers runners and more, obtaining this body often gives much deplore.	1697 3140 0	12		TELEPORT | Music cape: Falo the Bard | 1697 3140 0 | 2689 3547 0 | 10 >> WALK |  | 2689 3547 0 | 2689 3550 0 | 2
+maxed, every teleport	Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.	3221 3218 0	59		TELEPORT | Quest point cape: Legends' Guild | 3221 3218 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3041 4532 0 | 26 >> WALK |  | 3041 4532 0 | 3030 4522 0 | 12
+maxed, every teleport	Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.	2662 3305 0	59		TELEPORT | Quest point cape: Legends' Guild | 2662 3305 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3041 4532 0 | 26 >> WALK |  | 3041 4532 0 | 3030 4522 0 | 12
+maxed, every teleport	Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.	1697 3140 0	59		TELEPORT | Quest point cape: Legends' Guild | 1697 3140 0 | 2729 3348 0 | 10 >> WALK |  | 2729 3348 0 | 2740 3351 0 | 11 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 3041 4532 0 | 26 >> WALK |  | 3041 4532 0 | 3030 4522 0 | 12
 maxed, empty-handed	10180	3221 3218 0	105		WALK |  | 3221 3218 0 | 3203 3169 0 | 105
 maxed, empty-handed	10180	2662 3305 0	204		WALK |  | 2662 3305 0 | 2740 3351 0 | 91 >> FAIRY_RING | Fairy ring (enter) BLR: Kandarin: Legends' Guild | 2740 3351 0 | 2412 4434 0 | 26 >> WALK |  | 2412 4434 0 | 3203 3169 0 | 87
 maxed, empty-handed	10180	1697 3140 0	188		TELEPORT | Quetzal: Aldarin | 1697 3140 0 | 1389 2901 0 | 16 >> WALK |  | 1389 2901 0 | 1359 2941 0 | 59 >> FAIRY_RING | Fairy ring (enter) CKQ: Varlamore: Aldarin | 1359 2941 0 | 2412 4434 0 | 26 >> WALK |  | 2412 4434 0 | 3203 3169 0 | 87
