@@ -1,6 +1,6 @@
 # The judge's route for each made-up account, step and start, with what the account carries and wears only:
-# no bank stop, no change of book, nothing weighed for what a move uses up. Written by the plugin's test
-# RoutesAgainstTheJudgeTest with -DwriteTheJudgesRoutes=true, from clue-helper-v1-29c3a36.jar.
+# no bank stop, no change of book, nothing weighed for what a move uses up.
+# Written by the plugin's test RoutesAgainstTheJudgeTest with -DwriteTheJudgesRoutes=true, from clue-helper-v1-29c3a36.jar.
 # A start is the tile nearest to the asked one that the judge can start a walk from. Times are the judge's own.
 account	step	start	half ticks	why no route	legs
 new	10180	3221 3218 0	105		WALK |  | 3221 3218 0 | 3203 3169 0 | 105
