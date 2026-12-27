@@ -9,6 +9,9 @@ routes, which a test of the plugin writes from the judge.
 | `routes/` | `judge-routes.tsv`: the judge's route for each made-up account, every step with a place and four starts, a case a line, with what the account carries and wears only. `judge-routes-with-the-bank.tsv`: the same cases where the judge may also stop at a bank once, each stop with its tile and what is taken there. Both are written by the plugin's test `RoutesAgainstTheJudgeTest` with `-DwriteTheJudgesRoutes=true`, and written again only when the judge, an account or the list of steps changes, which takes about ten minutes. The plugin's tests read a spread of the steps out of them, and `gradlew wholeTestSet` reads them all. Later also route cases: an account (what it carries, wears, has banked and has unlocked), a start and a clue step, with the route that was planned for it. The route tests plan each case again and compare. |
 | `judge/` | The judge: a frozen build of v1 that the route tests ask for its route. See [`judge/README.md`](judge/README.md). |
 | `sessions/` | Not there yet: only the recordings of the campaign are kept, the test before the release in which every single clue step is played and each is recorded by itself. What the guide was given and what it held while a clue step was played, a file a step, named after the step's key. The plugin's test `RecordingsReplayTest` gives each to the guide again and fails where it holds something else; it is skipped while there is no folder. See "A recording" below. |
+| `campaign/` | `campaign.json`, written by the campaign's panel in the development client at every change: the kit every step starts with, the order in which every clue step is played, and for each its verdict, its files in `sessions/`, the note, what looked wrong and the plugin's commit it was played at. Not there before the campaign was first opened. |
+| `broken-off/`, `replaced/` | Not in git. Recordings of no whole play, each with the time before its name, and those a newer play replaced. |
+| `screenshots/` | Not in git: a picture can show names and chat. The game as it was when a step was marked as failed, with the time before the name of its recording. |
 
 ## A recording
 
@@ -26,7 +29,7 @@ A file of `sessions/` has a JSON object a line, one for each game tick, in order
 - **Left out:** the bank, the group storage and the huntsman's kit, but for the items the step and the route's stop
   name. Nothing in a file names the player: no name, no account hash, no world and no chat. The levels together could
   be looked up in the hiscores.
-- **Made** with the button "Record, or stop recording" of the development panel. A file begins with the bank closed. A
+- **Made** by the campaign, or with the button "Record, or stop recording" of the development panel. A file begins with the bank closed. A
   second one of the same step gets a number; none is written over.
 - **Made again** when the box changed on purpose, or when a class of the plugin that is written here got another shape:
   the old file is deleted and the step is played again.
