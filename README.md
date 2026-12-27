@@ -34,4 +34,23 @@ A file of `sessions/` has a JSON object a line, one for each game tick, in order
 - **Made again** when the box changed on purpose, or when a class of the plugin that is written here got another shape:
   the old file is deleted and the step is played again.
 
+## The moves of a recording
+
+Beside each recording of the campaign stands `<its name>.moves.jsonl`: how long each piece of the way took (a move, a
+crossing, a walk, the bank stop, the whole route), a JSON object a line, beside what the plugin's route counted for it.
+
+| Field | What it holds |
+| --- | --- |
+| `kind`, `what` | What kind of piece it is, and which move or crossing. |
+| `from`, `to` | The tiles it is taken at and leads to; for a move or crossing those of the plugin's data. |
+| `line` | The line of the recording at which it begins. |
+| `halfTicks`, `pricedAt` | How long it took and what the route counted, both in half ticks. |
+| `ticksToTheLanding` | Until the landing alone. The piece goes on until the player could move again. |
+| `clickedThrough` | `true` where the player clicked on until they moved, so that the end is exact. |
+| `stalls` | At which ticks of the piece something held the player: an animation, a loading screen, a dialogue, a failed try. |
+| `tickByItem` | At a bank: the tick at which each item the route asked was moved. |
+| `notMeasured` | Why there is no time. |
+
+What says nothing is left out. A file holds no click on anything the plugin does not name.
+
 The plan and every other document are in the tools repository, `..\Clue-Helper-Tools`.
