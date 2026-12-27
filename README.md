@@ -53,4 +53,20 @@ crossing, a walk, the bank stop, the whole route), a JSON object a line, beside 
 
 What says nothing is left out. A file holds no click on anything the plugin does not name.
 
+## The first version's way
+
+Beside a recording of the campaign stands `<its name>.judge.json`: how the plugin's first version would have gone to the
+step from where the player stood. It is missing where the step ended before the answer was there.
+
+| Field | What it holds |
+| --- | --- |
+| `key` | The first version's own key of the step. |
+| `line` | The line of the recording at which it was asked. |
+| `askedFrom` | The tile it was asked from: the nearest to the player it can start at. |
+| `route` | `halfTicks` in all, the `legs` with `kind`, `name`, `from`, `to` and `halfTicks`, and what is `withdrawn` on the way. With a bank stop the total holds the taking out, which no leg has. |
+| `whyNone` | Why there is no route, in its place. |
+| `signedOff` | What its own campaign signed off at the clue: each line's `kind`, `words` and `target`. |
+
+Its times are its own and no price. Of the bank it names only what its route takes out.
+
 The plan and every other document are in the tools repository, `..\Clue-Helper-Tools`.
