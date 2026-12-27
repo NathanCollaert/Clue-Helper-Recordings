@@ -1,0 +1,5311 @@
+{
+  "seed": -4190715528654794075,
+  "filesInHand": [],
+  "kits": {
+    "BEGINNER": {
+      "carried": {
+        "563": 15667,
+        "19939": 1,
+        "27509": 1,
+        "4694": 16000,
+        "4696": 16000,
+        "952": 1,
+        "12780": 11,
+        "13069": 1
+      },
+      "worn": {
+        "24757": 1,
+        "21276": 1,
+        "24754": 1,
+        "24751": 1,
+        "21149": 1,
+        "24745": 1,
+        "13342": 1,
+        "13660": 1,
+        "24760": 1,
+        "26818": 1
+      },
+      "spellbook": "STANDARD"
+    },
+    "EASY": {
+      "carried": {
+        "13280": 1,
+        "33120": 1,
+        "24961": 97,
+        "26818": 1,
+        "13222": 1,
+        "13069": 1,
+        "21389": 1,
+        "563": 15667,
+        "27509": 1,
+        "981": 1,
+        "4694": 16000,
+        "4696": 16000,
+        "952": 1,
+        "24955": 97,
+        "21149": 1
+      },
+      "worn": {
+        "13128": 1,
+        "30638": 1,
+        "25818": 1,
+        "24760": 1,
+        "24757": 1,
+        "13140": 1,
+        "24754": 1,
+        "24751": 1,
+        "21276": 1,
+        "22947": 1,
+        "13068": 1
+      },
+      "spellbook": "STANDARD"
+    },
+    "MEDIUM": {
+      "carried": {
+        "13280": 1,
+        "33120": 1,
+        "26818": 1,
+        "29893": 1,
+        "13222": 1,
+        "13068": 1,
+        "13069": 1,
+        "21389": 1,
+        "30638": 1,
+        "563": 15667,
+        "9075": 12599,
+        "27509": 1,
+        "4694": 16000,
+        "4696": 16000,
+        "952": 1,
+        "30843": 15521,
+        "21276": 1,
+        "21149": 1,
+        "4446": 1
+      },
+      "worn": {
+        "30753": 1,
+        "29804": 1,
+        "21268": 1,
+        "27690": 1,
+        "25818": 1,
+        "22981": 1,
+        "13124": 1,
+        "26382": 1,
+        "13115": 1,
+        "22947": 1,
+        "13132": 1
+      },
+      "spellbook": "LUNAR"
+    },
+    "HARD": {
+      "carried": {
+        "13280": 1,
+        "13124": 1,
+        "26948": 1,
+        "29893": 1,
+        "19564": 1,
+        "13069": 1,
+        "21389": 1,
+        "21166": 1,
+        "13103": 1,
+        "563": 15667,
+        "9075": 12599,
+        "6707": 1,
+        "27509": 1,
+        "565": 1025,
+        "4694": 16000,
+        "4696": 16000,
+        "952": 1,
+        "30843": 1025,
+        "21149": 1,
+        "33631": 1
+      },
+      "worn": {
+        "24175": 1,
+        "13115": 1,
+        "24133": 1,
+        "28307": 1,
+        "29804": 1,
+        "13144": 1,
+        "26382": 1,
+        "7462": 1,
+        "11840": 1,
+        "25818": 1
+      },
+      "spellbook": "LUNAR"
+    },
+    "ELITE": {
+      "carried": {
+        "33120": 1,
+        "22400": 1,
+        "13280": 1,
+        "23458": 1,
+        "26948": 1,
+        "34725": 1,
+        "29893": 1,
+        "23946": 1,
+        "25932": 1,
+        "13068": 1,
+        "21389": 1,
+        "13069": 1,
+        "13136": 1,
+        "563": 15667,
+        "9075": 12599,
+        "13140": 1,
+        "21268": 1,
+        "4084": 1,
+        "565": 1025,
+        "27509": 1,
+        "4694": 16000,
+        "4696": 16000,
+        "952": 1,
+        "27641": 1,
+        "30843": 1025
+      },
+      "worn": {
+        "31097": 1,
+        "21776": 1,
+        "13115": 1,
+        "24666": 1,
+        "28327": 1,
+        "31106": 1,
+        "24664": 1,
+        "13144": 1,
+        "19720": 1,
+        "25818": 1
+      },
+      "spellbook": "LUNAR"
+    },
+    "MASTER": {
+      "carried": {
+        "33120": 1,
+        "13280": 1,
+        "22400": 1,
+        "19939": 1,
+        "13222": 1,
+        "23946": 1,
+        "25932": 1,
+        "13068": 1,
+        "21389": 1,
+        "13069": 1,
+        "560": 1025,
+        "563": 15667,
+        "9075": 12599,
+        "13140": 1,
+        "27509": 1,
+        "565": 1025,
+        "4694": 16000,
+        "4696": 16000,
+        "952": 1,
+        "25818": 1,
+        "30843": 1025,
+        "34715": 1,
+        "13115": 1
+      },
+      "worn": {
+        "31097": 1,
+        "24133": 1,
+        "33631": 1,
+        "28307": 1,
+        "22947": 1,
+        "29804": 1,
+        "24421": 1,
+        "22981": 1,
+        "24420": 1,
+        "24419": 1
+      },
+      "spellbook": "LUNAR"
+    }
+  },
+  "order": [
+    {
+      "key": "SIR SHARE RED",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3290 3373 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie some leather chaps.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "RUG DETER",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie a raw herring.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3109 3153 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Always walking around the castle grounds and somehow knows everyone's age.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie a leather body.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie a cooked pike.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Cheer at Iffie Nitter. Equip a chef hat and a red cape.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Spin at Flynn's Mace Shop.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "IN BAR",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Blow a raspberry at Aris in her tent. Equip a gold ring and a gold necklace.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "In the place Duke Horacio calls home, talk to a man with a hat dropped by goblins.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "AN EARL",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Near the open desert I reside, to get past me you must abide. Go forward if you dare, for when you pass me, you'll be sweating by your hair.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3043 3399 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Clap at Bob's Brilliant Axes. Equip a bronze axe and leather boots.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3167 3360 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Panic at Al Kharid mine.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "RAIN COVE",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "I CORD",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Talk to Charlie the Tramp in Varrock.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie a raw trout.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie one iron dagger.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3092 3226 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie a cooked trout.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "In a village of barbarians, I am the one who guards the village from up high.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "CHAR GAME DISORDER",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "i need to give charlie a piece of iron ore.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "CARPET AHOY",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Buried beneath the ground, who knows where it's found. Lucky for you, A man called Reldo may have a clue.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Bow to Brugsen Bursen at the Grand Exchange.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "TAUNT ROOF",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2705",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12178",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23161",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23150",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19819",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2700",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7238",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "22001",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2682",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3495",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2690",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12175",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19816",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3514",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10188",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3501",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19833",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12182",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12179",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19821",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2678",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10190",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12176",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12168",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2697",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2709",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10212",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12187",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10206",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28914",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2711",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10220",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10216",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23158",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12190",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2698",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10230",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10196",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3505",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19822",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23159",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2686",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12189",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23152",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3510",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3498",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2716",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23151",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3490",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12188",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12167",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23165",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19814",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3506",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10222",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7236",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12191",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3518",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10186",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2683",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25789",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12177",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12183",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2692",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19830",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "30928",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2695",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23160",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31268",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29854",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10204",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25788",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2713",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2712",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23166",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2708",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3503",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28913",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2703",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12186",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12192",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3504",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10208",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2696",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2693",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12184",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19829",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3492",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10180",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2685",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2710",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29853",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3494",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23155",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3493",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2702",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3499",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19818",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23153",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3496",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2677",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2680",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10200",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2704",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10228",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10226",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3491",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2679",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23162",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12173",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10202",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3516",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19828",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2687",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2689",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10224",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10210",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10218",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2707",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23156",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3507",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10232",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19823",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19820",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3509",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23157",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3515",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12169",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10192",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2681",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12172",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23149",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10198",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3502",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2701",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2719",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10214",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12185",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2684",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19817",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2694",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12164",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23163",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2699",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19824",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23164",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19831",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3508",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2691",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19825",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2688",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3513",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10182",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10184",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12181",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3512",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19826",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12170",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12174",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3500",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23154",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10194",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12166",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2706",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12162",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3497",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28907",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19736",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12025",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7301",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7280",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23131",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12031",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7278",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19766",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3596",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29858",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12067",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3612",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3607",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2805",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7300",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7307",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2845",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3605",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10254",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3601",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2851",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3582",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19738",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31274",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19770",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12043",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12027",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3588",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2821",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23141",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3614",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10260",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23140",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3602",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3611",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7304",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2811",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25784",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10258",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7274",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10270",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2841",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19746",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19764",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23143",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23138",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3610",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19754",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3598",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23137",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2803",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12045",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28909",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3592",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2833",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2835",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29857",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31275",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7290",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19734",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19758",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7298",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12059",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19774",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2823",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7296",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19748",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12071",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2855",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2857",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3584",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12053",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19750",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2856",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3616",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2843",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12029",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19776",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23136",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2848",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19740",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2813",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7288",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7292",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2839",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19778",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7315",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2807",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3604",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23046",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3599",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12057",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19742",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7311",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12039",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3609",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10272",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3590",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7317",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7305",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3615",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10274",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12063",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19780",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12021",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2825",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10276",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12033",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2853",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10264",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19752",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19762",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2819",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12041",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28908",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2817",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10262",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12037",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10278",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23135",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25783",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12035",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12055",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7286",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23139",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7294",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3594",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23142",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12049",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19760",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10256",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2837",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2831",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7282",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3617",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19768",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19772",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10268",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3613",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2849",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7276",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12061",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2801",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19756",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "30933",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12065",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7284",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3586",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7309",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12047",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "30935",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23133",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2815",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2827",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12051",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7303",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12023",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10266",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19744",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3618",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7313",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2858",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12069",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2847",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2809",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3524",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1410 3611 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28918",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12576",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A L P 1 1 4 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7266",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2774",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "B I P 7 0 1 3",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23167",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7247",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A J P 3 0 1 5",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10240",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3580",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7270",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19840",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2722",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23172",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3538",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25792",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2745",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12578",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7252",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3574",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12587",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12554",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3534",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3536",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7253",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2797",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12544",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23045",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19894",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2741",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19858",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "C I S 0 0 0 9",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3546",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23178",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10248",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12562",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2783",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7243",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23176",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7239",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12546",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3575",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12581",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2739",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A I Q 0 4 4 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "21527",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A I R 2 3 3 1",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "26566",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10234",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12574",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7255",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2780",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19902",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23168",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2793",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3526",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2737",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29859",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2782",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12558",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "D I P 8 5 1 1",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19882",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2723",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2788",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19860",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19910",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23175",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12550",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2776",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12590",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23170",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19890",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7260",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12572",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7249",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19900",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7256",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3558",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3548",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10246",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19888",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19854",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10252",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2727",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "B L P 6 2 0 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3542",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3530",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19896",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3579",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2799",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19898",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3577",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12568",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19844",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "24493",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12570",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7250",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3544",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7241",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25790",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19886",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3560",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7245",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2747",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19856",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2735",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2796",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3552",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10250",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25791",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7251",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19904",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2785",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2794",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "B J R 1 1 2 3",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "30931",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12560",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19842",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2773",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12542",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19850",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19848",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3572",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12564",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2725",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7258",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19908",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19857",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3520",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12566",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3568",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10244",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2778",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3540",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23177",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19852",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7264",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10242",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12584",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23181",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7262",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2786",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3562",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3528",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3554",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3570",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "C K P 0 2 2 4",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12556",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23174",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19884",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3525",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3564",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3566",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31273",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7272",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19906",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2790",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2792",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "30929",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23179",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23169",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "D K S 2 3 1 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7248",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19892",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10238",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "10236",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2733",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19853",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19846",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23180",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3556",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7254",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3532",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3522",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12548",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2743",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12552",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "21526",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3573",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2731",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28916",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2729",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31272",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "7268",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "21524",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28912",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12085",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19802",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28910",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "21525",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Cook a swordfish",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12095",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12150",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19801",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "30932",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Craft a nature rune.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25786",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19813",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19811",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19788",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23770",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Score a goal in skullball.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12136",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29856",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12159",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19782",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Steal from a chest in Ardougne Castle.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19805",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19793",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Craft multiple cosmic runes from a single essence.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Burn a yew log.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19809",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Plant a watermelon seed.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12158",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Catch a black warlock.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31269",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12149",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19791",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19786",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "26944",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12148",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12086",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23148",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12109",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12090",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Catch a raw shark.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12091",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12141",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19796",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31271",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12145",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19810",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19804",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12082",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12099",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12083",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12140",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23147",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Catch a mottled eel with aerial fishing in Lake Molch.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12075",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Activate the Chivalry prayer.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12138",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25787",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12130",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19808",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19794",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12154",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19783",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12135",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12104",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12087",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12153",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12132",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12134",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Fix a magical lamp in Dorgesh-Kaan.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12089",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19797",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19789",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12096",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12143",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12080",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "29855",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12092",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Show this to Sherlock.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Complete a lap of Ape atoll agility course.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "28911",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12110",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19799",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Enchant some Dragonstone Jewellery.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23146",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25498",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19800",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12142",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19784",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "24253",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12152",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Cut a yew log.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12103",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "String a yew longbow.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12081",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23145",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "31270",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19790",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Create a super defence potion.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12156",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12093",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12147",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12076",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12102",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12137",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12151",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12107",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19785",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12098",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12157",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Mine a mithril ore.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12088",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Kill a Dust Devil.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Craft a green dragonhide body.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19792",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12097",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12111",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12074",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12094",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19795",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19806",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12106",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "25499",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Equip a Dragon Scimitar.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12100",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "26943",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Mine some nickel.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12105",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12108",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12146",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Catch a red chinchompa.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12101",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "23144",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12079",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12144",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "22000",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12155",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12078",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "24773",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12073",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19798",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12077",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "12133",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Smith a mithril 2h sword.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19803",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19807",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Smith a tier 2 or above Shayzien platebody.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "19787",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2732 3284 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Burn a magic log.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Show your anger at the Wise old man. Beware of double agents! Equip an abyssal whip, a legend's cape and some spined chaps.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Slap your head in the centre of the Kourend catacombs. Beware of double agents! Equip arclight or emberlight along with the amulet of the damned.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "The far north eastern corner where 1 of 4 was defeated, the shadows still linger.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Create a ranging mix potion.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1248 3751 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Dissect a sacred eel.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2 musical birds. Dig in front of the spinning light.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Cry in the TzHaar gem store. Beware of double agents! Equip a fire cape and TokTz-Xil-Ul.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3085 3569 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "DED WAR",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Craft a light orb in the Dorgesh-Kaan bank.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Burn a redwood log.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1451 3695 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Here, there are tears, but nobody is crying. Speak to the guardian and show off your alignment to balance.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A mark used to increase one's grace, found atop a seer's place.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Wave on the northern wall of Castle Drakan. Beware of double agents! Wear a dragon sq shield, splitbark body and any boater.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Kill a Nechryael in the Slayer Tower.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "RUE GO",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2178 3209 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A ELF KNOWS",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Blow a raspberry in the bank of the Warriors' Guild. Beware of double agents! Equip a dragon battleaxe, a slayer helm of any kind and a dragon defender or avernic defender.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Pentagrams and demons, burnt bones and remains, I wonder what the blood contains.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2834 3271 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3304 3941 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2217 3092 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Where safe to speak, the man who offers the pouch of smallest size wishes to see your alignment.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A shiny helmet of flight, to obtain this with melee, struggle you might.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2951 3820 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Come brave adventurer, your sense is on fire. If you talk to me, it's an old god you desire.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Kill a Spiritual Mage while wearing something from their god.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Darkness wanders around me, but fills my mind with knowledge.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "If you're feeling brave, dig beneath the dragon's eye.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1769 3418 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A fiery axe of great inferno, when you use it, you'll wonder where the logs go.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "TEN WIGS ON",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Dig in front of the icy arena where 1 of 4 was fought.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2090 3863 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Penance healers runners and more, obtaining this body often gives much deplore.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Jump for joy in the centre of Zul-Andra. Beware of double agents! Equip a dragon 2h sword, bandos boots and an obsidian cape.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "SLAM DUSTER GRAIL",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Beckon by a collection of crystalline maple trees. Beware of double agents! Equip Bryophyta's staff and a nature tiara.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3028 3928 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Blow a kiss outside K'ril Tsutsaroth's chamber. Beware of double agents! Equip a zamorak full helm and the shadow sword.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A token used to kill mythical beasts, in hopes of a blade or just for an xp feast.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "IM N ZEZIM",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Mix an anti-venom potion.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A massive battle rages beneath so be careful when you dig by the large broken crossbow.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Yawn in the 7th room of Pyramid Plunder. Beware of double agents! Equip a pharaoh sceptre and a full set of menaphite robes.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3570 3405 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Under a giant robotic bird that cannot fly.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "MOLD LA RAN",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "I lie beneath the first descent to the holy encampment.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "To slay a dragon you must first do, before this chest piece can be put on you.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Teleport to a spirit tree you planted yourself.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2155 3100 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Shhhh!",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Catch an Anglerfish.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Dance in Iban's temple. Beware of double agents! Equip Iban's staff, a black mystic top and a black mystic bottom.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Complete a lap of Rellekka's Rooftop Agility Course",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A blood red weapon, a strong curved sword, found on the island of primate lords.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "South of a river in a town surrounded by the undead, what lies beneath the furnace?",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Green is my favourite, mature ale I do love, this takes your herblore above.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3622 3320 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "My life was spared but these voices remain, now guarding these iron gates is my bane.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Cremate a set of fiyr remains.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Bind a blood rune at the blood altar.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1442 3878 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "She's small but can build both literally and figuratively.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Kill a lizardman shaman.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Dance in the King Black Dragon's lair. Beware of double agents! Equip a black dragonhide body, black dragonhide vambraces and a black dragon mask.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Fiendish cooks probably won't dig the dirty dishes.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "The doorman of the Warriors' Guild wishes to be impressed by how strong your equipment is.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Bow in the Iorwerth Camp. Beware of double agents! Equip a charged crystal bow.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "DUO PLUG",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Robin wishes to see your finest ranged equipment.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3604 3564 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Smith a runite med helm.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1761 3853 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "You won't bring me to heel, unless you have a bright red keel.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "TWENTY CURE IRON",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A book that preaches of some great figure, lending strength, might and vigour.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Panic by the big egg where no one dare goes and the ground is burnt. Beware of double agents! Equip a dragon med helm, a TokTz-Ket-Xil, a brine sabre, rune platebody and an uncharged amulet of glory.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "MAL IN TAU",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Falo the bard wants to see you.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "CAR IF ICES",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "It can hold down a boat or crush a goat, this object, you see, is quite heavy.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Steal a gem from the Ardougne market.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "These gloves of white won't help you fight, but aid in cooking, they just might.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Anger those who adhere to Saradomin's edicts to prevent travel.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Equip an abyssal whip in front of the abyssal demons of the Slayer Tower.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "They come from some time ago, from a land unto the east. Fossilised they have become, this small and gentle beast.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Cheer in the Entrana church. Beware of double agents! Equip a full set of black dragonhide armour.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3380 3929 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Pickpocket an elf.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Swing a bullroarer at the top of the Watchtower. Beware of double agents! Equip a dragon plateskirt, climbing boots and a dragon chainbody.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Kill a reanimated Abyssal Demon.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Create an unstrung dragonstone amulet at a furnace.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Anger Abbot Langley.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Think on the western coast of Salvager Overlook. Beware of double agents! Equip a Hueycoatl hide coif and some Hueycoatl hide vambraces.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Hopefully this set of armour will help you to keep surviving.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3188 3939 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A sword held in the other hand, red its colour, Cyclops strength you must withstand.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Guthix left his mark in a fiery lake, dig at the tip of it.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2303 3328 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2538 3739 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "It comes from the ground, underneath the snowy plain. Trolls aplenty, with what looks like a mane.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Chop a redwood log.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2934 2727 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2202 3825 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Kill a Fiyr shade inside Mort'tons shade catacombs.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Salute outside the gates of Cam Torum. Beware of double agents! Equip a full set of blue moon equipment.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Stamp in the Enchanted valley west of the waterfall. Beware of double agents! Equip a dragon axe.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Faint sounds of 'Arr', fire giants found deep, the eastern tip of a lake, are the rewards you could reap.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Strangely found in a chest, many believe these gloves are the best.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "No attack to wield, only strength is required, made of obsidian, but with no room for a shield.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "DIM THARN",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Goblin Salute in the Goblin Village. Beware of double agents! Equip a bandos godsword, a bandos cloak and a bandos platebody.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "RIP MAUL",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "FORLUN",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "MUS KIL READER",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "2840 3423 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "1698 3792 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Great demons, dragons and spiders protect this blue rock, beneath which, you may find what you seek.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Spin in front of the Soul altar. Beware of double agents! Equip a dragon pickaxe, helm of neitiznot and a pair of rune boots.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A chisel and hammer reside in his home, strange for one of magic. Impress him with your magical equipment.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Do a jig at the barrows chest. Beware of double agents! Equip any full barrows set.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Flap at the death altar. Beware of double agents! Equip a death tiara, a legend's cape and any ring of wealth.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Catch a tecu salamander.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Bow in front of the cave on Brittle Isle. Beware of double agents! Equip a Medallion of the Deep and a rosewood blowpipe.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Create a Barrows teleport tablet.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Vampyres are agile opponents, damaged best with a weapon of many components.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "One of several rhyming brothers, in business attire with an obsession for paper work.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Show your anger towards the Statue of Saradomin in Ellamaria's garden. Beware of double agents! Equip a zamorak godsword.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A dwarf, approaching death, but very much in the light.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Buried beneath the ground, who knows where it's found. Lucky for you, A man called Jorral may have a clue.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "3830 3060 0",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A bow of elven craft was made, it shimmers bright, but will soon fade.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Mine a piece of Runite ore",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "This place sure is a mess.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Fletch a rune dart.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "A molten beast with fiery breath, you acquire these with its death.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Elvish onions.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "Clap in the magic axe hut. Beware of double agents! Equip only some flared trousers.",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    },
+    {
+      "key": "BRUCIE CATNAP",
+      "forReal": false,
+      "files": [],
+      "flags": []
+    }
+  ],
+  "answers": []
+}
