@@ -29,6 +29,8 @@ A file of `sessions/` has a JSON object a line, one for each game tick, in order
 - **Left out:** the bank, the group storage and the huntsman's kit, but for the items the step and the route's stop
   name. Nothing in a file names the player: no name, no account hash, no world and no chat. The levels together could
   be looked up in the hiscores.
+- **Pretended:** in a step the campaign mocked, a key, a scroll or something seen can be one the game never gave: the
+  campaign added it so that the step goes on. The file does not say which.
 - **Made** by the campaign, or with the button "Record, or stop recording" of the development panel. A file begins with the bank closed. A
   second one of the same step gets a number; none is written over.
 - **Made again** when the box changed on purpose, or when a class of the plugin that is written here got another shape:
