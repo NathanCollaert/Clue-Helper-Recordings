@@ -1,0 +1,36 @@
+{
+  "key": "map:w356",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 39,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Necklace of passage: Wizards\u0027 Tower",
+        "from": "2931 3286 0",
+        "to": "3114 3179 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3114 3179 0",
+        "to": "3109 3153 0",
+        "halfTicks": 29
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 3109,3153,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

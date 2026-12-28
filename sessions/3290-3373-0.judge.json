@@ -1,0 +1,43 @@
+{
+  "key": "map:w347",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 90,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Portal nexus: Senntisten",
+        "from": "1858 7051 0",
+        "to": "3320 3337 0",
+        "halfTicks": 22
+      },
+      {
+        "kind": "WALK",
+        "from": "3320 3337 0",
+        "to": "3290 3373 0",
+        "halfTicks": 58
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 3290,3373,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

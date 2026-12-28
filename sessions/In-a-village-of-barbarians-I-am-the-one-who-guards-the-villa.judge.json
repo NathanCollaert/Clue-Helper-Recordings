@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:in a village of barbarians, i am the one who guards the village from up high.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 51,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Skull sceptre",
+        "from": "2931 3286 0",
+        "to": "3081 3421 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3081 3421 0",
+        "to": "3097 3432 2",
+        "halfTicks": 41
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Hunding",
+      "target": "goal 3097,3432,2 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Hunding",
+      "target": "npcs 3063, npc names hunding, option Talk-to"
+    }
+  ]
+}

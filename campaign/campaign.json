@@ -220,189 +220,317 @@
   "order": [
     {
       "key": "SIR SHARE RED",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "SIR-SHARE-RED.jsonl"
+      ],
+      "flags": [],
+      "commit": "4f32609-dirty"
     },
     {
       "key": "3290 3373 0",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3290-3373-0.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Senntisten Teleport"
+      ],
+      "commit": "148f1b3-dirty"
     },
     {
       "key": "i need to give charlie some leather chaps.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-some-leather-chaps.jsonl"
+      ],
+      "flags": [],
+      "commit": "148f1b3-dirty"
     },
     {
       "key": "RUG DETER",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "RUG-DETER.jsonl"
+      ],
+      "flags": [],
+      "commit": "760dac4-dirty"
     },
     {
       "key": "i need to give charlie a raw herring.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-a-raw-herring.jsonl"
+      ],
+      "flags": [],
+      "commit": "26c0ac8-dirty"
     },
     {
       "key": "3109 3153 0",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3109-3153-0.jsonl"
+      ],
+      "flags": [],
+      "commit": "26c0ac8-dirty"
     },
     {
       "key": "Always walking around the castle grounds and somehow knows everyone's age.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Always-walking-around-the-castle-grounds-and-somehow-knows-e.jsonl"
+      ],
+      "flags": [],
+      "commit": "26c0ac8-dirty"
     },
     {
       "key": "i need to give charlie a leather body.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-a-leather-body.jsonl"
+      ],
+      "flags": [],
+      "commit": "26c0ac8-dirty"
     },
     {
       "key": "i need to give charlie a cooked pike.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-a-cooked-pike.jsonl"
+      ],
+      "flags": [],
+      "commit": "26c0ac8-dirty"
     },
     {
       "key": "Cheer at Iffie Nitter. Equip a chef hat and a red cape.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Cheer-at-Iffie-Nitter-Equip-a-chef-hat-and-a-red-cape.jsonl"
+      ],
+      "flags": [],
+      "commit": "e1759929-dirty"
     },
     {
       "key": "Spin at Flynn's Mace Shop.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Spin-at-Flynn-s-Mace-Shop.jsonl"
+      ],
+      "flags": [],
+      "commit": "e1759929-dirty"
     },
     {
       "key": "IN BAR",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "IN-BAR.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "Blow a raspberry at Aris in her tent. Equip a gold ring and a gold necklace.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Blow-a-raspberry-at-Aris-in-her-tent-Equip-a-gold-ring-and-a.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "In the place Duke Horacio calls home, talk to a man with a hat dropped by goblins.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "In-the-place-Duke-Horacio-calls-home-talk-to-a-man-with-a-ha.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "AN EARL",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "AN-EARL.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "Near the open desert I reside, to get past me you must abide. Go forward if you dare, for when you pass me, you'll be sweating by your hair.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Near-the-open-desert-I-reside-to-get-past-me-you-must-abide-.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "3043 3399 0",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3043-3399-0.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "Clap at Bob's Brilliant Axes. Equip a bronze axe and leather boots.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Clap-at-Bob-s-Brilliant-Axes-Equip-a-bronze-axe-and-leather-.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "3167 3360 0",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3167-3360-0.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "Panic at Al Kharid mine.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Panic-at-Al-Kharid-mine.jsonl"
+      ],
+      "flags": [],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "RAIN COVE",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "RAIN-COVE.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Draynor Manor Teleport"
+      ],
+      "commit": "d204efda-dirty"
     },
     {
       "key": "I CORD",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "I-CORD.jsonl"
+      ],
+      "flags": [],
+      "commit": "79073e76-dirty"
     },
     {
       "key": "Talk to Charlie the Tramp in Varrock.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Talk-to-Charlie-the-Tramp-in-Varrock.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "i need to give charlie a raw trout.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-a-raw-trout.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "i need to give charlie one iron dagger.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-one-iron-dagger.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "3092 3226 0",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3092-3226-0.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "i need to give charlie a cooked trout.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-a-cooked-trout.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "In a village of barbarians, I am the one who guards the village from up high.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "In-a-village-of-barbarians-I-am-the-one-who-guards-the-villa.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "CHAR GAME DISORDER",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "CHAR-GAME-DISORDER.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "i need to give charlie a piece of iron ore.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "i-need-to-give-charlie-a-piece-of-iron-ore.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251"
     },
     {
       "key": "CARPET AHOY",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "CARPET-AHOY.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty"
     },
     {
       "key": "Buried beneath the ground, who knows where it's found. Lucky for you, A man called Reldo may have a clue.",
@@ -412,15 +540,23 @@
     },
     {
       "key": "Bow to Brugsen Bursen at the Grand Exchange.",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "Bow-to-Brugsen-Bursen-at-the-Grand-Exchange.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty"
     },
     {
       "key": "TAUNT ROOF",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "TAUNT-ROOF.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty"
     },
     {
       "key": "2705",
@@ -5307,5 +5443,223 @@
       "flags": []
     }
   ],
-  "answers": []
+  "answers": [
+    {
+      "id": "P14-T1.1a",
+      "said": "AS_DESCRIBED",
+      "step": "SIR SHARE RED",
+      "day": "2026-12-27",
+      "commit": "4f32609-dirty"
+    },
+    {
+      "id": "P13-4.1",
+      "said": "AS_DESCRIBED",
+      "step": "3290 3373 0",
+      "day": "2026-12-27",
+      "commit": "4f32609-dirty"
+    },
+    {
+      "id": "P13-4.6a",
+      "said": "AS_DESCRIBED",
+      "step": "3290 3373 0",
+      "day": "2026-12-28",
+      "commit": "148f1b3-dirty"
+    },
+    {
+      "id": "P14-T1.7a",
+      "said": "AS_DESCRIBED",
+      "step": "RUG DETER",
+      "day": "2026-12-28",
+      "commit": "760dac4-dirty"
+    },
+    {
+      "id": "P14-T5.1a",
+      "said": "AS_DESCRIBED",
+      "step": "i need to give charlie a raw herring.",
+      "day": "2026-12-28",
+      "commit": "26c0ac8-dirty"
+    },
+    {
+      "id": "P13-2.1",
+      "said": "AS_DESCRIBED",
+      "step": "3109 3153 0",
+      "day": "2026-12-28",
+      "commit": "26c0ac8-dirty"
+    },
+    {
+      "id": "P14-T1.5a",
+      "said": "AS_DESCRIBED",
+      "step": "Always walking around the castle grounds and somehow knows everyone's age.",
+      "day": "2026-12-28",
+      "commit": "26c0ac8-dirty"
+    },
+    {
+      "id": "P14-T5.5a",
+      "said": "DID_NOT_COME_UP",
+      "step": "i need to give charlie a leather body.",
+      "day": "2026-12-28",
+      "commit": "26c0ac8-dirty"
+    },
+    {
+      "id": "P14-T1.7c",
+      "said": "DID_NOT_COME_UP",
+      "step": "Cheer at Iffie Nitter. Equip a chef hat and a red cape.",
+      "day": "2026-12-28",
+      "commit": "e1759929-dirty"
+    },
+    {
+      "id": "P13-5.4b",
+      "said": "AS_DESCRIBED",
+      "step": "IN BAR",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P14-T3.1a",
+      "said": "AS_DESCRIBED",
+      "step": "Blow a raspberry at Aris in her tent. Equip a gold ring and a gold necklace.",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P13-2.2",
+      "said": "AS_DESCRIBED",
+      "step": "In the place Duke Horacio calls home, talk to a man with a hat dropped by goblins.",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P13-2.4",
+      "said": "AS_DESCRIBED",
+      "step": "AN EARL",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P12.1b",
+      "said": "AS_DESCRIBED",
+      "step": "Near the open desert I reside, to get past me you must abide. Go forward if you dare, for when you pass me, you'll be sweating by your hair.",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P13-4.2",
+      "said": "AS_DESCRIBED",
+      "step": "3043 3399 0",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P14-T3.6",
+      "said": "AS_DESCRIBED",
+      "step": "Clap at Bob's Brilliant Axes. Equip a bronze axe and leather boots.",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P13-3.1d",
+      "said": "AS_DESCRIBED",
+      "step": "3167 3360 0",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P14-T3.1b",
+      "said": "AS_DESCRIBED",
+      "step": "Panic at Al Kharid mine.",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P13-3.3",
+      "said": "AS_DESCRIBED",
+      "step": "RAIN COVE",
+      "day": "2026-12-28",
+      "commit": "d204efda-dirty"
+    },
+    {
+      "id": "P13-4.3a",
+      "said": "AS_DESCRIBED",
+      "step": "I CORD",
+      "day": "2026-12-28",
+      "commit": "79073e76-dirty"
+    },
+    {
+      "id": "P13-2.6a",
+      "said": "AS_DESCRIBED",
+      "step": "Talk to Charlie the Tramp in Varrock.",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-2.3b",
+      "said": "AS_DESCRIBED",
+      "step": "i need to give charlie a raw trout.",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-2.3a",
+      "said": "AS_DESCRIBED",
+      "step": "i need to give charlie one iron dagger.",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-2.6b",
+      "said": "AS_DESCRIBED",
+      "step": "3092 3226 0",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-3.1c",
+      "said": "AS_DESCRIBED",
+      "step": "i need to give charlie a cooked trout.",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-4.5b",
+      "said": "AS_DESCRIBED",
+      "step": "In a village of barbarians, I am the one who guards the village from up high.",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-4.5c",
+      "said": "AS_DESCRIBED",
+      "step": "CHAR GAME DISORDER",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-3.6",
+      "said": "AS_DESCRIBED",
+      "step": "i need to give charlie a piece of iron ore.",
+      "day": "2026-12-28",
+      "commit": "15188251"
+    },
+    {
+      "id": "P13-3.1e",
+      "said": "AS_DESCRIBED",
+      "step": "CARPET AHOY",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-4.7a",
+      "said": "AS_DESCRIBED",
+      "step": "Bow to Brugsen Bursen at the Grand Exchange.",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-5.4a",
+      "said": "AS_DESCRIBED",
+      "step": "TAUNT ROOF",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    }
+  ]
 }

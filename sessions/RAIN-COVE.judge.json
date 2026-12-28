@@ -1,0 +1,43 @@
+{
+  "key": "anagram:rain cove",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 56,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Portal nexus: Draynor Manor",
+        "from": "1858 7051 0",
+        "to": "3109 3351 0",
+        "halfTicks": 22
+      },
+      {
+        "kind": "WALK",
+        "from": "3109 3351 0",
+        "to": "3110 3330 0",
+        "halfTicks": 24
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Veronica",
+      "target": "goal 3110,3330,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Veronica",
+      "target": "npcs 3561, npc names veronica, option Talk-to"
+    }
+  ]
+}

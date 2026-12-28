@@ -1,0 +1,36 @@
+{
+  "key": "map:w348",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 15,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Achievement diary cape: G. Twiggy O\u0027Korn",
+        "from": "2931 3286 0",
+        "to": "3096 3227 0",
+        "halfTicks": 12
+      },
+      {
+        "kind": "WALK",
+        "from": "3096 3227 0",
+        "to": "3092 3226 0",
+        "halfTicks": 3
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 3092,3226,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

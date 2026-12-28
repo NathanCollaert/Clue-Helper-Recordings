@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2936 3281 0","line":2,"halfTicks":8,"pricedAt":7}
+{"kind":"BANK_STOP","from":"2936 3281 0","to":"2936 3281 0","line":6,"halfTicks":6,"pricedAt":4,"stalls":{"BANK_PIN":[1,2,3]},"tickByItem":{"1129":6}}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":12,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3]}}
+{"kind":"MOVE","what":"Achievement diary cape: Toby","from":"2936 3281 0","to":"3224 3415 0","line":15,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3223 3413 0","to":"3209 3392 0","line":19,"halfTicks":28,"pricedAt":28,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3209 3392 0","line":2,"halfTicks":50,"pricedAt":50}

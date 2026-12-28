@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Varrock Teleport: Grand Exchange","from":"2931 3286 0","to":"3165 3479 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3162 3478 0","to":"3163 3478 0","line":8,"halfTicks":2,"pricedAt":1,"stalls":{"STANDING_STILL":[1,2,3,4]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3163 3478 0","line":2,"halfTicks":10,"pricedAt":8}

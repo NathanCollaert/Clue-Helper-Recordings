@@ -1,0 +1,41 @@
+{
+  "key": "emote:bow to brugsen bursen at the grand exchange.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 10,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Varrock Teleport: Grand Exchange",
+        "from": "2931 3286 0",
+        "to": "3165 3479 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3165 3479 0",
+        "to": "3164 3477 0",
+        "halfTicks": 0
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Perform Bow",
+      "target": "goal 3164,3477,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Bow",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2936 3281 0","line":2,"halfTicks":8,"pricedAt":7,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"BANK_STOP","from":"2936 3281 0","to":"2936 3281 0","line":7,"halfTicks":4,"pricedAt":4,"tickByItem":{"26914":3}}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":9,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Amulet of the eye: Temple of the Eye","from":"2936 3281 0","to":"3615 9461 0","line":11,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3615 9460 0","to":"3614 9470 0","line":15,"halfTicks":26,"pricedAt":25,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Portal: Wizards' Tower basement","from":"3614 9470 0","to":"3104 9573 0","line":29,"halfTicks":4,"pricedAt":2,"ticksToTheLanding":2,"stalls":{"LOADING":[2]}}
+{"kind":"WALK","from":"3104 9573 0","to":"3103 9571 0","line":31,"halfTicks":2,"pricedAt":2,"stalls":{"DIALOGUE":[4,5,6,7,8],"STANDING_STILL":[1,2]}}

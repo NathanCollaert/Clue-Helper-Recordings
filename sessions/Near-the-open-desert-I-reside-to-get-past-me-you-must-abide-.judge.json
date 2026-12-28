@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:near the open desert i reside, to get past me you must abide. go forward if you dare, for when you pass me, you\u0027ll be sweating by your hair.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 13,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Achievement diary cape: 2. Jarr",
+        "from": "2931 3286 0",
+        "to": "3302 3122 0",
+        "halfTicks": 12
+      },
+      {
+        "kind": "WALK",
+        "from": "3302 3122 0",
+        "to": "3303 3123 0",
+        "halfTicks": 1
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Shantay",
+      "target": "goal 3303,3123,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Shantay",
+      "target": "npcs 4642, npc names shantay, option Talk-to"
+    }
+  ]
+}

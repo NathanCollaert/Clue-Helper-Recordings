@@ -1,0 +1,43 @@
+{
+  "key": "skill:CHARLIE:i need to give charlie some leather chaps.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 64,
+    "legs": [
+      {
+        "kind": "WALK",
+        "from": "2931 3286 0",
+        "to": "2935 3280 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "BANK",
+        "from": "2935 3280 0",
+        "to": "2935 3280 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Varrock Teleport",
+        "from": "2935 3280 0",
+        "to": "3213 3424 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3213 3424 0",
+        "to": "3209 3392 0",
+        "halfTicks": 36
+      }
+    ],
+    "withdrawn": [
+      {
+        "from": "BANK",
+        "item": 1095,
+        "quantity": 10
+      }
+    ]
+  },
+  "signedOff": []
+}

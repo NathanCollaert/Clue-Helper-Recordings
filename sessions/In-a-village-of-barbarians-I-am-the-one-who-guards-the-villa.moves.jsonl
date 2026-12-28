@@ -1,0 +1,9 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Skull sceptre: Barbarian Village","from":"2931 3286 0","to":"3081 3421 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3081 3421 0","to":"3097 3426 0","line":8,"halfTicks":21,"pricedAt":21,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3098 3426 0","to":"3098 3427 0","line":19,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3098 3427 0","to":"3096 3432 0","line":21,"halfTicks":6,"pricedAt":5}
+{"kind":"CROSSING","what":"Climb-up Ladder","from":"3096 3432 0","to":"3096 3432 1","line":24,"halfTicks":8,"pricedAt":4,"ticksToTheLanding":3,"clickedThrough":true,"stalls":{"ANIMATION":[2,3,4]}}
+{"kind":"WALK","from":"3096 3432 1","to":"3097 3432 1","line":28,"halfTicks":2,"pricedAt":1}
+{"kind":"CROSSING","what":"Climb-up Ladder","from":"3097 3432 1","to":"3097 3432 2","line":29,"halfTicks":10,"pricedAt":4,"ticksToTheLanding":3,"stalls":{"ANIMATION":[2,3,4]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3097 3432 2","line":2,"halfTicks":58,"pricedAt":46}

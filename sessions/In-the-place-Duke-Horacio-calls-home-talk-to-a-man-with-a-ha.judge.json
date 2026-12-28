@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:in the place duke horacio calls home, talk to a man with a hat dropped by goblins.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 51,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Lumbridge Teleport",
+        "from": "2931 3286 0",
+        "to": "3221 3218 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3221 3218 0",
+        "to": "3208 3213 0",
+        "halfTicks": 25
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Cook",
+      "target": "goal 3208,3213,0 r15"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Cook",
+      "target": "npcs 4626, npc names cook, option Talk-to"
+    }
+  ]
+}

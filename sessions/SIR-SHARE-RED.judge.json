@@ -1,0 +1,36 @@
+{
+  "key": "anagram:sir share red",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 31,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Falador Teleport",
+        "from": "2931 3286 0",
+        "to": "2964 3378 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2964 3378 0",
+        "to": "2944 3381 0",
+        "halfTicks": 23
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Hairdresser",
+      "target": "goal 2944,3381,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Hairdresser",
+      "target": "npcs 1305, npc names hairdresser, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "key": "emote:panic at al kharid mine.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 10,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ring of the elements: Fire",
+        "from": "2931 3286 0",
+        "to": "3314 3279 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3314 3279 0",
+        "to": "3300 3314 0",
+        "halfTicks": 0
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Perform Panic",
+      "target": "goal 3300,3314,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Panic",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

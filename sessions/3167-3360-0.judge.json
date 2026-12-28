@@ -1,0 +1,36 @@
+{
+  "key": "map:w346",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 50,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Chronicle",
+        "from": "2931 3286 0",
+        "to": "3200 3355 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3200 3355 0",
+        "to": "3167 3360 0",
+        "halfTicks": 40
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 3167,3360,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

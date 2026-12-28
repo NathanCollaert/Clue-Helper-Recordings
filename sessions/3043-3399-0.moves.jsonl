@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Skull sceptre: Barbarian Village","from":"2931 3286 0","to":"3081 3421 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3081 3421 0","to":"3042 3400 0","line":8,"halfTicks":66,"pricedAt":65,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3042 3400 0","line":2,"halfTicks":74,"pricedAt":74}

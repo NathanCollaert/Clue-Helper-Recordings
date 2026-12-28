@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3]}}
+{"kind":"MOVE","what":"Achievement diary cape: Jarr","from":"2931 3286 0","to":"3302 3122 0","line":5,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3299 3122 0","to":"3302 3121 0","line":9,"halfTicks":4,"pricedAt":1,"stalls":{"DIALOGUE":[6,7,8,9,10],"STANDING_STILL":[1,2,3]}}

@@ -1,0 +1,36 @@
+{
+  "key": "anagram:i cord",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 81,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: POH Portals: Taverley",
+        "from": "2931 3286 0",
+        "to": "2894 3465 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2894 3465 0",
+        "to": "2951 3450 0",
+        "halfTicks": 71
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Doric",
+      "target": "goal 2951,3450,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Doric",
+      "target": "npcs 3893, npc names doric, option Talk-to"
+    }
+  ]
+}

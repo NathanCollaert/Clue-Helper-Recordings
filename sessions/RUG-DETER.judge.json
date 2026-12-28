@@ -1,0 +1,43 @@
+{
+  "key": "anagram:rug deter",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 57,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: H. Cooking Guild",
+        "from": "1858 7051 0",
+        "to": "3144 3438 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3144 3438 0",
+        "to": "3151 3412 0",
+        "halfTicks": 27
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Gertrude",
+      "target": "goal 3151,3412,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Gertrude",
+      "target": "npcs 3500, npc names gertrude, option Talk-to"
+    }
+  ]
+}

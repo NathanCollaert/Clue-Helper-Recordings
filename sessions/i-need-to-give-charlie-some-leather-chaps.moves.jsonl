@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2934 3284 0","to":"2936 3281 0","line":2,"halfTicks":8,"pricedAt":7}
+{"kind":"BANK_STOP","from":"2936 3281 0","to":"2936 3281 0","line":6,"halfTicks":4,"pricedAt":4,"tickByItem":{"1095":3}}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":8,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Varrock Teleport","from":"2936 3281 0","to":"3213 3424 0","line":10,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3214 3425 0","to":"3209 3391 0","line":15,"halfTicks":34,"pricedAt":33,"stalls":{"STANDING_STILL":[1,19,20,21,22,23]}}

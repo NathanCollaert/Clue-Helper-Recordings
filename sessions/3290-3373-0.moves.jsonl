@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2932 3285 0","to":"2936 3281 0","line":2,"halfTicks":6,"pricedAt":6,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"BANK_STOP","from":"2936 3281 0","to":"2936 3281 0","line":6,"halfTicks":6,"pricedAt":4,"stalls":{"BANK_PIN":[1,2,3]},"tickByItem":{"566":6}}
+{"kind":"MOVE","what":"Max cape: Ancient spellbook, then Senntisten Teleport","from":"2936 3281 0","to":"3320 3337 0","line":17,"pricedAt":10,"notMeasured":"no landing was seen"}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":12,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7]}}
+{"kind":"MOVE","what":"Senntisten Teleport","from":"2936 3281 0","to":"3320 3337 0","line":19,"halfTicks":10,"pricedAt":10,"ticksToTheLanding":5,"stalls":{"ANIMATION":[1,2,3],"LOADING":[5]}}
+{"kind":"WALK","from":"3321 3338 0","to":"3291 3372 0","line":24,"halfTicks":54,"pricedAt":50,"stalls":{"STANDING_STILL":[1,2,23,24,25]}}
+{"kind":"WHOLE_ROUTE","from":"2932 3285 0","to":"3291 3372 0","line":2,"halfTicks":76,"pricedAt":78}

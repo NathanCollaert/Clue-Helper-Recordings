@@ -1,0 +1,57 @@
+{
+  "key": "emote:blow a raspberry at aris in her tent. equip a gold ring and a gold necklace.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 26,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Varrock Teleport",
+        "from": "2931 3286 0",
+        "to": "3213 3424 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3213 3424 0",
+        "to": "3206 3422 0",
+        "halfTicks": 9
+      },
+      {
+        "kind": "WALK",
+        "from": "3206 3422 0",
+        "to": "3203 3424 0",
+        "halfTicks": 9
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 3203,3424,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Raspberry",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}
