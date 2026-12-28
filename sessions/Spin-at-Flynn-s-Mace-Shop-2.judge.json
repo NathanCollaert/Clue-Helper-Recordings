@@ -1,0 +1,41 @@
+{
+  "key": "emote:spin at flynn\u0027s mace shop.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 25,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Falador Teleport",
+        "from": "2931 3286 0",
+        "to": "2964 3378 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2964 3378 0",
+        "to": "2950 3387 0",
+        "halfTicks": 17
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Perform Spin",
+      "target": "goal 2950,3387,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Spin",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

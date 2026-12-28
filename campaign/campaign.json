@@ -315,20 +315,22 @@
       "verdict": "PASSED",
       "forReal": false,
       "files": [
-        "Cheer-at-Iffie-Nitter-Equip-a-chef-hat-and-a-red-cape.jsonl"
+        "Cheer-at-Iffie-Nitter-Equip-a-chef-hat-and-a-red-cape-2.jsonl"
       ],
       "flags": [],
-      "commit": "e1759929-dirty"
+      "commit": "15188251-dirty",
+      "fingerprint": "9593cf91"
     },
     {
       "key": "Spin at Flynn's Mace Shop.",
       "verdict": "PASSED",
       "forReal": false,
       "files": [
-        "Spin-at-Flynn-s-Mace-Shop.jsonl"
+        "Spin-at-Flynn-s-Mace-Shop-2.jsonl"
       ],
       "flags": [],
-      "commit": "e1759929-dirty"
+      "commit": "15188251-dirty",
+      "fingerprint": "9593cf91"
     },
     {
       "key": "IN BAR",
@@ -5501,13 +5503,6 @@
       "commit": "26c0ac8-dirty"
     },
     {
-      "id": "P14-T1.7c",
-      "said": "DID_NOT_COME_UP",
-      "step": "Cheer at Iffie Nitter. Equip a chef hat and a red cape.",
-      "day": "2026-12-28",
-      "commit": "e1759929-dirty"
-    },
-    {
       "id": "P13-5.4b",
       "said": "AS_DESCRIBED",
       "step": "IN BAR",
@@ -5658,6 +5653,20 @@
       "id": "P13-5.4a",
       "said": "AS_DESCRIBED",
       "step": "TAUNT ROOF",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P14-T10.1a",
+      "said": "AS_DESCRIBED",
+      "step": "Cheer at Iffie Nitter. Equip a chef hat and a red cape.",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P14-T1.7c",
+      "said": "AS_DESCRIBED",
+      "step": "Spin at Flynn's Mace Shop.",
       "day": "2026-12-28",
       "commit": "15188251-dirty"
     }
