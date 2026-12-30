@@ -1,0 +1,6 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":10,"pricedAt":10,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_MOVE","what":"Fancy Jewellery Box: Ranging Guild","from":"1858 7051 0","to":"2653 3439 0","line":14,"halfTicks":10,"pricedAt":12,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2653 3440 0","to":"2613 3481 0","line":19,"halfTicks":62,"pricedAt":62,"stalls":{"STANDING_STILL":[1,28,29,30,31,32,33,34,35,36,37,38]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"2613 3481 0","line":2,"halfTicks":94,"pricedAt":94}

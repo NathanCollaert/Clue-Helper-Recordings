@@ -1,0 +1,5 @@
+{"kind":"MOVE","what":"Catherby tablet","from":"2931 3286 0","to":"2801 3449 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2800 3449 0","to":"2805 3452 0","line":7,"halfTicks":6,"pricedAt":5,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2805 3452 0","to":"2806 3452 0","line":11,"halfTicks":3,"pricedAt":3}
+{"kind":"CROSSING","what":"Climb-up Ladder","from":"2807 3453 0","to":"2807 3453 1","line":13,"halfTicks":6,"pricedAt":4,"ticksToTheLanding":3,"clickedThrough":true,"stalls":{"ANIMATION":[2,3]}}
+{"kind":"WALK","from":"2807 3453 1","to":"2808 3451 1","line":16,"halfTicks":2,"pricedAt":2,"stalls":{"ANIMATION":[3,4],"STANDING_STILL":[2,5,6,7,8,9,10,11]}}

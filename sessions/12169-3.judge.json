@@ -1,0 +1,41 @@
+{
+  "key": "cryptic:talk to a party-goer in falador.",
+  "line": 1,
+  "askedFrom": "1858 7051 0",
+  "route": {
+    "halfTicks": 70,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: F. Mining Guild",
+        "from": "1858 7051 0",
+        "to": "3049 9763 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3049 9763 0",
+        "to": "3046 3383 1",
+        "halfTicks": 50
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "EXIT",
+      "words": "Climb up the staircase",
+      "target": "to 3058,9776,0, goal 3061,3376,0 r10, exit 23969 Climb-up"
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Lucy",
+      "target": "goal 3046,3383,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Lucy",
+      "target": "npcs 5795, npc names lucy, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Max cape: Warriors' Guild","from":"2931 3286 0","to":"2865 3546 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2865 3546 0","to":"2876 3546 0","line":8,"halfTicks":12,"pricedAt":11,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2876 3546 0","to":"2877 3546 0","line":15,"halfTicks":4,"pricedAt":3}
+{"kind":"WALK","from":"2877 3546 0","to":"2888 3539 0","line":17,"halfTicks":17,"pricedAt":15}
+{"kind":"DOORWAY","from":"2887 3539 0","to":"2887 3540 0","line":25,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"2887 3540 0","to":"2886 3540 0","line":26,"halfTicks":2,"pricedAt":1,"stalls":{"STANDING_STILL":[2,3,4,5,6]}}

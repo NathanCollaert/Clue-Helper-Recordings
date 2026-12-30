@@ -1,0 +1,7 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":8,"stalls":{"STANDING_STILL":[1,5,6,7,8,9,10]}}
+{"kind":"OPENING","what":"Fairy ring: Wizards' Tower","from":"3108 3149 0","to":"3108 3149 0","line":19,"halfTicks":0,"pricedAt":8}
+{"kind":"MOVE","what":"Fairy ring: Wizards' Tower","from":"3108 3149 0","to":"3108 3149 0","line":19,"halfTicks":14,"pricedAt":10,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3,4,5,6],"LOADING":[4]}}
+{"kind":"WALK","from":"3108 3149 0","to":"3108 3152 0","line":26,"halfTicks":4,"pricedAt":3}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3108 3152 0","line":2,"halfTicks":38,"pricedAt":36}

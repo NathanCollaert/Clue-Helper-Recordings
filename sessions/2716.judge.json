@@ -1,0 +1,36 @@
+{
+  "key": "map:2716",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 76,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Master scroll book: Digsite teleport",
+        "from": "2931 3286 0",
+        "to": "3325 3412 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3325 3412 0",
+        "to": "3290 3373 0",
+        "halfTicks": 66
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 3290,3373,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

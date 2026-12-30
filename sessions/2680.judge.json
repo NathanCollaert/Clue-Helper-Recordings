@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:search the chests upstairs in al kharid palace.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 62,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: R. Al Kharid",
+        "from": "1858 7051 0",
+        "to": "3293 3163 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3293 3163 0",
+        "to": "3301 3169 1",
+        "halfTicks": 32
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the closed chest",
+      "target": "goal 3301,3169,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the closed chest",
+      "target": "objects 375, option Search"
+    }
+  ]
+}

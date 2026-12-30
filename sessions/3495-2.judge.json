@@ -1,0 +1,49 @@
+{
+  "key": "cryptic:search chests found in the upstairs of shops in port sarim.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 94,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Master scroll book: Pest control teleport",
+        "from": "2931 3286 0",
+        "to": "2658 2659 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2658 2659 0",
+        "to": "2659 2676 0",
+        "halfTicks": 19
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Ship: Port Sarim",
+        "from": "2659 2676 0",
+        "to": "3041 3202 0",
+        "halfTicks": 24
+      },
+      {
+        "kind": "WALK",
+        "from": "3041 3202 0",
+        "to": "3016 3205 1",
+        "halfTicks": 41
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the closed chest",
+      "target": "goal 3016,3205,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the closed chest",
+      "target": "objects 375, option Search"
+    }
+  ]
+}

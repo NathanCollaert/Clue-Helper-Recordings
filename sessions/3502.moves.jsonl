@@ -1,0 +1,12 @@
+{"kind":"MOVE","what":"Max cape: Arceuus spellbook, then Draynor Manor Teleport","from":"2936 3281 0","to":"3109 3351 0","line":4,"pricedAt":8,"notMeasured":"no landing was seen"}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5]}}
+{"kind":"MOVE","what":"Draynor Manor Teleport","from":"2936 3281 0","to":"3109 3351 0","line":7,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3110 3350 0","to":"3109 3353 0","line":11,"halfTicks":4,"pricedAt":4,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Open Large door","from":"3109 3353 0","to":"3109 3354 0","line":14,"halfTicks":2,"pricedAt":6,"ticksToTheLanding":1}
+{"kind":"WALK","from":"3109 3354 0","to":"3109 3357 0","line":15,"halfTicks":4,"pricedAt":3,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"DOORWAY","from":"3109 3357 0","to":"3109 3358 0","line":19,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3109 3359 0","to":"3109 3361 0","line":21,"halfTicks":4,"pricedAt":3}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3108 3361 0","to":"3108 3366 1","line":22,"halfTicks":2,"pricedAt":2,"ticksToTheLanding":2}
+{"kind":"WALK","from":"3109 3366 1","to":"3106 3363 1","line":24,"halfTicks":7,"pricedAt":7,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3106 3363 1","to":"3105 3364 2","line":28,"halfTicks":2,"pricedAt":2,"ticksToTheLanding":1}
+{"kind":"WALK","from":"3105 3364 2","to":"3106 3368 2","line":29,"halfTicks":4,"pricedAt":4,"stalls":{"STANDING_STILL":[1,4,5,6,7,8]}}

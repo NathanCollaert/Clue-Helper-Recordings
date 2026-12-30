@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the drawers on the ground floor of a building facing ardougne\u0027s market.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 25,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ardougne Teleport",
+        "from": "2931 3286 0",
+        "to": "2662 3305 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2662 3305 0",
+        "to": "2653 3320 0",
+        "halfTicks": 17
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 2653,3320,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 350, option Search"
+    }
+  ]
+}

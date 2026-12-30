@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the wheelbarrow in rimmington mine.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 29,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: POH Portals: Rimmington",
+        "from": "2931 3286 0",
+        "to": "2954 3224 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2954 3224 0",
+        "to": "2978 3239 0",
+        "halfTicks": 19
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the wheelbarrow",
+      "target": "goal 2978,3239,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the wheelbarrow",
+      "target": "objects 9625, option Search"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3]}}
+{"kind":"MOVE","what":"Explorer's ring: Teleport","from":"2931 3286 0","to":"3052 3291 0","line":5,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3056 3287 0","to":"3039 3294 0","line":9,"halfTicks":42,"pricedAt":42,"stalls":{"DIALOGUE":[23,24,25,26,27],"STANDING_STILL":[1]}}

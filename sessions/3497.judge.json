@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:search through chests found in the upstairs of houses in eastern falador.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 95,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: F. Mining Guild",
+        "from": "1858 7051 0",
+        "to": "3049 9763 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3049 9763 0",
+        "to": "3041 3364 1",
+        "halfTicks": 65
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the closed chest",
+      "target": "goal 3041,3364,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the closed chest",
+      "target": "objects 375, option Search"
+    }
+  ]
+}

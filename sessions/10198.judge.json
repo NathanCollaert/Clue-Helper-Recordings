@@ -1,0 +1,79 @@
+{
+  "key": "emote:10198",
+  "line": 2,
+  "askedFrom": "2935 3280 0",
+  "route": {
+    "halfTicks": 110,
+    "legs": [
+      {
+        "kind": "BANK",
+        "from": "2935 3280 0",
+        "to": "2935 3280 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Chronicle",
+        "from": "2935 3280 0",
+        "to": "3200 3355 0",
+        "halfTicks": 14
+      },
+      {
+        "kind": "WALK",
+        "from": "3200 3355 0",
+        "to": "3163 3297 0",
+        "halfTicks": 86
+      },
+      {
+        "kind": "WALK",
+        "from": "3163 3297 0",
+        "to": "3159 3298 0",
+        "halfTicks": 2
+      }
+    ],
+    "withdrawn": [
+      {
+        "from": "BANK",
+        "item": 13660,
+        "quantity": 1
+      }
+    ]
+  },
+  "signedOff": [
+    {
+      "kind": "WALK",
+      "words": "Search the STASH unit: take the items",
+      "target": "to 3163,3297,0, goal 3163,3297,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 3159,3298,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Think",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

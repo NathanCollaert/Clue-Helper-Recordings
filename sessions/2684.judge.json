@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:speak to ellis in al kharid.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 68,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: R. Al Kharid",
+        "from": "1858 7051 0",
+        "to": "3293 3163 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3293 3163 0",
+        "to": "3276 3191 0",
+        "halfTicks": 38
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Ellis",
+      "target": "goal 3276,3191,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Ellis",
+      "target": "npcs 3231, npc names ellis, option Talk-to"
+    }
+  ]
+}

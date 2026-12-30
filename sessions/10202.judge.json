@@ -1,0 +1,61 @@
+{
+  "key": "emote:10202",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 28,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: POH Portals: Rimmington",
+        "from": "2931 3286 0",
+        "to": "2954 3224 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2954 3224 0",
+        "to": "2976 3238 0",
+        "halfTicks": 18
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK",
+      "words": "Search the STASH unit: take the items",
+      "target": "to 2976,3239,0, goal 2976,3239,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 2976,3238,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Shrug",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

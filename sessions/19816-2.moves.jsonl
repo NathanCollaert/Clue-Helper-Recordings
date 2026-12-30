@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Giantsoul amulet: Bryophyta","from":"2936 3281 0","to":"3174 9898 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3174 9898 0","to":"3155 9906 0","line":8,"halfTicks":36,"pricedAt":32,"stalls":{"STANDING_STILL":[1,18]}}
+{"kind":"CROSSING","what":"Squeeze-through Obstacle pipe","from":"3155 9906 0","to":"3149 9906 0","line":28,"halfTicks":18,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[1,2,3,4,5,6,7,8]}}
+{"kind":"WALK","from":"3149 9906 0","to":"3146 9913 0","line":37,"halfTicks":8,"pricedAt":8,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_ROUTE","from":"2936 3281 0","to":"3146 9913 0","line":2,"halfTicks":70,"pricedAt":56}

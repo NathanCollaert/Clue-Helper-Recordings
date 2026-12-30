@@ -1,0 +1,15 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":12,"pricedAt":12,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_MOVE","what":"Portal Nexus: Senntisten","from":"1858 7051 0","to":"3320 3337 0","line":15,"halfTicks":6,"pricedAt":12,"ticksToTheLanding":3,"stalls":{"LOADING":[3]}}
+{"kind":"WALK","from":"3320 3336 0","to":"3356 3344 0","line":18,"halfTicks":40,"stalls":{"ANIMATION":[20,21,22],"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3356 3344 0","to":"3357 3344 0","line":42,"halfTicks":4,"pricedAt":3}
+{"kind":"WALK","from":"3357 3344 0","to":"3357 3344 0","line":44,"halfTicks":0,"pricedAt":0,"stalls":{"ANIMATION":[3,4,5],"STANDING_STILL":[1,2]}}
+{"kind":"WALK","from":"1310 1250 0","to":"1310 1250 0","line":50,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1310 1250 0","to":"1858 7051 0","line":51,"halfTicks":12,"pricedAt":8,"ticksToTheLanding":6,"clickedThrough":true,"stalls":{"ANIMATION":[2,3,4,5],"LOADING":[6]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":57,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":58,"halfTicks":12,"pricedAt":12,"stalls":{"STANDING_STILL":[1,8,9]}}
+{"kind":"MOVE","what":"Portal Nexus: Senntisten","from":"1858 7051 0","to":"3320 3337 0","line":67,"pricedAt":8,"notMeasured":"you went another way"}
+{"kind":"WALK","from":"3323 3336 0","to":"3356 3344 0","line":68,"halfTicks":36,"pricedAt":36,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3356 3344 0","to":"3357 3344 0","line":87,"halfTicks":2,"pricedAt":3}
+{"kind":"WALK","from":"3357 3344 0","to":"3357 3344 0","line":88,"halfTicks":0,"pricedAt":0,"stalls":{"ANIMATION":[6,7,8,9],"STANDING_STILL":[1,2,3,4,5,10,11,12]}}

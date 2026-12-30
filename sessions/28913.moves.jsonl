@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30]}}
+{"kind":"MOVE","what":"Max cape: Hunter Guild","from":"2931 3286 0","to":"1558 3046 0","line":32,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"1558 3046 0","to":"1559 3046 0","line":37,"halfTicks":2,"pricedAt":1,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-up Rope","from":"1559 3046 0","to":"1556 3046 2","line":39,"halfTicks":8,"pricedAt":4,"ticksToTheLanding":3,"stalls":{"ANIMATION":[2,3,4]}}
+{"kind":"WALK","from":"1556 3046 2","to":"1560 3047 2","line":43,"halfTicks":4,"pricedAt":4,"stalls":{"STANDING_STILL":[3,4,5,6,7]}}

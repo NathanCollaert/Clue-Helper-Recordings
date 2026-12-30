@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crates in the port sarim fishing shop.",
+  "line": 5,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 67,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Rat Pits Minigame Teleport: 4. Port Sarim",
+        "from": "2931 3286 0",
+        "to": "3018 3231 0",
+        "halfTicks": 46
+      },
+      {
+        "kind": "WALK",
+        "from": "3018 3231 0",
+        "to": "3012 3222 0",
+        "halfTicks": 21
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crate",
+      "target": "goal 3012,3222,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 9534, option Search"
+    }
+  ]
+}

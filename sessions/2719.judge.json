@@ -1,0 +1,36 @@
+{
+  "key": "map:2719",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 83,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Skull sceptre",
+        "from": "2931 3286 0",
+        "to": "3081 3421 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3081 3421 0",
+        "to": "3043 3398 0",
+        "halfTicks": 73
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 3043,3398,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

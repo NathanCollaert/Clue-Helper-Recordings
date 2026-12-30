@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Max cape: Fishing Guild","from":"2931 3286 0","to":"2604 3401 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2604 3401 0","to":"2611 3399 0","line":8,"halfTicks":8,"pricedAt":7,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2611 3399 0","to":"2611 3398 0","line":13,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"2611 3397 0","to":"2611 3394 0","line":15,"halfTicks":5,"pricedAt":4}
+{"kind":"CROSSING","what":"Open Door","from":"2611 3394 0","to":"2611 3393 0","line":17,"halfTicks":2,"pricedAt":2,"ticksToTheLanding":1,"clickedThrough":true}
+{"kind":"WALK","from":"2611 3393 0","to":"2609 3393 0","line":18,"halfTicks":4,"pricedAt":2,"stalls":{"ANIMATION":[3,4,5,7,8,9,10,11,12],"STANDING_STILL":[6,13]}}

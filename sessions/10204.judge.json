@@ -1,0 +1,61 @@
+{
+  "key": "emote:10204",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 82,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Varrock Teleport",
+        "from": "2931 3286 0",
+        "to": "3213 3424 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3213 3424 0",
+        "to": "3209 3492 0",
+        "halfTicks": 74
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK",
+      "words": "Search the STASH unit: take the items",
+      "target": "to 3214,3490,0, goal 3214,3490,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 3209,3492,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Yawn",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

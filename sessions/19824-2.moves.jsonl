@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6]}}
+{"kind":"OPENING","what":"Rat Pits Minigame Teleport: Port Sarim","from":"2931 3286 0","to":"3018 3231 0","line":8,"halfTicks":8,"pricedAt":4}
+{"kind":"MOVE","what":"Rat Pits Minigame Teleport: Port Sarim","from":"2931 3286 0","to":"3018 3231 0","line":12,"halfTicks":46,"pricedAt":42,"ticksToTheLanding":23,"stalls":{"ANIMATION":[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22],"LOADING":[23],"DIALOGUE":[1]}}
+{"kind":"WALK","from":"3021 3226 0","to":"3020 3230 0","line":35,"halfTicks":4,"pricedAt":3,"stalls":{"DIALOGUE":[11,12,13,14,15],"STANDING_STILL":[1,2,3,4,5,6,7,8]}}

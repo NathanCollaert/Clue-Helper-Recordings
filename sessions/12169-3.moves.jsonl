@@ -1,0 +1,11 @@
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":1,"halfTicks":10,"pricedAt":10,"stalls":{"ANIMATION":[7,8,9],"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Fancy Jewellery Box: Mining Guild","from":"1858 7051 0","to":"3049 9763 0","line":10,"pricedAt":8,"notMeasured":"you went another way"}
+{"kind":"WALK","from":"3048 9765 0","to":"3058 9776 0","line":11,"halfTicks":14,"pricedAt":14,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3058 9776 0","to":"3061 3376 0","line":19,"halfTicks":4,"pricedAt":4,"ticksToTheLanding":2,"stalls":{"LOADING":[2]}}
+{"kind":"WALK","from":"3061 3376 0","to":"3061 3375 0","line":21,"halfTicks":4,"pricedAt":1,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3061 3375 0","to":"3061 3374 0","line":24,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3060 3374 0","to":"3047 3371 0","line":26,"halfTicks":16,"pricedAt":14}
+{"kind":"DOORWAY","from":"3046 3371 0","to":"3046 3372 0","line":33,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3046 3372 0","to":"3053 3382 0","line":35,"halfTicks":10,"pricedAt":10}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3053 3382 0","to":"3052 3383 1","line":40,"halfTicks":4,"pricedAt":2,"ticksToTheLanding":2,"clickedThrough":true}
+{"kind":"WALK","from":"3052 3383 1","to":"3050 3383 1","line":42,"halfTicks":2,"pricedAt":2,"stalls":{"DIALOGUE":[2,3,4,5,6,7]}}

@@ -1,0 +1,4 @@
+{"kind":"MOVE","what":"Max cape: Arceuus spellbook, then Draynor Manor Teleport","from":"2931 3286 0","to":"3109 3351 0","line":12,"pricedAt":8,"notMeasured":"no landing was seen"}
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12]}}
+{"kind":"MOVE","what":"Draynor Manor Teleport","from":"2931 3286 0","to":"3109 3351 0","line":14,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3109 3353 0","to":"3088 3356 0","line":18,"halfTicks":52,"pricedAt":51,"stalls":{"DIALOGUE":[28,29,30,31,32],"STANDING_STILL":[1]}}

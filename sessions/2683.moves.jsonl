@@ -1,0 +1,9 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12,13,14]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":16,"halfTicks":12,"pricedAt":8,"ticksToTheLanding":6,"clickedThrough":true,"stalls":{"ANIMATION":[2,3,4,5],"LOADING":[6]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":22,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":23,"halfTicks":14,"pricedAt":12,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Amulet of Glory: Al Kharid","from":"1858 7051 0","to":"3293 3163 0","line":31,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3293 3163 0","to":"3288 3185 0","line":35,"halfTicks":25,"pricedAt":24,"stalls":{"STANDING_STILL":[1,4]}}
+{"kind":"DOORWAY","from":"3287 3186 0","to":"3287 3187 0","line":49,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"3287 3187 0","to":"3287 3190 0","line":50,"halfTicks":4,"pricedAt":3}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3287 3190 0","line":2,"halfTicks":66,"pricedAt":58}

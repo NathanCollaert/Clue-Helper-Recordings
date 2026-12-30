@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:search the coffin in edgeville.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 40,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Portal nexus: Respawn (Edgeville)",
+        "from": "1858 7051 0",
+        "to": "3095 3469 0",
+        "halfTicks": 22
+      },
+      {
+        "kind": "WALK",
+        "from": "3095 3469 0",
+        "to": "3091 3477 0",
+        "halfTicks": 8
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the coffin",
+      "target": "goal 3091,3477,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the coffin",
+      "target": "objects 398, option Search"
+    }
+  ]
+}

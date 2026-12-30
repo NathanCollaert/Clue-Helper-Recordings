@@ -1,0 +1,49 @@
+{
+  "key": "cryptic:dig by the giant\u0027s den entrance, looking out over lake molch.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 86,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Rada\u0027s blessing: Kourend Woodland",
+        "from": "2931 3286 0",
+        "to": "1554 3461 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "1554 3461 0",
+        "to": "1572 3466 0",
+        "halfTicks": 26
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Minecart: Shayzien West",
+        "from": "1572 3466 0",
+        "to": "1415 3577 0",
+        "halfTicks": 12
+      },
+      {
+        "kind": "WALK",
+        "from": "1415 3577 0",
+        "to": "1418 3591 0",
+        "halfTicks": 38
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 1418,3591,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

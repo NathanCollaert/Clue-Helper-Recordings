@@ -1,0 +1,7 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":14,"pricedAt":12,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Amulet of Glory: Draynor Village","from":"1858 7051 0","to":"3105 3251 0","line":16,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3105 3251 0","to":"3100 3276 0","line":20,"halfTicks":26,"pricedAt":26,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3100 3276 0","to":"3100 3277 0","line":34,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3099 3277 0","to":"3098 3277 0","line":36,"halfTicks":3,"pricedAt":2,"stalls":{"ANIMATION":[3,4],"STANDING_STILL":[2,5,6,7,8,9,10]}}

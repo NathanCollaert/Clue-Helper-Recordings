@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:talk to zeke in al kharid.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 62,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: R. Al Kharid",
+        "from": "1858 7051 0",
+        "to": "3293 3163 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3293 3163 0",
+        "to": "3287 3190 0",
+        "halfTicks": 32
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Zeke",
+      "target": "goal 3287,3190,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Zeke",
+      "target": "npcs 2875, npc names zeke, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "key": "emote:10212",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 64,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: 5. Burthorpe",
+        "from": "1858 7051 0",
+        "to": "2899 3553 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "2899 3553 0",
+        "to": "2207 4952 0",
+        "halfTicks": 34
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "EXIT",
+      "words": "Climb down the stairs",
+      "target": "to 2899,3565,0, goal 2205,4933,1 r10, exit 4624 Climb-down"
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 2207,4952,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Take off everything",
+      "target": "tab EQUIPMENT"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Cheer",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Take off everything",
+      "target": "tab EQUIPMENT"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

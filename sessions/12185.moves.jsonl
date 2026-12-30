@@ -1,0 +1,7 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":14,"pricedAt":10,"stalls":{"STANDING_STILL":[1,2,8,9,10,11,12,13,15,16,17,18,19,20,21,22,23,24,25,26,27]}}
+{"kind":"WHOLE_MOVE","what":"Basic Jewellery Box: Burthorpe","from":"1858 7051 0","to":"2899 3553 0","line":36,"halfTicks":10,"pricedAt":12,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2900 3554 0","to":"2906 3545 0","line":41,"halfTicks":15,"pricedAt":15,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2907 3544 0","to":"2907 3543 0","line":49,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"2907 3543 0","to":"2913 3537 0","line":50,"halfTicks":10,"pricedAt":10,"stalls":{"STANDING_STILL":[6,7,8,9,10]}}

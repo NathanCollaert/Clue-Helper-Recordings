@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Varrock Teleport","from":"2931 3286 0","to":"3213 3424 0","line":3,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3212 3425 0","to":"3210 3489 0","line":8,"halfTicks":68,"pricedAt":67,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3210 3489 0","to":"3210 3490 0","line":43,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"3211 3490 0","to":"3213 3490 0","line":44,"halfTicks":3,"pricedAt":3,"stalls":{"ANIMATION":[2,3,4,7,8,9,10,11,12,13],"STANDING_STILL":[5,6]}}

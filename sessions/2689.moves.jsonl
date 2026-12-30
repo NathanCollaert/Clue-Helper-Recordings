@@ -1,0 +1,10 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":4,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":9,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":10,"halfTicks":10,"pricedAt":10,"stalls":{"ANIMATION":[9,10,11],"STANDING_STILL":[1,2,8]}}
+{"kind":"MOVE","what":"Fancy Jewellery Box: Cooking Guild","from":"1858 7051 0","to":"3144 3438 0","line":21,"pricedAt":8,"notMeasured":"you went another way"}
+{"kind":"WALK","from":"3141 3440 0","to":"3150 3412 0","line":22,"halfTicks":31,"pricedAt":29,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3151 3412 0","to":"3151 3411 0","line":38,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3151 3411 0","to":"3153 3405 0","line":40,"halfTicks":6,"pricedAt":6,"stalls":{"STANDING_STILL":[4]}}
+{"kind":"DOORWAY","from":"3153 3405 0","to":"3154 3405 0","line":44,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"3154 3406 0","to":"3155 3406 0","line":45,"halfTicks":3,"pricedAt":2,"stalls":{"ANIMATION":[3,4],"STANDING_STILL":[2,5,6,7,8,9,10,11]}}

@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:talk to cassie in falador.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 20,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Falador Teleport",
+        "from": "2931 3286 0",
+        "to": "2964 3378 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2964 3378 0",
+        "to": "2975 3383 0",
+        "halfTicks": 12
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Cassie",
+      "target": "goal 2975,3383,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Cassie",
+      "target": "npcs 3214, npc names cassie, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":14,"pricedAt":12,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Amulet of Glory: Edgeville","from":"1858 7051 0","to":"3087 3496 0","line":16,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3087 3496 0","to":"3080 3497 0","line":20,"halfTicks":19,"pricedAt":13,"stalls":{"STANDING_STILL":[1,9]}}
+{"kind":"DOORWAY","from":"3079 3497 0","to":"3079 3496 0","line":31,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3079 3496 0","to":"3079 3492 0","line":33,"halfTicks":4,"pricedAt":3,"stalls":{"DIALOGUE":[3,4,5,6,7]}}

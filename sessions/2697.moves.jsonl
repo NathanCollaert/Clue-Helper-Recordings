@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2936 3281 0","line":2,"halfTicks":8,"pricedAt":7}
+{"kind":"BANK_STOP","from":"2936 3281 0","to":"2936 3281 0","line":6,"halfTicks":4,"pricedAt":4,"tickByItem":{"1706":3}}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":8,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3]}}
+{"kind":"MOVE","what":"Amulet of glory: Draynor Village","from":"2936 3281 0","to":"3105 3251 0","line":11,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3105 3251 0","to":"3102 3258 0","line":15,"halfTicks":16,"pricedAt":7,"stalls":{"STANDING_STILL":[1,6]}}
+{"kind":"DOORWAY","from":"3102 3258 0","to":"3101 3258 0","line":25,"halfTicks":3,"pricedAt":3,"stalls":{"DIALOGUE":[2]}}
+{"kind":"WALK","from":"3100 3258 0","to":"3100 3258 0","line":27,"halfTicks":1,"pricedAt":1,"stalls":{"DIALOGUE":[1,2,3,4,5]}}

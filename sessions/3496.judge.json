@@ -1,0 +1,49 @@
+{
+  "key": "cryptic:one of the sailors in port sarim is your next destination.",
+  "line": 2,
+  "askedFrom": "2935 3280 0",
+  "route": {
+    "halfTicks": 81,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Master scroll book: Pest control teleport",
+        "from": "2935 3280 0",
+        "to": "2658 2659 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2658 2659 0",
+        "to": "2659 2676 0",
+        "halfTicks": 19
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Ship: Port Sarim",
+        "from": "2659 2676 0",
+        "to": "3041 3202 0",
+        "halfTicks": 24
+      },
+      {
+        "kind": "WALK",
+        "from": "3041 3202 0",
+        "to": "3026 3216 0",
+        "halfTicks": 28
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Captain Tobias",
+      "target": "goal 3026,3216,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Captain Tobias",
+      "target": "npcs 3644, npc names captain tobias, option Talk-to"
+    }
+  ]
+}

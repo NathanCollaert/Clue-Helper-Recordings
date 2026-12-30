@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5]}}
+{"kind":"MOVE","what":"Ring of the elements: Earth","from":"2931 3286 0","to":"3288 3468 0","line":7,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3290 3469 0","to":"3372 3498 0","line":11,"halfTicks":92,"pricedAt":91,"stalls":{"ANIMATION":[49,50,51,53,54,55],"STANDING_STILL":[1,17,52,56,57,58,59]}}

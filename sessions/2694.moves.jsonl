@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2933 3288 0","line":2,"halfTicks":2,"pricedAt":2}
+{"kind":"CROSSING","what":"Open Guild Door","from":"2933 3288 0","to":"2933 3289 0","line":3,"halfTicks":2,"pricedAt":2,"ticksToTheLanding":1,"clickedThrough":true}
+{"kind":"WALK","from":"2933 3289 0","to":"2948 3309 0","line":4,"halfTicks":26,"pricedAt":25}
+{"kind":"CROSSING","what":"Climb-into Underwall tunnel","from":"2948 3309 0","to":"2948 3313 0","line":17,"halfTicks":5,"pricedAt":10,"ticksToTheLanding":3,"clickedThrough":true,"stalls":{"ANIMATION":[2,3]}}
+{"kind":"WALK","from":"2948 3312 0","to":"2970 3311 0","line":20,"halfTicks":31,"pricedAt":30,"stalls":{"ANIMATION":[2,18,19],"STANDING_STILL":[17,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44]}}

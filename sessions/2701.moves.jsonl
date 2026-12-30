@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Catherby tablet","from":"2931 3286 0","to":"2801 3449 0","line":3,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2800 3449 0","to":"2803 3431 0","line":8,"halfTicks":18,"pricedAt":18,"stalls":{"DIALOGUE":[11,12,13,14,15],"STANDING_STILL":[1]}}

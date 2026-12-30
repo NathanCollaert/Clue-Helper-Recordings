@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:dig outside the bank on aldarin.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 61,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Perfected quetzal whistle(i): Aldarin",
+        "from": "2931 3286 0",
+        "to": "1389 2901 0",
+        "halfTicks": 26
+      },
+      {
+        "kind": "WALK",
+        "from": "1389 2901 0",
+        "to": "1390 2926 0",
+        "halfTicks": 35
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 1390,2926,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

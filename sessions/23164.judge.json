@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:talk to ali the leaflet dropper north of the al kharid mine.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 60,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ring of the elements: Fire",
+        "from": "2931 3286 0",
+        "to": "3314 3279 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3314 3279 0",
+        "to": "3283 3329 0",
+        "halfTicks": 50
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Ali the Leaflet Dropper",
+      "target": "goal 3283,3329,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Ali the Leaflet Dropper",
+      "target": "npcs 5956, npc names ali the leaflet dropper, option Talk-to"
+    }
+  ]
+}

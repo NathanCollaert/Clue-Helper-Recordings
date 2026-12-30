@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:search the drawers of houses in burthorpe.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 82,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: 5. Burthorpe",
+        "from": "1858 7051 0",
+        "to": "2899 3553 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "2899 3553 0",
+        "to": "2929 3570 0",
+        "halfTicks": 52
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 2929,3570,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 348, option Search"
+    }
+  ]
+}

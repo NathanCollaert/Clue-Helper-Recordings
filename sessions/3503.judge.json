@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the tents in the imperial guard camp in burthorpe for some boxes.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 53,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: Warriors\u0027 Guild",
+        "from": "2931 3286 0",
+        "to": "2865 3546 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2865 3546 0",
+        "to": "2885 3540 0",
+        "halfTicks": 43
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the boxes",
+      "target": "goal 2885,3540,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the boxes",
+      "target": "objects 3686, option Search"
+    }
+  ]
+}

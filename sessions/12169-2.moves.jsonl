@@ -1,0 +1,13 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2933 3289 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":10,"pricedAt":10,"stalls":{"ANIMATION":[7,8,9],"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Fancy Jewellery Box: Mining Guild","from":"1858 7051 0","to":"3049 9763 0","line":17,"pricedAt":8,"notMeasured":"you went another way"}
+{"kind":"WALK","from":"3052 9761 0","to":"3058 9776 0","line":18,"halfTicks":16,"pricedAt":15,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3058 9776 0","to":"3061 3376 0","line":27,"halfTicks":4,"pricedAt":4,"ticksToTheLanding":2,"stalls":{"LOADING":[2]}}
+{"kind":"WALK","from":"3061 3376 0","to":"3061 3375 0","line":29,"halfTicks":2,"pricedAt":1,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54]}}
+{"kind":"DOORWAY","from":"3061 3375 0","to":"3061 3374 0","line":84,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3060 3373 0","to":"3047 3371 0","line":86,"halfTicks":16,"pricedAt":14}
+{"kind":"DOORWAY","from":"3046 3371 0","to":"3046 3372 0","line":93,"halfTicks":5,"pricedAt":3}
+{"kind":"WALK","from":"3046 3372 0","to":"3053 3382 0","line":96,"halfTicks":10,"pricedAt":10}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3053 3382 0","to":"3052 3383 1","line":101,"halfTicks":4,"pricedAt":2,"ticksToTheLanding":2}
+{"kind":"WALK","from":"3052 3383 1","to":"3052 3383 1","line":103,"halfTicks":0,"pricedAt":0,"stalls":{"DIALOGUE":[2,3,4,5,6,7],"STANDING_STILL":[1]}}

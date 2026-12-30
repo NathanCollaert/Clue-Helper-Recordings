@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the boxes just outside the armour shop in east ardougne.",
+  "line": 2,
+  "askedFrom": "2935 3280 0",
+  "route": {
+    "halfTicks": 18,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ardougne Teleport",
+        "from": "2935 3280 0",
+        "to": "2662 3305 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2662 3305 0",
+        "to": "2654 3299 0",
+        "halfTicks": 10
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the boxes",
+      "target": "goal 2654,3299,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the boxes",
+      "target": "objects 361, option Search"
+    }
+  ]
+}

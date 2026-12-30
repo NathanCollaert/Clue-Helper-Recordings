@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crate in the left-hand tower of lumbridge castle.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 23,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Lumbridge Teleport",
+        "from": "2931 3286 0",
+        "to": "3221 3218 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3221 3218 0",
+        "to": "3228 3212 1",
+        "halfTicks": 15
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crate",
+      "target": "goal 3228,3212,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 357, option Search"
+    }
+  ]
+}

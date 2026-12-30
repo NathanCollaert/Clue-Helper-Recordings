@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the chest in the duke of lumbridge\u0027s bedroom.",
+  "line": 2,
+  "askedFrom": "2935 3280 0",
+  "route": {
+    "halfTicks": 51,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Lumbridge Teleport",
+        "from": "2935 3280 0",
+        "to": "3221 3218 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3221 3218 0",
+        "to": "3209 3218 1",
+        "halfTicks": 43
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the closed chest",
+      "target": "goal 3209,3218,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the closed chest",
+      "target": "objects 375, option Search"
+    }
+  ]
+}

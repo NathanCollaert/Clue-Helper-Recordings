@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2932 3285 0","to":"2932 3285 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Perfected quetzal whistle(i): Outer Fortis","from":"2932 3285 0","to":"1700 3037 0","line":3,"halfTicks":20,"pricedAt":8,"ticksToTheLanding":10,"stalls":{"ANIMATION":[2,3,4,5,6,7,8,9],"LOADING":[10],"FAILED_TRY":[0]}}
+{"kind":"WALK","from":"1700 3037 0","to":"1743 2977 0","line":13,"halfTicks":74,"pricedAt":73,"stalls":{"DIALOGUE":[40,41,42,43,44],"STANDING_STILL":[1,2]}}

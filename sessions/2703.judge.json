@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the chest in the left-hand tower of camelot castle.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 69,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Camelot Teleport",
+        "from": "2931 3286 0",
+        "to": "2757 3479 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2757 3479 0",
+        "to": "2748 3495 2",
+        "halfTicks": 61
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the closed chest",
+      "target": "goal 2748,3495,2 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the closed chest",
+      "target": "objects 25592, option Search"
+    }
+  ]
+}

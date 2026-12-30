@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:belladonna, my dear. if only i had gloves, then i could hold you at last.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 107,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Portal nexus: Draynor Manor",
+        "from": "1858 7051 0",
+        "to": "3109 3351 0",
+        "halfTicks": 22
+      },
+      {
+        "kind": "WALK",
+        "from": "3109 3351 0",
+        "to": "3088 3357 0",
+        "halfTicks": 57
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Tool Leprechaun",
+      "target": "goal 3088,3357,0 r15"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Tool Leprechaun",
+      "target": "npcs 12109, npc names tool leprechaun, option Talk-to"
+    }
+  ]
+}

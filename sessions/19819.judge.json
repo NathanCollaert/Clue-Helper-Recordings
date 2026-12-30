@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:surrounded by white walls and gems.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 58,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Falador Teleport",
+        "from": "2931 3286 0",
+        "to": "2964 3378 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2964 3378 0",
+        "to": "2945 3335 0",
+        "halfTicks": 50
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Herquin",
+      "target": "goal 2945,3335,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Herquin",
+      "target": "npcs 6529, npc names herquin, option Talk-to"
+    }
+  ]
+}

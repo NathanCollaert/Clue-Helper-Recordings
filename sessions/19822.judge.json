@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:i would make a chemistry joke, but i\u0027m afraid i wouldn\u0027t get a reaction.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 42,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House (Outside)",
+        "from": "2931 3286 0",
+        "to": "2953 3224 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2953 3224 0",
+        "to": "2932 3212 0",
+        "halfTicks": 32
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Chemist",
+      "target": "goal 2932,3212,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Chemist",
+      "target": "npcs 1146, npc names chemist, option Talk-to"
+    }
+  ]
+}

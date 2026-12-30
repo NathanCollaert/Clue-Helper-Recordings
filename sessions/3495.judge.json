@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search chests found in the upstairs of shops in port sarim.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 88,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Rat Pits Minigame Teleport: 4. Port Sarim",
+        "from": "2931 3286 0",
+        "to": "3018 3231 0",
+        "halfTicks": 46
+      },
+      {
+        "kind": "WALK",
+        "from": "3018 3231 0",
+        "to": "3016 3205 1",
+        "halfTicks": 42
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the closed chest",
+      "target": "goal 3016,3205,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the closed chest",
+      "target": "objects 375, option Search"
+    }
+  ]
+}

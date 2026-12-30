@@ -1,0 +1,36 @@
+{
+  "key": "anagram:28907",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 110,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Perfected quetzal whistle(i): Outer Fortis",
+        "from": "2931 3286 0",
+        "to": "1700 3037 0",
+        "halfTicks": 26
+      },
+      {
+        "kind": "WALK",
+        "from": "1700 3037 0",
+        "to": "1742 2977 0",
+        "halfTicks": 84
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Metla",
+      "target": "goal 1742,2977,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Metla",
+      "target": "npcs 13140, npc names metla, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search a bookcase in lumbridge swamp.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 41,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ring of the elements: Water",
+        "from": "2931 3286 0",
+        "to": "3170 3155 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3170 3155 0",
+        "to": "3146 3177 0",
+        "halfTicks": 31
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the bookcase",
+      "target": "goal 3146,3177,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the bookcase",
+      "target": "objects 9523, option Search"
+    }
+  ]
+}

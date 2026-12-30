@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"ANIMATION":[3,4,5],"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Ring of the elements: Water","from":"2931 3286 0","to":"3170 3155 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","from":"3168 3156 0","to":"3148 3172 0","line":8,"halfTicks":21,"pricedAt":21,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3147 3172 0","to":"3147 3173 0","line":19,"halfTicks":5,"pricedAt":3}
+{"kind":"WALK","from":"3147 3173 0","to":"3149 3176 0","line":22,"halfTicks":4,"pricedAt":3,"stalls":{"STANDING_STILL":[3,4,5,6,7]}}

@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Necklace of passage: Wizards' Tower","from":"2931 3286 0","to":"3114 3179 0","line":3,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3113 3181 0","to":"3110 3167 0","line":8,"halfTicks":15,"pricedAt":14,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3109 3167 0","to":"3109 3166 0","line":16,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3109 3166 0","to":"3111 3163 0","line":18,"halfTicks":4,"pricedAt":3,"stalls":{"STANDING_STILL":[3]}}
+{"kind":"DOORWAY","from":"3111 3163 0","to":"3111 3162 0","line":21,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"3112 3161 0","to":"3112 3159 0","line":22,"halfTicks":3,"pricedAt":3,"stalls":{"DIALOGUE":[2,3,4,5,6]}}

@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crates in a bank in varrock.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 63,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Varrock Teleport",
+        "from": "2931 3286 0",
+        "to": "3213 3424 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3213 3424 0",
+        "to": "3187 9825 0",
+        "halfTicks": 55
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "EXIT",
+      "words": "Climb down the staircase",
+      "target": "to 3186,3433,0, goal 3190,9833,0 r10, exit 11800 Climb-down"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 5107, option Search"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"kind":"MOVE","what":"Max cape: Ancient spellbook, then Lassar Teleport","from":"2931 3286 0","to":"3004 3470 0","line":47,"pricedAt":10,"notMeasured":"no landing was seen"}
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48]}}
+{"kind":"MOVE","what":"Lassar Teleport","from":"2931 3286 0","to":"3004 3470 0","line":50,"halfTicks":10,"pricedAt":10,"ticksToTheLanding":5,"stalls":{"ANIMATION":[1,2,3],"LOADING":[5]}}
+{"kind":"WALK","from":"3004 3470 0","to":"3018 3450 0","line":55,"halfTicks":56,"pricedAt":55,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-down Trapdoor","from":"3018 3450 0","to":"3018 9850 0","line":84,"halfTicks":8,"pricedAt":2,"ticksToTheLanding":3,"stalls":{"ANIMATION":[2,3],"LOADING":[3]}}
+{"kind":"WALK","from":"3018 9850 0","to":"3035 9848 0","line":88,"halfTicks":18,"pricedAt":18,"stalls":{"STANDING_STILL":[10,11,12,13,14]}}

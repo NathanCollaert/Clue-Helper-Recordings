@@ -1,0 +1,11 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2936 3281 0","line":2,"halfTicks":8,"pricedAt":7}
+{"kind":"BANK_STOP","from":"2936 3281 0","to":"2936 3281 0","line":6,"halfTicks":4,"pricedAt":4,"tickByItem":{"13660":3}}
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":8,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Chronicle: Champions' Guild","from":"2936 3281 0","to":"3200 3355 0","line":10,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3200 3353 0","to":"3193 3346 0","line":15,"halfTicks":8,"pricedAt":8,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Jump-to Stepping stone","from":"3193 3346 0","to":"3193 3338 0","line":20,"halfTicks":12,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[1,2,3,4,5,6]}}
+{"kind":"WALK","from":"3193 3340 0","to":"3177 3316 0","line":26,"halfTicks":24,"pricedAt":24,"stalls":{"ANIMATION":[2],"STANDING_STILL":[3]}}
+{"kind":"DOORWAY","from":"3177 3316 0","to":"3177 3315 0","line":40,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"3177 3314 0","to":"3163 3289 0","line":41,"halfTicks":29,"pricedAt":28}
+{"kind":"DOORWAY","from":"3163 3289 0","to":"3163 3290 0","line":55,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3163 3291 0","to":"3160 3296 0","line":57,"halfTicks":11,"pricedAt":4,"stalls":{"ANIMATION":[4,5,6,10,14,15,16,17],"STANDING_STILL":[8,11,12,13,18,19,20]}}

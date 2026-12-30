@@ -1,0 +1,4 @@
+{"kind":"WHOLE_MOVE","what":"Achievement diary cape: Jarr","from":"2931 3286 0","to":"3302 3122 0","line":2,"halfTicks":12,"pricedAt":8,"ticksToTheLanding":6,"stalls":{"ANIMATION":[3,4,5],"LOADING":[6],"DIALOGUE":[2]}}
+{"kind":"WALK","from":"3300 3120 0","to":"3296 3124 0","line":8,"halfTicks":6,"stalls":{"DIALOGUE":[5,6,10,11,12,13,14,15,16,17,18],"STANDING_STILL":[1,2,7,8,9,19,20,21]}}
+{"kind":"WHOLE_MOVE","what":"Shantay: Port Sarim Jail","from":"3304 3124 0","to":"3013 3180 0","line":30,"halfTicks":32,"pricedAt":30,"ticksToTheLanding":16,"stalls":{"LOADING":[16],"DIALOGUE":[1,2,3,4,5,6,7,8,9,10,11,12,13]}}
+{"kind":"WALK","from":"3014 3180 0","to":"3013 3180 0","line":46,"halfTicks":2,"pricedAt":1,"stalls":{"STANDING_STILL":[1,2,4,5,6,7,8]}}

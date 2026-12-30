@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2933 3284 0","line":2,"halfTicks":6,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2933 3284 0","to":"1858 7051 0","line":12,"halfTicks":12,"pricedAt":8,"ticksToTheLanding":6,"clickedThrough":true,"stalls":{"ANIMATION":[2,3,4,5],"LOADING":[6]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":18,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","from":"1858 7051 0","to":"1858 7051 0","line":19,"halfTicks":8,"stalls":{"STANDING_STILL":[1,5,6,7]}}
+{"kind":"OPENING","what":"Fairy ring: Mudskipper Point","from":"2996 3114 0","to":"2996 3114 0","line":27,"halfTicks":0,"pricedAt":8}
+{"kind":"MOVE","what":"Fairy ring: Mudskipper Point","from":"2996 3114 0","to":"2996 3114 0","line":27,"halfTicks":10,"pricedAt":10,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3,4,5],"LOADING":[4]}}
+{"kind":"WALK","from":"2996 3114 0","to":"2989 3111 0","line":32,"halfTicks":8,"pricedAt":7,"stalls":{"ANIMATION":[5,6,9,10,11],"STANDING_STILL":[7,8,12,13,14,15]}}

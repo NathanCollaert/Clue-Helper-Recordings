@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:speak to the lady of the lake.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 103,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: POH Portals: Taverley",
+        "from": "2931 3286 0",
+        "to": "2894 3465 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2894 3465 0",
+        "to": "2924 3405 0",
+        "halfTicks": 93
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to The Lady of the Lake",
+      "target": "goal 2924,3405,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to The Lady of the Lake",
+      "target": "npcs 3530, npc names the lady of the lake, option Talk-to"
+    }
+  ]
+}

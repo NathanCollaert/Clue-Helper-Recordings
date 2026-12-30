@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2936 3281 0","to":"2936 3281 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Lumbridge Teleport","from":"2936 3281 0","to":"3221 3218 0","line":3,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3219 3219 0","to":"3205 3228 0","line":8,"halfTicks":22,"pricedAt":21,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3205 3228 0","to":"3206 3229 1","line":20,"halfTicks":4,"pricedAt":2,"ticksToTheLanding":2,"clickedThrough":true}
+{"kind":"WALK","from":"3206 3229 1","to":"3207 3223 1","line":22,"halfTicks":7,"pricedAt":6}
+{"kind":"DOORWAY","from":"3207 3222 1","to":"3208 3222 1","line":25,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3208 3222 1","to":"3209 3219 1","line":27,"halfTicks":4,"pricedAt":3,"stalls":{"ANIMATION":[4,5],"STANDING_STILL":[3,6,7,8,9,10,11,12]}}

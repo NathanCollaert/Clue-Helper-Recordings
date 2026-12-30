@@ -1,0 +1,67 @@
+{
+  "key": "emote:10222",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 44,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Kandarin headgear 4: Teleport",
+        "from": "2931 3286 0",
+        "to": "2730 3420 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2730 3420 0",
+        "to": "2756 3399 0",
+        "halfTicks": 29
+      },
+      {
+        "kind": "WALK",
+        "from": "2756 3399 0",
+        "to": "2757 3401 0",
+        "halfTicks": 5
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK",
+      "words": "Search the STASH unit: take the items",
+      "target": "to 2756,3399,0, goal 2756,3399,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 2757,3401,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Raspberry",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

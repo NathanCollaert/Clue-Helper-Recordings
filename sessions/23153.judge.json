@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crate in rommiks crafting shop in rimmington.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 36,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House (Outside)",
+        "from": "2931 3286 0",
+        "to": "2953 3224 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2953 3224 0",
+        "to": "2946 3207 0",
+        "halfTicks": 26
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crate",
+      "target": "goal 2946,3207,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 9533, option Search"
+    }
+  ]
+}

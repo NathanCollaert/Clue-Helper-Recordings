@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:a crate found in the tower of a church is your next location.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 87,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ardougne Teleport",
+        "from": "2931 3286 0",
+        "to": "2662 3305 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2662 3305 0",
+        "to": "2612 3304 1",
+        "halfTicks": 79
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crate",
+      "target": "goal 2612,3304,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 357, option Search"
+    }
+  ]
+}

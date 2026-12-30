@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2933 3285 0","to":"2936 3281 0","line":2,"halfTicks":6,"stalls":{"STANDING_STILL":[4,5]}}
+{"kind":"WHOLE_MOVE","what":"Achievement diary cape: Sir Rebral","from":"2936 3281 0","to":"2978 3347 0","line":7,"halfTicks":18,"pricedAt":8,"ticksToTheLanding":9,"stalls":{"ANIMATION":[6,7,8],"LOADING":[9],"DIALOGUE":[2,3,4,5]}}
+{"kind":"WALK","from":"2978 3346 0","to":"2979 3340 0","line":16,"halfTicks":6,"stalls":{"DIALOGUE":[5,6],"STANDING_STILL":[1,7,8,9]}}

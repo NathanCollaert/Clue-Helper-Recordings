@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:salty peter.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 50,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Spirit tree: Hosidius",
+        "from": "1858 7051 0",
+        "to": "1693 3540 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "1693 3540 0",
+        "to": "1703 3524 0",
+        "halfTicks": 20
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Konoo",
+      "target": "goal 1703,3524,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Konoo",
+      "target": "npcs 6922, npc names konoo, option Talk-to"
+    }
+  ]
+}

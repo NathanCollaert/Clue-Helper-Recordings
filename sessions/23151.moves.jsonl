@@ -1,0 +1,9 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_MOVE","what":"Achievement diary cape: Mikasi","from":"2931 3286 0","to":"3239 3220 0","line":4,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5],"DIALOGUE":[1]}}
+{"kind":"WALK","from":"3238 3221 0","to":"3197 3276 0","line":9,"halfTicks":61,"pricedAt":59,"stalls":{"STANDING_STILL":[1,22,23]}}
+{"kind":"CROSSING","what":"Climb-over Stile","from":"3197 3275 0","to":"3197 3278 0","line":42,"halfTicks":4,"pricedAt":12,"ticksToTheLanding":1,"stalls":{"ANIMATION":[1,2,3]}}
+{"kind":"WALK","from":"3197 3277 0","to":"3189 3276 0","line":45,"halfTicks":17,"pricedAt":15,"stalls":{"STANDING_STILL":[2,8]}}
+{"kind":"DOORWAY","from":"3189 3276 0","to":"3189 3275 0","line":55,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3189 3274 0","to":"3188 3273 0","line":57,"halfTicks":4,"pricedAt":2,"stalls":{"STANDING_STILL":[2]}}
+{"kind":"DOORWAY","from":"3188 3272 0","to":"3187 3272 0","line":59,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"3187 3272 0","to":"3185 3273 0","line":60,"halfTicks":4,"pricedAt":2,"stalls":{"STANDING_STILL":[3,4,5,6,7]}}

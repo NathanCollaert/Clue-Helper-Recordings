@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":3,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":8,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":9,"halfTicks":10,"pricedAt":10,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Basic Jewellery Box: Emir's Arena","from":"1858 7051 0","to":"3315 3235 0","line":15,"halfTicks":12,"pricedAt":8,"ticksToTheLanding":6,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3315 3236 0","to":"3368 3223 0","line":21,"halfTicks":96,"pricedAt":78,"stalls":{"DIALOGUE":[49,50,51,52,53]}}

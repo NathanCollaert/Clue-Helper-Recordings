@@ -1,0 +1,67 @@
+{
+  "key": "emote:28914",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 80,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Perfected quetzal whistle(i): Civitas illa Fortis",
+        "from": "2931 3286 0",
+        "to": "1697 3140 0",
+        "halfTicks": 26
+      },
+      {
+        "kind": "WALK",
+        "from": "1697 3140 0",
+        "to": "1723 3153 0",
+        "halfTicks": 38
+      },
+      {
+        "kind": "WALK",
+        "from": "1723 3153 0",
+        "to": "1712 3163 0",
+        "halfTicks": 16
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK",
+      "words": "Search the STASH unit: take the items",
+      "target": "to 1723,3153,0, goal 1723,3153,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 1712,3163,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Yawn",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

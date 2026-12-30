@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:someone watching the fights at the emir\u0027s arena is your next destination.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 120,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: 1. Emir\u0027s Arena",
+        "from": "1858 7051 0",
+        "to": "3315 3235 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3315 3235 0",
+        "to": "3367 3221 0",
+        "halfTicks": 90
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Jeed",
+      "target": "goal 3367,3221,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Jeed",
+      "target": "npcs 3351, npc names jeed, option Talk-to"
+    }
+  ]
+}

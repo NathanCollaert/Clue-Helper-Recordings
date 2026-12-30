@@ -1,0 +1,67 @@
+{
+  "key": "emote:10188",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 18,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Quest point cape: Legends\u0027 Guild",
+        "from": "2931 3286 0",
+        "to": "2729 3348 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2729 3348 0",
+        "to": "2735 3350 0",
+        "halfTicks": 6
+      },
+      {
+        "kind": "WALK",
+        "from": "2735 3350 0",
+        "to": "2729 3349 0",
+        "halfTicks": 2
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK",
+      "words": "Search the STASH unit: take the items",
+      "target": "to 2735,3350,0, goal 2735,3350,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 2729,3349,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Bow",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

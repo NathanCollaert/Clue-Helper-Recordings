@@ -1,0 +1,41 @@
+{
+  "key": "music:23156",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 35,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Falador Teleport",
+        "from": "2931 3286 0",
+        "to": "2964 3378 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2964 3378 0",
+        "to": "2990 3384 0",
+        "halfTicks": 27
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Play The Forlorn Homestead",
+      "target": "tab MUSIC, goal 2990,3384,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Play The Forlorn Homestead",
+      "target": "tab MUSIC, track The Forlorn Homestead"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Cecilia",
+      "target": "npc names cecilia, option Talk-to"
+    }
+  ]
+}

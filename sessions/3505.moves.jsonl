@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8]}}
+{"kind":"MOVE","what":"Ardougne Teleport","from":"2931 3286 0","to":"2662 3305 0","line":10,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2660 3304 0","to":"2659 3320 0","line":15,"halfTicks":16,"pricedAt":16,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2659 3320 0","to":"2659 3321 0","line":24,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"2658 3321 0","to":"2653 3321 0","line":25,"halfTicks":7,"pricedAt":6,"stalls":{"ANIMATION":[5,6],"STANDING_STILL":[4,7,8,9,10,11,12,13]}}

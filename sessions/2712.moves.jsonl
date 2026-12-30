@@ -1,0 +1,8 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":19,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":24,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":25,"halfTicks":10,"pricedAt":10,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_MOVE","what":"Ornate Jewellery Box: Falador Park","from":"1858 7051 0","to":"2995 3375 0","line":31,"halfTicks":14,"pricedAt":12,"ticksToTheLanding":7,"clickedThrough":true,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2996 3375 0","to":"3027 3356 0","line":38,"halfTicks":41,"pricedAt":40}
+{"kind":"DOORWAY","from":"3028 3356 0","to":"3028 3355 0","line":58,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3028 3355 0","to":"3028 3355 0","line":60,"halfTicks":0,"pricedAt":0,"stalls":{"STANDING_STILL":[1,2,3,4,5]}}

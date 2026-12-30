@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"3162 3487 0","to":"3162 3487 0","line":167,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10]}}
+{"kind":"MOVE","what":"Max cape: The Pandemonium","from":"3162 3487 0","to":"3048 2972 0","line":177,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3048 2972 0","to":"3047 2968 0","line":182,"halfTicks":4,"pricedAt":4,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3047 2968 0","to":"3047 2967 0","line":185,"halfTicks":5,"pricedAt":3}
+{"kind":"WALK","from":"3047 2966 0","to":"3048 2967 0","line":188,"halfTicks":3}
+{"kind":"WHOLE_ROUTE","from":"3162 3487 0","to":"3048 2967 0","line":167,"halfTicks":22,"pricedAt":16}

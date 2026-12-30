@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2933 3285 0","to":"2935 3284 0","line":2,"halfTicks":2}
+{"kind":"MOVE","what":"Kourend Castle Teleport","from":"2935 3284 0","to":"1641 3673 0","line":3,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WHOLE_ROUTE","from":"2933 3285 0","to":"1643 3672 0","line":2,"halfTicks":10,"pricedAt":8}

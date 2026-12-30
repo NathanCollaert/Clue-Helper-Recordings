@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search through some drawers found in taverley\u0027s houses.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 64,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: POH Portals: Taverley",
+        "from": "2931 3286 0",
+        "to": "2894 3465 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2894 3465 0",
+        "to": "2894 3418 0",
+        "halfTicks": 54
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 2894,3418,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 350, option Search"
+    }
+  ]
+}

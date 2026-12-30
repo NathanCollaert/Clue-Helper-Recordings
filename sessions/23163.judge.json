@@ -1,0 +1,29 @@
+{
+  "key": "cryptic:talk to wayne at wayne\u0027s chains in falador.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 75,
+    "legs": [
+      {
+        "kind": "WALK",
+        "from": "2931 3286 0",
+        "to": "2972 3312 0",
+        "halfTicks": 75
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Wayne",
+      "target": "goal 2972,3312,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Wayne",
+      "target": "npcs 5897, npc names wayne, option Talk-to"
+    }
+  ]
+}

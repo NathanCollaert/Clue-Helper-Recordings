@@ -1,0 +1,9 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Explorer's ring: Teleport","from":"2931 3286 0","to":"3052 3291 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3051 3290 0","to":"3051 3290 0","line":8,"halfTicks":0,"pricedAt":0,"stalls":{"ANIMATION":[8,9,10],"DIALOGUE":[5,6,7],"STANDING_STILL":[1,2,3,4]}}
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":19,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"OPENING","what":"Explorer's ring: Teleport","from":"2931 3286 0","to":"3052 3291 0","line":21,"halfTicks":4,"pricedAt":0}
+{"kind":"MOVE","what":"Explorer's ring: Teleport","from":"2931 3286 0","to":"3052 3291 0","line":23,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"3052 3293 0","to":"3029 3258 0","line":27,"halfTicks":43,"pricedAt":42,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"3028 3258 0","to":"3028 3259 0","line":49,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"3028 3259 0","to":"3024 3260 0","line":51,"halfTicks":6,"pricedAt":5,"stalls":{"ANIMATION":[5,6],"STANDING_STILL":[4,7,8,9,10,11,12,13]}}

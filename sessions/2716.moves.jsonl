@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3]}}
+{"kind":"OPENING","what":"Master scroll book: Digsite teleport","from":"2931 3286 0","to":"3325 3412 0","line":5,"halfTicks":2,"pricedAt":4}
+{"kind":"MOVE","what":"Master scroll book: Digsite teleport","from":"2931 3286 0","to":"3325 3412 0","line":6,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3326 3412 0","to":"3291 3372 0","line":11,"halfTicks":62,"pricedAt":58,"stalls":{"STANDING_STILL":[1,26]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"3291 3372 0","line":2,"halfTicks":74,"pricedAt":70}

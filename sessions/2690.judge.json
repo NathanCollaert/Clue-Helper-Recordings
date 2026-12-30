@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crates in the barbarian village helmet shop.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 25,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Skull sceptre",
+        "from": "2931 3286 0",
+        "to": "3081 3421 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3081 3421 0",
+        "to": "3073 3430 0",
+        "halfTicks": 15
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crates",
+      "target": "goal 3073,3430,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crates",
+      "target": "objects 11600, option Search"
+    }
+  ]
+}

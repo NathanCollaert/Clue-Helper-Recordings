@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:dig under ithoi\u0027s cabin.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 75,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Spirit tree: Feldip Hills",
+        "from": "1858 7051 0",
+        "to": "2488 2850 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "2488 2850 0",
+        "to": "2529 2838 0",
+        "halfTicks": 45
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 2529,2838,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

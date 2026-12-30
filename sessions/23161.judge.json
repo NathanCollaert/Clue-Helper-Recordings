@@ -1,0 +1,56 @@
+{
+  "key": "cryptic:talk to charles at port piscarilius.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 82,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Spirit tree: Port Sarim",
+        "from": "1858 7051 0",
+        "to": "3058 3257 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3058 3257 0",
+        "to": "3055 3245 0",
+        "halfTicks": 15
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Ship: Port Piscarilius",
+        "from": "3055 3245 0",
+        "to": "1824 3691 0",
+        "halfTicks": 14
+      },
+      {
+        "kind": "WALK",
+        "from": "1824 3691 0",
+        "to": "1821 3690 0",
+        "halfTicks": 5
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Charles",
+      "target": "goal 1821,3690,0 r15"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Charles",
+      "target": "npcs 7004, npc names charles, option Talk-to"
+    }
+  ]
+}

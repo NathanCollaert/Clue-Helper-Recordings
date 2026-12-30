@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Camelot Teleport: Seers'","from":"2931 3286 0","to":"2726 3487 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2728 3484 0","to":"2700 3477 0","line":8,"halfTicks":29,"pricedAt":28,"stalls":{"STANDING_STILL":[1,15]}}
+{"kind":"DOORWAY","from":"2701 3477 0","to":"2701 3476 0","line":24,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"2701 3476 0","to":"2700 3470 0","line":25,"halfTicks":6,"pricedAt":6,"stalls":{"STANDING_STILL":[4,5,6,7,8]}}

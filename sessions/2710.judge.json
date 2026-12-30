@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the drawers found upstairs in east ardougne\u0027s houses.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 19,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Achievement diary cape: 1. Two-pints",
+        "from": "2931 3286 0",
+        "to": "2574 3323 0",
+        "halfTicks": 12
+      },
+      {
+        "kind": "WALK",
+        "from": "2574 3323 0",
+        "to": "2574 3326 1",
+        "halfTicks": 7
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 2574,3326,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 348, option Search"
+    }
+  ]
+}

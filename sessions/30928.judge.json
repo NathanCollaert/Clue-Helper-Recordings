@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:he\u0027s been studying unusual tree migrations.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 76,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Perfected quetzal whistle(i): Auburnvale",
+        "from": "2931 3286 0",
+        "to": "1411 3361 0",
+        "halfTicks": 26
+      },
+      {
+        "kind": "WALK",
+        "from": "1411 3361 0",
+        "to": "1367 3367 0",
+        "halfTicks": 50
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Ranulph",
+      "target": "goal 1367,3367,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Ranulph",
+      "target": "npcs 14576, npc names ranulph, option Talk-to"
+    }
+  ]
+}

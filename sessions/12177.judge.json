@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:search the bookcase in the monastery.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 38,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: C. Monastery",
+        "from": "1858 7051 0",
+        "to": "3052 3490 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "3052 3490 0",
+        "to": "3054 3484 0",
+        "halfTicks": 8
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the bookcase",
+      "target": "goal 3054,3484,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the bookcase",
+      "target": "objects 380, option Search"
+    }
+  ]
+}

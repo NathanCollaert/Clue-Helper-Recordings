@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_MOVE","what":"Achievement diary cape: Toby","from":"2931 3286 0","to":"3224 3415 0","line":3,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5],"DIALOGUE":[1]}}
+{"kind":"WALK","from":"3224 3415 0","to":"3255 3420 0","line":8,"halfTicks":44,"pricedAt":42,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-up Staircase","from":"3255 3420 0","to":"3257 3421 1","line":31,"halfTicks":6,"pricedAt":4,"ticksToTheLanding":2,"clickedThrough":true}
+{"kind":"WALK","from":"3257 3421 1","to":"3251 3420 1","line":34,"halfTicks":8,"pricedAt":7,"stalls":{"ANIMATION":[6,7],"STANDING_STILL":[5,8,9,10,11,12,13,14]}}

@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the drawers upstairs in falador\u0027s shield shop.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 27,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Falador Teleport",
+        "from": "2931 3286 0",
+        "to": "2964 3378 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "2964 3378 0",
+        "to": "2971 3386 1",
+        "halfTicks": 19
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 2971,3386,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 348, option Search"
+    }
+  ]
+}

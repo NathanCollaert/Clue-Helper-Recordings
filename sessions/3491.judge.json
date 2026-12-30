@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crates in a house in yanille that has a piano.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 26,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Watchtower Teleport: Yanille",
+        "from": "2931 3286 0",
+        "to": "2584 3097 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2584 3097 0",
+        "to": "2598 3105 0",
+        "halfTicks": 16
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crate",
+      "target": "goal 2598,3105,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 357, option Search"
+    }
+  ]
+}

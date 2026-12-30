@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the drawers, upstairs in the bank to the east of varrock.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 72,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Achievement diary cape: D. Toby",
+        "from": "2931 3286 0",
+        "to": "3224 3415 0",
+        "halfTicks": 12
+      },
+      {
+        "kind": "WALK",
+        "from": "3224 3415 0",
+        "to": "3250 3420 1",
+        "halfTicks": 60
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 3250,3420,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 7194, option Search"
+    }
+  ]
+}

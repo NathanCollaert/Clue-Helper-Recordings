@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:dig at a waterfall by the pines in the serpent\u0027s shadow.",
+  "line": 2,
+  "askedFrom": "2935 3280 0",
+  "route": {
+    "halfTicks": 66,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Perfected quetzal whistle(i): Quetzacalli Gorge",
+        "from": "2935 3280 0",
+        "to": "1510 3222 0",
+        "halfTicks": 26
+      },
+      {
+        "kind": "WALK",
+        "from": "1510 3222 0",
+        "to": "1490 3257 0",
+        "halfTicks": 40
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the dig spot",
+      "target": "goal 1490,3257,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Dig",
+      "target": "act items 27873, 952, act option Dig"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Falador Teleport","from":"2931 3286 0","to":"2964 3378 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2964 3376 0","to":"2986 3387 0","line":8,"halfTicks":26,"pricedAt":26,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"2986 3387 0","line":2,"halfTicks":34,"pricedAt":32}

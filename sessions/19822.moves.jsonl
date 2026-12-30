@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7]}}
+{"kind":"MOVE","what":"Max cape: Rimmington","from":"2931 3286 0","to":"2954 3224 0","line":9,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2954 3224 0","to":"2932 3214 0","line":13,"halfTicks":26,"pricedAt":26,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2932 3214 0","to":"2932 3213 0","line":27,"halfTicks":3,"pricedAt":3}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"2932 3212 0","line":2,"halfTicks":38,"pricedAt":38}

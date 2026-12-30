@@ -1,0 +1,5 @@
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":2,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":7,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":12,"pricedAt":12,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_MOVE","what":"Portal Nexus: Draynor Manor","from":"1858 7051 0","to":"3109 3351 0","line":15,"halfTicks":6,"pricedAt":12,"ticksToTheLanding":3,"stalls":{"LOADING":[3]}}
+{"kind":"WALK","from":"3109 3351 0","to":"3089 3332 0","line":18,"halfTicks":42,"pricedAt":41,"stalls":{"ANIMATION":[23,24,25,33,34,38,39],"STANDING_STILL":[1,26,27,28,29,30,31,32,35,36,37,40,41,42,43,44]}}

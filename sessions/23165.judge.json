@@ -1,0 +1,43 @@
+{
+  "key": "cryptic:talk to the slayer master in burthorpe.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 72,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Teleport to House",
+        "from": "2931 3286 0",
+        "to": "1858 7051 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "TELEPORT",
+        "name": "Jewellery box: 5. Burthorpe",
+        "from": "1858 7051 0",
+        "to": "2899 3553 0",
+        "halfTicks": 20
+      },
+      {
+        "kind": "WALK",
+        "from": "2899 3553 0",
+        "to": "2930 3536 0",
+        "halfTicks": 42
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Aya",
+      "target": "goal 2930,3536,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Aya",
+      "target": "npcs 13651, npc names aya, option Talk-to"
+    }
+  ]
+}

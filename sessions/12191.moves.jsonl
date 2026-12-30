@@ -1,0 +1,7 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Max cape: Taverley","from":"2931 3286 0","to":"2894 3465 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2894 3465 0","to":"2918 3438 0","line":8,"halfTicks":47,"pricedAt":44,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"CROSSING","what":"Climb-over Stile","from":"2919 3438 0","to":"2916 3438 0","line":32,"halfTicks":4,"pricedAt":12,"ticksToTheLanding":1,"stalls":{"ANIMATION":[1,2,3]}}
+{"kind":"WALK","from":"2917 3438 0","to":"2915 3435 0","line":35,"halfTicks":8,"pricedAt":5}
+{"kind":"DOORWAY","from":"2914 3435 0","to":"2914 3434 0","line":38,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"2914 3434 0","to":"2914 3434 0","line":40,"halfTicks":0,"pricedAt":0,"stalls":{"STANDING_STILL":[1,2,3,4,5]}}

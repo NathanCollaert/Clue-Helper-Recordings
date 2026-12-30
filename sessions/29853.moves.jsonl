@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Perfected quetzal whistle(i): Aldarin","from":"2931 3286 0","to":"1389 2901 0","line":4,"halfTicks":18,"pricedAt":8,"ticksToTheLanding":9,"stalls":{"ANIMATION":[1,2,3,4,5,6,7,8],"LOADING":[9],"FAILED_TRY":[-1,0]}}
+{"kind":"WALK","from":"1389 2901 0","to":"1389 2925 0","line":13,"halfTicks":32,"pricedAt":31,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"1389 2925 0","line":2,"halfTicks":50,"pricedAt":44}

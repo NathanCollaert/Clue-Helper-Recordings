@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the drawers above varrock\u0027s shops.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 34,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Varrock Teleport",
+        "from": "2931 3286 0",
+        "to": "3213 3424 0",
+        "halfTicks": 8
+      },
+      {
+        "kind": "WALK",
+        "from": "3213 3424 0",
+        "to": "3206 3419 1",
+        "halfTicks": 26
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the drawers",
+      "target": "goal 3206,3419,1 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the drawers",
+      "target": "objects 7194, option Search"
+    }
+  ]
+}

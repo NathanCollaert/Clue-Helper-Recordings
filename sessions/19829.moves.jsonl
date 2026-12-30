@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Book of the dead: Lunch by the Lancalliums","from":"2931 3286 0","to":"1714 3611 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"1714 3611 0","to":"1680 3613 0","line":8,"halfTicks":39,"pricedAt":38,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"1679 3614 0","to":"1679 3615 0","line":28,"halfTicks":1,"pricedAt":3,"stalls":{"LOADING":[1]}}
+{"kind":"WALK","from":"1679 3615 0","to":"1682 3616 0","line":29,"halfTicks":10,"pricedAt":9,"stalls":{"STANDING_STILL":[6,7,8,9,10]}}

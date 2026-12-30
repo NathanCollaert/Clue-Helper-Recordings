@@ -1,0 +1,3 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4]}}
+{"kind":"MOVE","what":"Kandarin headgear 4: Teleport","from":"2931 3286 0","to":"2730 3420 0","line":6,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2731 3417 0","to":"2757 3400 0","line":10,"halfTicks":30,"pricedAt":26,"stalls":{"ANIMATION":[18,19,27,28,29,30],"BANK_PIN":[15,16,17],"STANDING_STILL":[1,20,23,24,25,26,31,32,33]}}

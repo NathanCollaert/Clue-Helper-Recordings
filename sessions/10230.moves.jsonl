@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2933 3285 0","to":"2932 3285 0","line":2,"halfTicks":12,"stalls":{"STANDING_STILL":[4]}}
+{"kind":"OPENING","what":"Master scroll book: Lumberyard teleport","from":"2932 3285 0","to":"3302 3487 0","line":9,"halfTicks":2,"pricedAt":4}
+{"kind":"MOVE","what":"Master scroll book: Lumberyard teleport","from":"2932 3285 0","to":"3302 3487 0","line":10,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"3301 3486 0","to":"3300 3490 0","line":15,"halfTicks":8,"pricedAt":5,"stalls":{"ANIMATION":[5,7,11,12,13],"STANDING_STILL":[1,8,9,10,14,15,16,17]}}

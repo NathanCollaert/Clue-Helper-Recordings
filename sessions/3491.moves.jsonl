@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3]}}
+{"kind":"MOVE","what":"Watchtower Teleport: Yanille","from":"2931 3286 0","to":"2584 3097 0","line":5,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"stalls":{"ANIMATION":[2,3,4],"LOADING":[5]}}
+{"kind":"WALK","from":"2582 3096 0","to":"2593 3102 0","line":10,"halfTicks":13,"pricedAt":12,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2594 3102 0","to":"2594 3103 0","line":17,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"2594 3103 0","to":"2597 3105 0","line":19,"halfTicks":4,"pricedAt":3,"stalls":{"STANDING_STILL":[3,4,5,6,7]}}

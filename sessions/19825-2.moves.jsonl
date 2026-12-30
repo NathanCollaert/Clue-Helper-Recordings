@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"2931 3286 0","to":"1858 7051 0","line":21,"halfTicks":10,"pricedAt":8,"ticksToTheLanding":5,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3,4],"LOADING":[5]}}
+{"kind":"MOVE","what":"Max cape: Tele to POH","from":"1858 7051 0","to":"1858 7051 0","line":26,"pricedAt":8,"notMeasured":"its click was not seen"}
+{"kind":"WALK","what":"inside the house","from":"1858 7051 0","to":"1858 7051 0","line":27,"halfTicks":6,"pricedAt":6,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_MOVE","what":"Spirit tree: Hosidius","from":"1858 7051 0","to":"1693 3540 0","line":31,"halfTicks":10,"pricedAt":10,"ticksToTheLanding":5,"stalls":{"ANIMATION":[3,4],"LOADING":[5],"DIALOGUE":[3,4,5]}}
+{"kind":"WALK","from":"1693 3540 0","to":"1688 3516 0","line":36,"halfTicks":24,"stalls":{"DIALOGUE":[1,2,3,4,5,18,19,20,21,22]}}

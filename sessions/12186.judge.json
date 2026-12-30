@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:speak to sarah at falador farm.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 78,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Explorer\u0027s ring: Teleport",
+        "from": "2931 3286 0",
+        "to": "3052 3291 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3052 3291 0",
+        "to": "3038 3292 0",
+        "halfTicks": 50
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Sarah",
+      "target": "goal 3038,3292,0 r15"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Sarah",
+      "target": "npcs 501, npc names sarah, option Talk-to"
+    }
+  ]
+}

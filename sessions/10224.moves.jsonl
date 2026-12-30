@@ -1,0 +1,4 @@
+{"kind":"OPENING","what":"Minigame Teleport: Fishing Trawler","from":"2931 3286 0","to":"2658 3157 0","line":2,"halfTicks":4,"pricedAt":4}
+{"kind":"MOVE","what":"Minigame Teleport: Fishing Trawler","from":"2931 3286 0","to":"2658 3157 0","line":4,"halfTicks":44,"pricedAt":42,"ticksToTheLanding":22,"stalls":{"ANIMATION":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21],"LOADING":[22]}}
+{"kind":"WALK","from":"2659 3158 0","to":"2676 3163 0","line":26,"halfTicks":18,"pricedAt":18,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"2676 3163 0","line":2,"halfTicks":66,"pricedAt":66}

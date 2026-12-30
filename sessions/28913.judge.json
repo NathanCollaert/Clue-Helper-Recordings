@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the food barrel at the top of the hunter guild.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 20,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: Other Teleports: Hunter Guild",
+        "from": "2931 3286 0",
+        "to": "1558 3046 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "1558 3046 0",
+        "to": "1560 3048 2",
+        "halfTicks": 10
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the food pot",
+      "target": "goal 1560,3048,2 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the food pot",
+      "target": "objects 23690, option Search"
+    }
+  ]
+}

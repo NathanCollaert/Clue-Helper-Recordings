@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:search the crates in the outhouse of the long building in taverley.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 59,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Max cape: POH Portals: Taverley",
+        "from": "2931 3286 0",
+        "to": "2894 3465 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2894 3465 0",
+        "to": "2914 3433 0",
+        "halfTicks": 49
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Search the crate",
+      "target": "goal 2914,3433,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the crate",
+      "target": "objects 357, option Search"
+    }
+  ]
+}

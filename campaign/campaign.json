@@ -562,1005 +562,1902 @@
     },
     {
       "key": "2705",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2705.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty",
+      "fingerprint": "9593cf91"
     },
     {
       "key": "12178",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12178.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Lassar Teleport"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "9593cf91"
     },
     {
       "key": "23161",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23161.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty",
+      "fingerprint": "47c9a6a8"
     },
     {
       "key": "23150",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23150.jsonl"
+      ],
+      "flags": [
+        "Error in the log: Uncaught exception in event subscriber, java.lang.NullPointerException: null"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "19819",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19819.jsonl"
+      ],
+      "flags": [
+        "Error in the log: Uncaught exception in event subscriber, java.lang.NullPointerException: null"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "2700",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2700.jsonl"
+      ],
+      "flags": [
+        "Error in the log: Uncaught exception in event subscriber, java.lang.NullPointerException: null"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "7238",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "7238.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "22001",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "22001.jsonl"
+      ],
+      "flags": [
+        "Error in the log: Uncaught exception in event subscriber, java.lang.NullPointerException: null"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "2682",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2682.jsonl"
+      ],
+      "flags": [],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "3495",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3495.jsonl",
+        "3495-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "ae7ef9b9-dirty",
+      "fingerprint": "cde6b445"
     },
     {
       "key": "2690",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2690.jsonl"
+      ],
+      "flags": [
+        "Error in the log: Uncaught exception in event subscriber, java.lang.NullPointerException: null"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "12175",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12175.jsonl"
+      ],
+      "flags": [
+        "Error in the log: Uncaught exception in event subscriber, java.lang.NullPointerException: null"
+      ],
+      "commit": "15188251-dirty",
+      "fingerprint": "4c98cd18"
     },
     {
       "key": "19816",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19816.jsonl",
+        "19816-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "ae7ef9b9-dirty",
+      "fingerprint": "cde6b445"
     },
     {
       "key": "3514",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3514.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "10188",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10188.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "3501",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3501.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "19833",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19833.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "12182",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12182.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "12179",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12179.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "19821",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19821.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "2678",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2678.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "10190",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10190.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "12176",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12176.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "12168",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12168.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "2697",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2697.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "2709",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2709.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "10212",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10212.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "12187",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12187.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "10206",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10206.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "f2ea2587"
     },
     {
       "key": "28914",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "28914.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Perfected quetzal whistle(i): [Civitas illa Fortis]"
+      ],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "2711",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2711.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "10220",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10220.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "10216",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10216.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "23158",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23158.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "12190",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12190.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "2698",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2698.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "10230",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10230.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "10196",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10196.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "3505",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3505.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "19822",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19822.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "23159",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23159.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "375c1805"
     },
     {
       "key": "2686",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2686.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "12189",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12189.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "23152",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23152.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "3510",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3510.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "3498",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3498.jsonl",
+        "3498-2.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Max cape: [Tele to POH]"
+      ],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "dca2db66"
     },
     {
       "key": "2716",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2716.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "23151",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23151.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "3490",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3490.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "12188",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12188.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Explorer's ring Teleport"
+      ],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "12167",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12167.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "23165",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23165.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "19814",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19814.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "3506",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3506.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "89e64348"
     },
     {
       "key": "10222",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10222.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "50479cdc"
     },
     {
       "key": "7236",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "7236.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "50479cdc"
     },
     {
       "key": "12191",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12191.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "50479cdc"
     },
     {
       "key": "3518",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3518.jsonl",
+        "3518-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "ae7ef9b9-dirty",
+      "fingerprint": "942c8f7a"
     },
     {
       "key": "10186",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10186.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "8bf39770"
     },
     {
       "key": "2683",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2683.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Max cape: [Tele to POH]"
+      ],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "8bf39770"
     },
     {
       "key": "25789",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "25789.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Max cape: [Tele to POH]"
+      ],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "dca2db66"
     },
     {
       "key": "12177",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12177.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "dca2db66"
     },
     {
       "key": "12183",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12183.jsonl",
+        "12183-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "51a9cf5b"
     },
     {
       "key": "2692",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2692.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "dca2db66"
     },
     {
       "key": "19830",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19830.jsonl"
+      ],
+      "flags": [],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "dca2db66"
     },
     {
       "key": "30928",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "30928.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Perfected quetzal whistle(i): [Auburnvale]"
+      ],
+      "commit": "eb1778ac-dirty",
+      "fingerprint": "dca2db66"
     },
     {
       "key": "2695",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2695.jsonl"
+      ],
+      "flags": [],
+      "commit": "ae7ef9b9-dirty",
+      "fingerprint": "cde6b445"
     },
     {
       "key": "23160",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23160.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "31268",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "31268.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "29854",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "29854.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Perfected quetzal whistle(i): [Quetzacalli Gorge]"
+      ],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "10204",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10204.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "25788",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "25788.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "2713",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2713.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "2712",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2712.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "23166",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23166.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "2708",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2708.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "3503",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3503.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "28913",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "28913.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "2703",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2703.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "12186",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12186.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "77c1cae7"
     },
     {
       "key": "12192",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12192.jsonl",
+        "12192-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "2a9231f6"
     },
     {
       "key": "3504",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3504.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "10208",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10208.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "2696",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2696.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "2693",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2693.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "12184",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12184.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "19829",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19829.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "3492",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3492.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "10180",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10180.jsonl"
+      ],
+      "flags": [
+        "Ended before the last act, at: Walk to the emote spot"
+      ],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "2685",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2685.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "2710",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2710.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "29853",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "29853.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Perfected quetzal whistle(i): [Aldarin]"
+      ],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "3494",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3494.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "ddb666c6"
     },
     {
       "key": "23155",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23155.jsonl",
+        "23155-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "2a9231f6"
     },
     {
       "key": "3493",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3493.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "5ce5bcda"
     },
     {
       "key": "2702",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2702.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "5ce5bcda"
     },
     {
       "key": "3499",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3499.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "5ce5bcda"
     },
     {
       "key": "19818",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19818.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "5ce5bcda"
     },
     {
       "key": "23153",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23153.jsonl"
+      ],
+      "flags": [],
+      "commit": "2ba95153-dirty",
+      "fingerprint": "5ce5bcda"
     },
     {
       "key": "3496",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3496.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Sailors' amulet Deepfin Point, Charter ship The Pandemonium, Ship Port Sarim"
+      ],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "2677",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2677.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "2680",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2680.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "10200",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10200.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "2704",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2704.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "10228",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10228.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Max cape Tele to POH, Portal Nexus Senntisten",
+        "In view and not marked: Max cape: [Tele to POH]"
+      ],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "10226",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10226.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "3491",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3491.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "2679",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2679.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "23162",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23162.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "12173",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12173.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "10202",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10202.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "3516",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3516.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "19828",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19828.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "2687",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2687.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "6497c525"
     },
     {
       "key": "2689",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2689.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10224",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10224.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10210",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10210.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10218",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10218.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2707",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2707.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "23156",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23156.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3507",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3507.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10232",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10232.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19823",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19823.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Draynor Manor Teleport"
+      ],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19820",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19820.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3509",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3509.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "23157",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23157.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3515",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3515.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12169",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12169.jsonl",
+        "12169-2.jsonl",
+        "12169-3.jsonl"
+      ],
+      "flags": [],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "60b997ce"
     },
     {
       "key": "10192",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10192.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2681",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2681.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12172",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12172.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "23149",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23149.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10198",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10198.jsonl",
+        "10198-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "2e8e06ed"
     },
     {
       "key": "3502",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3502.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Draynor Manor Teleport"
+      ],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2701",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2701.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2719",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2719.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10214",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10214.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12185",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12185.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2684",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2684.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19817",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19817.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2694",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2694.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12164",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12164.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "23163",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23163.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2699",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2699.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19824",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19824.jsonl",
+        "19824-2.jsonl",
+        "19824-3.jsonl"
+      ],
+      "flags": [],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "2e8e06ed"
     },
     {
       "key": "23164",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23164.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Senntisten Teleport"
+      ],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19831",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19831.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3508",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3508.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2691",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2691.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19825",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19825-2.jsonl"
+      ],
+      "flags": [],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "2e8e06ed"
     },
     {
       "key": "2688",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2688.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3513",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3513.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10182",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10182.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10184",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10184.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12181",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12181.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3512",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3512.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "19826",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "19826.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12170",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12170.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12174",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12174.jsonl"
+      ],
+      "flags": [
+        "Another route on the way: Respawn Teleport Edgeville",
+        "In view and not marked: Open the [Coffin]"
+      ],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "3500",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3500.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "23154",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "23154.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "10194",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "10194.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "12166",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12166.jsonl"
+      ],
+      "flags": [],
+      "commit": "a5c671ed-dirty",
+      "fingerprint": "9e3bd44b"
     },
     {
       "key": "2706",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "2706.jsonl"
+      ],
+      "flags": [],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "2e8e06ed"
     },
     {
       "key": "12162",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "12162.jsonl"
+      ],
+      "flags": [],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "2e8e06ed"
     },
     {
       "key": "3497",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "3497.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Max cape: [Tele to POH]"
+      ],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "2e8e06ed"
     },
     {
       "key": "28907",
+      "verdict": "PASSED",
       "forReal": false,
-      "files": [],
-      "flags": []
+      "files": [
+        "28907.jsonl"
+      ],
+      "flags": [
+        "In view and not marked: Perfected quetzal whistle(i): [Outer Fortis]"
+      ],
+      "commit": "e9d1b690-dirty",
+      "fingerprint": "60b997ce"
     },
     {
       "key": "19736",
@@ -5669,6 +6566,223 @@
       "step": "Spin at Flynn's Mace Shop.",
       "day": "2026-12-28",
       "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-1.2a",
+      "said": "AS_DESCRIBED",
+      "step": "2705",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P14-T2.1a",
+      "said": "AS_DESCRIBED",
+      "step": "12178",
+      "day": "2026-12-28",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-3.1b",
+      "said": "AS_DESCRIBED",
+      "step": "23161",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-1.4a",
+      "said": "AS_DESCRIBED",
+      "step": "23150",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P14-T2.2a",
+      "said": "AS_DESCRIBED",
+      "step": "2700",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P14-T2.1b",
+      "said": "AS_DESCRIBED",
+      "step": "7238",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-4.6b",
+      "said": "AS_DESCRIBED",
+      "step": "22001",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-6.1",
+      "said": "AS_DESCRIBED",
+      "step": "2682",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P13-3.1f",
+      "said": "AS_DESCRIBED",
+      "step": "3495",
+      "day": "2026-12-29",
+      "commit": "15188251-dirty"
+    },
+    {
+      "id": "P14-T10.5a",
+      "said": "AS_DESCRIBED",
+      "step": "10188",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T1.5b",
+      "said": "AS_DESCRIBED",
+      "step": "12182",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T2.5",
+      "said": "AS_DESCRIBED",
+      "step": "12168",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T3.3",
+      "said": "AS_DESCRIBED",
+      "step": "10212",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T10.12",
+      "said": "AS_DESCRIBED",
+      "step": "10206",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P13-3.1a",
+      "said": "AS_DESCRIBED",
+      "step": "10220",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T1.4a",
+      "said": "AS_DESCRIBED",
+      "step": "23158",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P13-5.5",
+      "said": "AS_DESCRIBED",
+      "step": "10196",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P13-4.7b",
+      "said": "AS_DESCRIBED",
+      "step": "3510",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T2.6",
+      "said": "AS_DESCRIBED",
+      "step": "23151",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P13-6.2e",
+      "said": "AS_DESCRIBED",
+      "step": "3518",
+      "day": "2026-12-29",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P14-T1.5c",
+      "said": "AS_DESCRIBED",
+      "step": "19830",
+      "day": "2026-12-30",
+      "commit": "eb1778ac-dirty"
+    },
+    {
+      "id": "P13-2.7d",
+      "said": "AS_DESCRIBED",
+      "step": "3518",
+      "day": "2026-12-30",
+      "commit": "ae7ef9b9-dirty"
+    },
+    {
+      "id": "P14-T1.4b",
+      "said": "AS_DESCRIBED",
+      "step": "23160",
+      "day": "2026-12-30",
+      "commit": "2ba95153-dirty"
+    },
+    {
+      "id": "P14-T6.9",
+      "said": "AS_DESCRIBED",
+      "step": "12192",
+      "day": "2026-12-30",
+      "commit": "2ba95153-dirty"
+    },
+    {
+      "id": "P13-1.2b",
+      "said": "AS_DESCRIBED",
+      "step": "10208",
+      "day": "2026-12-30",
+      "commit": "2ba95153-dirty"
+    },
+    {
+      "id": "P14-T1.4c",
+      "said": "AS_DESCRIBED",
+      "step": "23155",
+      "day": "2026-12-30",
+      "commit": "2ba95153-dirty"
+    },
+    {
+      "id": "P13-4.4",
+      "said": "AS_DESCRIBED",
+      "step": "2677",
+      "day": "2026-12-30",
+      "commit": "a5c671ed-dirty"
+    },
+    {
+      "id": "P14-T10.9",
+      "said": "AS_DESCRIBED",
+      "step": "10228",
+      "day": "2026-12-30",
+      "commit": "a5c671ed-dirty"
+    },
+    {
+      "id": "P14-T10.5b",
+      "said": "AS_DESCRIBED",
+      "step": "10210",
+      "day": "2026-12-30",
+      "commit": "a5c671ed-dirty"
+    },
+    {
+      "id": "P14-T1.7b",
+      "said": "AS_DESCRIBED",
+      "step": "23156",
+      "day": "2026-12-30",
+      "commit": "a5c671ed-dirty"
+    },
+    {
+      "id": "P14-T2.2b",
+      "said": "AS_DESCRIBED",
+      "step": "3508",
+      "day": "2026-12-30",
+      "commit": "a5c671ed-dirty"
     }
   ]
 }

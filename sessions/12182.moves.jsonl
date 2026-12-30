@@ -1,0 +1,11 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Achievement diary cape: Sir Rebral","from":"2931 3286 0","to":"2978 3347 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2977 3346 0","to":"2979 3346 0","line":8,"halfTicks":5,"pricedAt":2,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2978 3346 0","to":"2978 3347 0","line":11,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"2978 3347 0","to":"2982 3348 0","line":13,"halfTicks":7,"pricedAt":4}
+{"kind":"DOORWAY","from":"2983 3348 0","to":"2983 3349 0","line":16,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"2983 3349 0","to":"2983 3350 0","line":18,"halfTicks":2,"pricedAt":1}
+{"kind":"CROSSING","what":"Climb-up Ladder","from":"2983 3350 0","to":"2983 3350 1","line":19,"halfTicks":8,"pricedAt":4,"ticksToTheLanding":3,"stalls":{"ANIMATION":[2,3,4]}}
+{"kind":"WALK","from":"2983 3350 1","to":"2983 3349 1","line":23,"halfTicks":2,"pricedAt":1}
+{"kind":"DOORWAY","from":"2983 3349 1","to":"2983 3348 1","line":24,"halfTicks":3,"pricedAt":3}
+{"kind":"WALK","from":"2984 3347 1","to":"2984 3335 1","line":26,"halfTicks":17,"stalls":{"DIALOGUE":[9,10,11,12,13]}}

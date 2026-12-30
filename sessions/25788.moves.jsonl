@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Rada's blessing: Kourend Woodland","from":"2931 3286 0","to":"1554 3461 0","line":4,"halfTicks":16,"pricedAt":8,"ticksToTheLanding":8,"clickedThrough":true,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"1558 3456 0","to":"1572 3466 0","line":12,"halfTicks":20,"pricedAt":19}
+{"kind":"WHOLE_MOVE","what":"Minecart: Shayzien West","from":"1572 3466 0","to":"1415 3577 0","line":22,"halfTicks":10,"pricedAt":14,"ticksToTheLanding":5,"stalls":{"LOADING":[5]}}
+{"kind":"WALK","from":"1415 3577 0","to":"1415 3589 0","line":27,"halfTicks":34,"pricedAt":34,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"1415 3589 0","line":2,"halfTicks":80,"pricedAt":80}

@@ -1,0 +1,5 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Achievement diary cape: Two-pints","from":"2931 3286 0","to":"2574 3323 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2574 3323 0","to":"2575 3320 0","line":8,"halfTicks":4,"pricedAt":3,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"DOORWAY","from":"2575 3320 0","to":"2576 3320 0","line":11,"halfTicks":1,"pricedAt":3}
+{"kind":"WALK","from":"2577 3320 0","to":"2607 3284 0","line":12,"halfTicks":49,"pricedAt":49,"stalls":{"ANIMATION":[25,26,27,29,30,31,32],"STANDING_STILL":[28,33,34,35]}}

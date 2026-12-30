@@ -1,0 +1,36 @@
+{
+  "key": "cryptic:speak to arhein in catherby.",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 31,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Catherby tablet",
+        "from": "2931 3286 0",
+        "to": "2801 3449 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "2801 3449 0",
+        "to": "2803 3430 0",
+        "halfTicks": 21
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Talk to Arhein",
+      "target": "goal 2803,3430,0 r3"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Arhein",
+      "target": "npcs 3200, npc names arhein, option Talk-to"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"STANDING_STILL":[1,2]}}
+{"kind":"MOVE","what":"Achievement diary cape: Elder Gnome child","from":"2931 3286 0","to":"2467 3459 0","line":4,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2467 3459 0","to":"2458 3504 0","line":8,"halfTicks":46,"pricedAt":45,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"WHOLE_ROUTE","from":"2931 3286 0","to":"2458 3504 0","line":2,"halfTicks":54,"pricedAt":54}

@@ -1,0 +1,6 @@
+{"kind":"WALK","from":"2931 3286 0","to":"2931 3286 0","line":2,"halfTicks":0,"stalls":{"ANIMATION":[1,2,3,4]}}
+{"kind":"MOVE","what":"Max cape: Taverley","from":"2931 3286 0","to":"2894 3465 0","line":6,"pricedAt":8,"notMeasured":"you went another way"}
+{"kind":"MOVE","what":"Max cape: Taverley","from":"1858 7051 0","to":"2894 3465 0","line":7,"pricedAt":8,"notMeasured":"you went another way"}
+{"kind":"WALK","from":"1858 7051 0","to":"1858 7051 0","line":8,"halfTicks":0,"stalls":{"STANDING_STILL":[1]}}
+{"kind":"MOVE","what":"Max cape: Taverley","from":"1858 7051 0","to":"2894 3465 0","line":9,"halfTicks":8,"pricedAt":8,"ticksToTheLanding":4,"stalls":{"ANIMATION":[1,2,3],"LOADING":[4]}}
+{"kind":"WALK","from":"2894 3465 0","to":"2886 3450 0","line":13,"halfTicks":22,"pricedAt":22,"stalls":{"STANDING_STILL":[1,13,14,15,16,17]}}
