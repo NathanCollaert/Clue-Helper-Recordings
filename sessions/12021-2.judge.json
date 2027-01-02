@@ -1,0 +1,61 @@
+{
+  "key": "emote:12021",
+  "line": 2,
+  "askedFrom": "2931 3286 0",
+  "route": {
+    "halfTicks": 33,
+    "legs": [
+      {
+        "kind": "TELEPORT",
+        "name": "Ring of the elements: Water",
+        "from": "2931 3286 0",
+        "to": "3170 3155 0",
+        "halfTicks": 10
+      },
+      {
+        "kind": "WALK",
+        "from": "3170 3155 0",
+        "to": "3168 9571 0",
+        "halfTicks": 23
+      }
+    ],
+    "withdrawn": []
+  },
+  "signedOff": [
+    {
+      "kind": "EXIT",
+      "words": "Climb down the dark hole",
+      "target": "to 3169,3171,0, goal 3169,9571,0 r10, exit 5947 Climb-down"
+    },
+    {
+      "kind": "ACT",
+      "words": "Search the STASH unit: take the items",
+      "target": ""
+    },
+    {
+      "kind": "WALK_TO_CLUE",
+      "words": "Walk to the clue",
+      "target": "goal 3168,9571,0 r0"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Perform Dance, then Blow Kiss",
+      "target": "tab EMOTES"
+    },
+    {
+      "kind": "ACT",
+      "words": "Equip the items",
+      "target": "tab INVENTORY"
+    },
+    {
+      "kind": "ACT",
+      "words": "Talk to Uri",
+      "target": "npcs 1774, 1775, 1776, 6584, 7311, 7313, 8638, option Talk-to"
+    }
+  ]
+}

@@ -23,6 +23,7 @@ A file of `sessions/` has a JSON object a line, one for each game tick, in order
 | `player` | The player's state: whole on the first line, after that only what changed. `null` is something that is gone. |
 | `answer` | The route, or why there is none. Only on a line where the plugin made a new one: a line without it has the answer of the line before. |
 | `shown` | What the guide held for the box. Absent where there was no box. |
+| `carried` | The tile a clicked shortcut was taken from, on the ticks it carried the player. Absent on every other: a replay plays no click. |
 
 - **Kept of the player:** the tile, what is carried and worn, the levels, the quests, what the plugin remembers of the
   account, the minute, and the vars a condition of the plugin reads. A tile is written "3200 3201 0".
